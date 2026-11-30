@@ -385,7 +385,7 @@
         </button>
 
         <button id="offline-open-btn" onclick="openOfflineModal()" class="px-2.5 py-1.5 rounded-xl bg-[#14161f] hover:bg-[#202433] border border-[#242735] text-slate-300 hover:text-white text-xs font-semibold transition-all cursor-pointer flex items-center gap-1 whitespace-nowrap shrink-0" title="Download for offline use">
-          <span>📥</span>
+          <span>📥</span><span id="offline-dot" class="hidden"></span>
         </button>
 
         <button id="cloud-sync-btn" onclick="openCloudSyncModal()" class="px-2.5 py-1.5 rounded-xl bg-[#14161f] hover:bg-[#202433] border border-[#242735] text-slate-300 hover:text-white text-xs font-semibold transition-all cursor-pointer flex items-center gap-1 whitespace-nowrap shrink-0" title="Cloud Sync Status & Phone Pairing">
@@ -442,6 +442,9 @@
         </div>
       </div>
     </div>
+
+    <!-- Offline / connection banner -->
+    <div id="offline-banner" class="hidden text-center text-[11px] font-semibold px-3 py-1.5 bg-amber-500/15 border-t border-amber-400/30 text-amber-200"></div>
   </header>
 
   <!-- ===================================================================== -->
@@ -606,9 +609,11 @@
       <div id="offline-section" class="bg-[#0e0f12] border border-[#252934] rounded-2xl p-3.5 text-xs space-y-2.5">
         <div class="flex items-center justify-between gap-2">
           <div class="font-semibold text-amber-300">📥 Offline Mode</div>
-          <span id="offline-status-text" class="text-slate-400 text-[11px] text-right">Checking...</span>
+          <span id="offline-conn-pill" class="px-2 py-0.5 rounded-full text-[10px] font-bold border bg-emerald-500/15 border-emerald-500/40 text-emerald-300">🟢 Online</span>
         </div>
-        <p class="text-slate-400 text-[11px] leading-snug">Save the app and all lessons on this device so it works with no internet (planes, subway, no data). Audio uses your phone's built-in voice when offline.</p>
+        <div id="offline-status-text" class="text-slate-200 text-[13px] font-semibold">Checking...</div>
+        <div id="offline-detail-text" class="text-slate-400 text-[11px]"></div>
+        <p id="offline-help-text" class="text-slate-500 text-[11px] leading-snug">Saves the app, all lessons and fonts on this device so it works with no internet. Audio uses your phone's built-in voice when offline. Your progress is never deleted.</p>
         <div id="offline-progress-wrap" class="hidden h-1.5 rounded-full bg-[#1e2128] overflow-hidden">
           <div id="offline-progress-bar" class="h-full bg-amber-400 transition-all" style="width:0%"></div>
         </div>
@@ -616,6 +621,7 @@
           <button id="offline-download-btn" onclick="downloadOffline()" class="flex-1 px-3 py-2 rounded-xl bg-amber-400/20 hover:bg-amber-400/30 border border-amber-400/40 text-amber-200 font-semibold cursor-pointer">Download for offline</button>
           <button id="offline-remove-btn" onclick="removeOffline()" class="hidden px-3 py-2 rounded-xl bg-[#1e2128] hover:bg-[#282c37] border border-[#323744] text-slate-300 cursor-pointer">Remove</button>
         </div>
+        <button id="offline-reload-btn" onclick="location.reload()" class="hidden w-full px-3 py-2 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-400/40 text-emerald-200 font-semibold cursor-pointer">🔄 Reload to use the new version</button>
       </div>
     </div>
   </div>
@@ -12479,6 +12485,7 @@ Return ONLY valid JSON array of 3 exchange objects with keys:
     const OFFLINE_CACHE_NAME = 'mastery-offline-v1';
     const OFFLINE_EXT_CACHE_NAME = 'mastery-ext-v1';
     const OFFLINE_META_KEY = 'offline_download_meta';
+    const OFFLINE_APPROX_MB = 4;   // shown before the first download
     const OFFLINE_SHELL = [
       './', './index.html', './thai.html', './hebrew.html',
       './thai_reading_path_adaptive_mastery_engine.html',
@@ -12490,28 +12497,88 @@ Return ONLY valid JSON array of 3 exchange objects with keys:
     ];
     const OFFLINE_EXT_HOSTS = ['cdn.tailwindcss.com', 'cdn.jsdelivr.net', 'fonts.googleapis.com', 'fonts.gstatic.com'];
     let offlineBusy = false;
+    let offlineUpdateState = 'unknown';   // unknown | checking | available | current
 
     function offlineMeta() {
       try { return JSON.parse(localStorage.getItem(OFFLINE_META_KEY) || 'null'); } catch (e) { return null; }
     }
+    function offlineMB(bytes) {
+      const mb = bytes / (1024 * 1024);
+      return (mb < 10 ? mb.toFixed(1) : Math.round(mb)) + ' MB';
+    }
+    function offlineWhen(ts) {
+      try { return new Date(ts).toLocaleString([], { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }); } catch (e) { return ''; }
+    }
+    function isOffline() { return navigator.onLine === false; }
+
+    // Header banner + 📥 dot: always tells you whether you're on live data or the saved copy
+    function updateConnectionUI() {
+      const meta = offlineMeta();
+      const banner = document.getElementById('offline-banner');
+      if (banner) {
+        if (isOffline()) {
+          banner.textContent = meta
+            ? '📴 Offline — using saved copy (' + offlineWhen(meta.at) + '). Progress syncs when you reconnect.'
+            : '📴 Offline — no saved copy on this device, some things may not load.';
+          banner.classList.remove('hidden');
+        } else {
+          banner.classList.add('hidden');
+        }
+      }
+      const dot = document.getElementById('offline-dot');
+      if (dot) {
+        let cls = 'hidden';
+        if (isOffline()) cls = 'w-2 h-2 rounded-full bg-amber-400 animate-pulse';
+        else if (meta && offlineUpdateState === 'available') cls = 'w-2 h-2 rounded-full bg-amber-400';
+        else if (meta) cls = 'w-2 h-2 rounded-full bg-emerald-400';
+        dot.className = cls;
+      }
+      const btn = document.getElementById('offline-open-btn');
+      if (btn) btn.title = isOffline() ? 'Offline — using saved copy'
+        : (meta ? (offlineUpdateState === 'available' ? 'Saved copy — update available' : 'Saved for offline use') : 'Download for offline use');
+    }
 
     function renderOfflineStatus(msg) {
+      updateConnectionUI();
       const st = document.getElementById('offline-status-text');
       const dl = document.getElementById('offline-download-btn');
       const rm = document.getElementById('offline-remove-btn');
+      const pill = document.getElementById('offline-conn-pill');
+      const detail = document.getElementById('offline-detail-text');
       if (!st || !dl || !rm) return;
       const meta = offlineMeta();
+      const off = isOffline();
+      if (pill) {
+        pill.textContent = off ? '📴 Offline · saved copy' : '🟢 Online · live app';
+        pill.className = 'px-2 py-0.5 rounded-full text-[10px] font-bold border ' + (off
+          ? 'bg-amber-500/15 border-amber-500/40 text-amber-300'
+          : 'bg-emerald-500/15 border-emerald-500/40 text-emerald-300');
+      }
       if (!('caches' in window)) {
         st.textContent = 'Not supported in this browser';
         dl.disabled = true; dl.classList.add('opacity-50');
         return;
       }
-      if (msg) st.textContent = msg;
-      else if (meta) st.textContent = '✅ Ready offline · saved ' + new Date(meta.at).toLocaleDateString();
-      else st.textContent = 'Not downloaded';
-      dl.textContent = meta ? 'Update download' : 'Download for offline';
-      dl.disabled = offlineBusy;
-      dl.classList.toggle('opacity-50', offlineBusy);
+      let status, det = '', btnText, highlight = false;
+      if (msg) { status = msg; }
+      else if (!meta) {
+        status = 'Not downloaded';
+        det = 'Download size: about ' + OFFLINE_APPROX_MB + ' MB (both apps, all lessons, fonts)';
+        btnText = 'Download for offline (~' + OFFLINE_APPROX_MB + ' MB)';
+      } else {
+        det = 'Saved ' + offlineWhen(meta.at) + (meta.bytes ? ' · ≈' + offlineMB(meta.bytes) + ' on this device' : '');
+        if (offlineUpdateState === 'available') { status = '⬆️ Update available'; btnText = 'Update now'; highlight = true; }
+        else if (offlineUpdateState === 'checking') { status = 'Checking for updates...'; btnText = 'Re-download'; }
+        else if (off) { status = '✅ Saved copy ready'; btnText = 'Connect to update'; }
+        else if (offlineUpdateState === 'current') { status = '✅ Up to date'; btnText = 'Re-download'; }
+        else { status = '✅ Saved on this device'; btnText = 'Check & update'; }
+      }
+      st.textContent = status;
+      if (detail) detail.textContent = det;
+      if (btnText) dl.textContent = btnText;
+      dl.disabled = offlineBusy || (off && !!meta && !msg);
+      dl.classList.toggle('opacity-50', dl.disabled);
+      dl.className = dl.className.replace(/ ring-2 ring-amber-300/g, '') + (highlight ? ' ring-2 ring-amber-300' : '');
       rm.classList.toggle('hidden', !meta || offlineBusy);
     }
 
@@ -12523,6 +12590,7 @@ Return ONLY valid JSON array of 3 exchange objects with keys:
       bar.style.width = Math.round(done / Math.max(total, 1) * 100) + '%';
     }
 
+    // Returns { sig, bytes }. sig = server version tag (used to detect updates), bytes = stored size
     async function offlineFetchPut(cache, url, opts) {
       let res;
       try {
@@ -12533,18 +12601,46 @@ Return ONLY valid JSON array of 3 exchange objects with keys:
         // CDN without CORS headers: opaque copy still works for <script>/<link>
         res = await fetch(url, { mode: 'no-cors' });
       }
+      let bytes = 0;
+      if (res.type !== 'opaque') { try { bytes = (await res.clone().arrayBuffer()).byteLength; } catch (e) {} }
       await cache.put(url, res.clone());
-      return res;
+      return { res, bytes, sig: res.headers.get('etag') || res.headers.get('last-modified') || '' };
+    }
+
+    // Compares the saved copy with the live files (tiny HEAD requests, nothing is downloaded)
+    async function checkOfflineUpdate() {
+      const meta = offlineMeta();
+      if (!meta || isOffline() || offlineBusy) { updateConnectionUI(); return; }
+      offlineUpdateState = 'checking'; renderOfflineStatus();
+      try {
+        const sigs = meta.sigs || {};
+        const urls = Object.keys(sigs);
+        let changed = urls.length === 0;   // saved by an older version of the app -> refresh once
+        const results = await Promise.all(urls.map(async u => {
+          try {
+            const r = await fetch(u, { method: 'HEAD', cache: 'no-store' });
+            if (!r.ok) return false;
+            const now = r.headers.get('etag') || r.headers.get('last-modified') || '';
+            return !!(now && sigs[u] && now !== sigs[u]);
+          } catch (e) { return false; }
+        }));
+        if (results.some(Boolean)) changed = true;
+        offlineUpdateState = changed ? 'available' : 'current';
+      } catch (e) { offlineUpdateState = 'unknown'; }
+      renderOfflineStatus();
     }
 
     async function downloadOffline() {
       if (offlineBusy) return;
       if (!('caches' in window)) { showToast('Offline download not supported here'); return; }
-      if (navigator.onLine === false) { showToast('Connect to the internet to download'); return; }
+      if (isOffline()) { showToast('Connect to the internet to download'); return; }
+      const wasUpdate = !!offlineMeta();
       offlineBusy = true;
-      renderOfflineStatus('Downloading...');
-      let done = 0, failed = 0, total = 0;
+      renderOfflineStatus(wasUpdate ? 'Updating...' : 'Downloading...');
+      let done = 0, failed = 0, total = 0, bytes = 0;
+      const sigs = {};
       const tick = () => { done++; setOfflineProgress(done, total); };
+      let ok = false;
       try {
         try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) {}
         const appCache = await caches.open(OFFLINE_CACHE_NAME);
@@ -12558,19 +12654,20 @@ Return ONLY valid JSON array of 3 exchange objects with keys:
 
         let coreFailed = false;
         for (const u of shell) {
-          try { await offlineFetchPut(appCache, u); }
+          try { const r = await offlineFetchPut(appCache, u); bytes += r.bytes; if (r.sig) sigs[u] = r.sig; }
           catch (e) { failed++; if (/reading_path_adaptive_mastery_engine\.html$/.test(u) && u.split('?')[0] === location.href.split('?')[0].split('#')[0]) coreFailed = true; }
           tick();
         }
         for (const u of exts) {
           try {
-            const res = await offlineFetchPut(extCache, u, { cors: true });
-            if (new URL(u).hostname === 'fonts.googleapis.com' && res.type !== 'opaque') {
-              const css = await res.clone().text();
+            const r = await offlineFetchPut(extCache, u, { cors: true });
+            bytes += r.bytes;
+            if (new URL(u).hostname === 'fonts.googleapis.com' && r.res.type !== 'opaque') {
+              const css = await r.res.clone().text();
               const fontUrls = Array.from(new Set((css.match(/url\((https:[^)]+)\)/g) || []).map(s => s.slice(4, -1))));
               total += fontUrls.length; setOfflineProgress(done, total);
               for (const f of fontUrls) {
-                try { await offlineFetchPut(extCache, f, { cors: true }); } catch (e) { failed++; }
+                try { const fr = await offlineFetchPut(extCache, f, { cors: true }); bytes += fr.bytes; } catch (e) { failed++; }
                 tick();
               }
             }
@@ -12578,8 +12675,10 @@ Return ONLY valid JSON array of 3 exchange objects with keys:
           tick();
         }
         if (coreFailed) throw new Error('core page failed');
-        localStorage.setItem(OFFLINE_META_KEY, JSON.stringify({ at: Date.now(), failed }));
-        showToast(failed ? '📥 Saved offline (' + failed + ' optional files skipped)' : '📥 Ready to use offline!');
+        localStorage.setItem(OFFLINE_META_KEY, JSON.stringify({ at: Date.now(), failed, bytes, sigs }));
+        offlineUpdateState = 'current';
+        ok = true;
+        showToast((wasUpdate ? '⬆️ Updated' : '📥 Ready to use offline') + ' · ' + offlineMB(bytes) + (failed ? ' (' + failed + ' optional files skipped)' : ''));
       } catch (e) {
         showToast('Offline download failed — check your connection and retry');
       } finally {
@@ -12587,6 +12686,8 @@ Return ONLY valid JSON array of 3 exchange objects with keys:
         const wrap = document.getElementById('offline-progress-wrap');
         if (wrap) wrap.classList.add('hidden');
         renderOfflineStatus();
+        const rl = document.getElementById('offline-reload-btn');
+        if (rl && ok && wasUpdate) rl.classList.remove('hidden');
       }
     }
 
@@ -12597,14 +12698,22 @@ Return ONLY valid JSON array of 3 exchange objects with keys:
         await caches.delete(OFFLINE_EXT_CACHE_NAME);
         localStorage.removeItem(OFFLINE_META_KEY);
       } catch (e) {}
+      offlineUpdateState = 'unknown';
+      const rl = document.getElementById('offline-reload-btn');
+      if (rl) rl.classList.add('hidden');
       renderOfflineStatus();
       showToast('Offline copy removed');
     }
+
+    window.addEventListener('online', () => { updateConnectionUI(); renderOfflineStatus(); checkOfflineUpdate(); });
+    window.addEventListener('offline', () => { updateConnectionUI(); renderOfflineStatus(); showToast('📴 You\'re offline — using the saved copy'); });
+    window.addEventListener('load', () => { updateConnectionUI(); setTimeout(checkOfflineUpdate, 2500); });
 
     function openOfflineModal() {
       const m = document.getElementById('offline-modal');
       if (!m) return;
       renderOfflineStatus();
+      checkOfflineUpdate();
       m.classList.remove('hidden');
       m.classList.add('flex');
     }
