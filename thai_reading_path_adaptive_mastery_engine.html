@@ -3136,7 +3136,7 @@
         "en": "what?"
       }
     ],
-    "situationPrompt": "You hear a Thai friend say 'à-lai ná?'. Why does it sound like an 'L' sound instead of textbook 'R'?",
+    "situationPrompt": "You hear a Thai friend say 'อะไรนะ?' (à-lai ná?). Why does it sound like an 'L' sound instead of textbook 'R'?",
     "situationCorrect": "Everyday Thai speech routinely shifts 'r' (ร) to 'l' (ล)",
     "situationDistractors": [
       "It is formal royal language",
@@ -3460,7 +3460,7 @@
         "en": "this right here! / emphasis"
       }
     ],
-    "situationPrompt": "Someone is complaining about Bangkok traffic and says 'Rot dtit maak nîa!'. What feeling does 'เนี่ย' add?",
+    "situationPrompt": "Someone is complaining about Bangkok traffic and says 'รถติดมากเนี่ย!' (rót dtìt mâak nîa!). What feeling does 'เนี่ย' add?",
     "situationCorrect": "Emphasis & personal exasperation about the immediate situation",
     "situationDistractors": [
       "It turns the sentence into a polite apology",
@@ -3494,7 +3494,7 @@
         "en": "right? / wouldn't you say?"
       }
     ],
-    "situationPrompt": "You take a bite of fresh mango sticky rice and turn to your partner to share the mutual joy: 'Aroi nór!'. What does 'เนาะ' express?",
+    "situationPrompt": "You take a bite of fresh mango sticky rice and turn to your partner to share the mutual joy: 'อร่อยเนาะ!' (a-rɔ̀ɔi nɔ́ɔ!). What does 'เนาะ' express?",
     "situationCorrect": "'Right?! Don't you agree?' — bonding consensus",
     "situationDistractors": [
       "A polite refusal",
@@ -3562,7 +3562,7 @@
         "en": "right away! / totally!"
       }
     ],
-    "situationPrompt": "Your friend suggests going to the night market and you enthusiastically agree: 'Pai loei!'. What does 'เลย' mean here?",
+    "situationPrompt": "Your friend suggests going to the night market and you enthusiastically agree: 'ไปเลย!' (bpai loei!). What does 'เลย' mean here?",
     "situationCorrect": "'Right now! / Let's go right away!' (ไปเลย!)",
     "situationDistractors": [
       "'Not going' (ไม่ไป)",
@@ -3701,7 +3701,7 @@
         "en": "what about...?"
       }
     ],
-    "situationPrompt": "You tell someone your food order, then turn to them and ask: 'Láew thoe lâ?'. What does 'ล่ะ' mean here?",
+    "situationPrompt": "You tell someone your food order, then turn to them and ask: 'แล้วเธอล่ะ?' (láaeo thoe lâ?). What does 'ล่ะ' mean here?",
     "situationCorrect": "'And what about you?' (แล้วเธอล่ะ?)",
     "situationDistractors": [
       "'Where are you going?' (ไปไหน)",
@@ -4078,7 +4078,7 @@
         "en": "chill / relaxed"
       }
     ],
-    "situationPrompt": "A friend asks if your schedule today is stressful. You reply 'Chil-chil!'. What does that communicate?",
+    "situationPrompt": "A friend asks if your schedule today is stressful. You reply 'ชิลๆ' (chil-chil!). What does that communicate?",
     "situationCorrect": "'Super relaxed / easy-peasy / no stress' (ชิลชิล)",
     "situationDistractors": [
       "'A ton of work' (งานเยอะ)",
@@ -5430,8 +5430,14 @@
       return segs.map(s => s.text).join(' ');
     }
 
+    // Quoted romanization (tone marks, e.g. 'rót dtìt mâak nîa!') must never be read by the English voice
+    function stripQuotedRomanization(text) {
+      return text.replace(/(^|[\s(:,])['‘“"][^'’”"\u0e00-\u0e7f]*[àáâǎèéêěìíîǐòóôǒùúûǔɛɔəɯʉ][^'’”"\u0e00-\u0e7f]*['’”"]/gi, '$1 ');
+    }
+
     function segmentScenarioPrompt(promptRaw, item = null) {
       if (!promptRaw) return [];
+      promptRaw = stripQuotedRomanization(promptRaw);
       const segments = [];
       // Match Thai text, optional enclosing quotes, and optional trailing parens:
       // e.g. 'รับถุงไหมคะ?' (Do you want a plastic bag?)
