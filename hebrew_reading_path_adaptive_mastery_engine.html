@@ -36,6 +36,30 @@
     };
   </script>
   <style>
+    /* ---- Phone declutter (<640px): fewer controls, one clear thing to look at ---- */
+    @media (max-width: 639px) {
+      /* Header: these actions already exist as banners / floating button */
+      #nav-recent-practice-btn, #nav-reading-test-btn, #header-gemini-btn { display: none !important; }
+      #stat-curve { display: none !important; }
+      #main-header > div:first-child { padding-top: 6px; padding-bottom: 6px; row-gap: 6px; }
+      #main-header button { min-height: 34px; }
+      /* Level bar: one compact row, no long description */
+      #global-level-desc-badge { display: none !important; }
+      #global-auto-lvl-btn span:last-child { font-size: 10px; }
+      /* Banners: slim, single line */
+      #path-onthefly-banner, #path-recent-practice-banner { padding: 8px 12px !important; margin-bottom: 8px !important; border-radius: 14px !important; }
+      #path-onthefly-banner .truncate > div:nth-child(2),
+      #recent-practice-subtitle { display: none !important; }
+      #main-header .border-t span.uppercase { display: none !important; }
+      #main-header .border-t [id^="global-lvl-btn"], #main-header .border-t #global-lvl-btn-overdrive { padding-left: 7px !important; padding-right: 7px !important; font-size: 11px !important; }
+      #main-header .border-t > div { flex-wrap: nowrap !important; gap: 6px !important; }
+      #main-header .border-t > div > div { flex-wrap: nowrap !important; }
+      #path-onthefly-banner button, #path-recent-practice-banner button { padding: 6px 12px !important; }
+      /* Gemini: small round button instead of a wide pill covering lessons */
+      #gemini-floating-btn { padding: 0 !important; width: 44px; height: 44px; justify-content: center; border-radius: 9999px !important; opacity: .9; }
+      #gemini-floating-btn span:not(:first-child) { display: none !important; }
+      #gemini-floating-btn span:first-child { font-size: 18px; }
+    }
     /* Closed Gemini panel is parked off-screen; iOS lets you pan to it unless it is hidden */
     #gemini-panel.translate-x-full { visibility: hidden; transition: transform .3s ease-in-out, visibility 0s linear .3s; }
     /* Ground viewport, prevent rubber-band floating and horizontal slack */
