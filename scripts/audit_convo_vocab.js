@@ -2,7 +2,7 @@
 // Usage: node scripts/audit_convo_vocab.js [--json] [--node s3_n1]
 const { loadThaiData } = require('./extract_thai_data.js');
 
-const d = loadThaiData(['WORDS_DB', 'STREET_DB', 'STREET_CURRICULUM', 'THAI_CONVO_TURNS_MAP', 'THAI_CONVO_TIERS_MAP', 'THAI_CORE_FUNCTION_WORDS', 'THAI_CONVO_GLOSSARY']);
+const d = loadThaiData(['WORDS_DB', 'STREET_DB', 'STREET_CURRICULUM', 'THAI_CONVO_TURNS_MAP', 'THAI_CONVO_TIERS_MAP', 'THAI_CORE_FUNCTION_WORDS', 'THAI_CONVO_GLOSSARY', 'THAI_L2_USE_EASIER', 'THAI_L2_SIMPLE_PARTNER']);
 const args = process.argv.slice(2);
 const onlyNode = args.includes('--node') ? args[args.indexOf('--node') + 1] : null;
 
@@ -63,6 +63,14 @@ d.STREET_CURRICULUM.forEach(unit => {
       if (m) variants.push(['base', m]);
       const t = d.THAI_CONVO_TIERS_MAP[item.id];
       if (t) Object.entries(t).forEach(([tier, pair]) => variants.push([tier, pair]));
+      // What Level 2 actually serves (mirrors getTieredDialoguePair in the app)
+      const tt = d.THAI_CONVO_TIERS_MAP[item.id] || {};
+      if (m || tt.standard) {
+        let l2 = tt.standard || m;
+        if (d.THAI_L2_USE_EASIER.has(item.id) && tt.easier) l2 = tt.easier;
+        else if (d.THAI_L2_SIMPLE_PARTNER[item.id] && m && !tt.standard) l2 = { partner: d.THAI_L2_SIMPLE_PARTNER[item.id], user: m.user };
+        variants.push(['L2', l2]);
+      }
       variants.forEach(([tier, pair]) => {
         ['partner', 'user'].forEach(role => {
           const line = pair[role];
@@ -87,6 +95,10 @@ if (args.includes('--json')) {
   console.log('\n=== Unknown word frequency ===');
   console.log(sorted.map(([w, f]) => `${w}:${f.n}${f.glossed ? '' : '*'}`).join('  '));
   const userLines = report.filter(r => r.role === 'user' && (r.tier === 'base' || r.tier === 'standard' || r.tier === 'easier'));
+  const l2 = report.filter(r => r.tier === 'L2');
+  const l2lines = d.STREET_CURRICULUM.flatMap(u => u.nodes).flatMap(n => n.itemIds).length * 2;
+  const stat = role => { const rs = l2.filter(r => r.role === role); const n = rs.length; return `${role}: ${n} lines with untaught words, avg ${(rs.reduce((a, r) => a + r.unknown.length, 0) / Math.max(n, 1)).toFixed(1)}, >=3: ${rs.filter(r => r.unknown.length >= 3).length}, >=5: ${rs.filter(r => r.unknown.length >= 5).length}`; };
+  console.log('\n=== What Level 2 serves ===\n' + stat('partner') + '\n' + stat('user'));
   console.log(`\nUser (learner) lines with unknown words at easier/standard: ${userLines.length}`);
   console.log(`Unglossed unknown words: ${sorted.filter(([, f]) => !f.glossed).length}`);
 }

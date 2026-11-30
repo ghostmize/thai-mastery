@@ -3277,12 +3277,12 @@
         "en": "like this / this way"
       }
     ],
-    "situationPrompt": "A Thai colleague demonstrates how to do something and says 'ทำงี้สิ!' (tham ngíi sì!). What is 'ngii' short for?",
-    "situationCorrect": "อย่างนี้ (yàang níi) — 'Like this / in this manner'",
+    "situationPrompt": "A colleague shows you how to do something and says 'ทำงี้สิ!' (tham ngíi sì!) — \"Do it ___!\" What does the casual word 'งี้' (ngíi) mean?",
+    "situationCorrect": "Like this (อย่างนี้ yàang níi)",
     "situationDistractors": [
-      "อย่าทำ (yàa tham) — 'Do not do that'",
-      "อยากกิน (yàak gin) — 'Want to eat'",
-      "ยังไง (yang-ngai) — 'How come?'"
+      "Don't do that (อย่าทำ yàa tham)",
+      "Want to eat (อยากกิน yàak gin)",
+      "How come? (ยังไง yang-ngai)"
     ],
     "situationDialogue": {
       "speaker": "Colleague",
@@ -3311,12 +3311,12 @@
         "en": "in that case / like that"
       }
     ],
-    "situationPrompt": "Someone says 'เขาไม่มา... งั้นเราไปกันเลย' (khǎo mâi maa... ngán rao bpai gan loei). What does 'ngan' signify?",
-    "situationCorrect": "อย่างนั้น (yàang nán) -> 'In that case / then'",
+    "situationPrompt": "A friend says 'เขาไม่มา... งั้นเราไปกันเลย' (khǎo mâi maa... ngán rao bpai gan loei) — \"He's not coming... ___ let's go.\" What does the casual word 'งั้น' (ngán) mean here?",
+    "situationCorrect": "In that case / then (อย่างนั้น yàang nán)",
     "situationDistractors": [
-      "เงิน (ngoen) — 'Money'",
-      "งาน (ngaan) — 'Office work'",
-      "งู (nguu) — 'Snake'"
+      "Because (เพราะ phró)",
+      "Again (อีก ìik)",
+      "Maybe (อาจจะ àat-jà)"
     ],
     "situationDialogue": {
       "speaker": "Friend",
@@ -9101,7 +9101,27 @@
       'ชีวิต': ['chii-wít', 'life'], 'ประจำวัน': ['bprà-jam-wan', 'daily'], 'ชีวิตประจำวัน': ['chii-wít bprà-jam-wan', 'everyday life'], 'ที': ['thii', 'time / turn'], 'เจ้า': ['jâo', 'stall / owner (เจ้านี้ = this stall)'],
       'เปล่า': ['bplàao', 'no / plain'], 'น้ำตก': ['nám-dtòk', 'waterfall / spicy grilled-meat salad'], 'มะนาว': ['má-naao', 'lime'],
       'อะหล่อย': ['à-lɔ̀i', 'yummy! (playful slang for อร่อย)'], 'สุดๆ': ['sùt-sùt', 'super / to the max'],
-      'เจียว': ['jiao', 'crispy-fried'], 'กระเทียมเจียว': ['grà-thiam-jiao', 'crispy fried garlic']
+      'เจียว': ['jiao', 'crispy-fried'], 'กระเทียมเจียว': ['grà-thiam-jiao', 'crispy fried garlic'],
+      // --- Added by difficulty audit: everyday words that appeared without a gloss ---
+      'พี่': ['phîi', 'older sibling / friendly "you" for someone a bit older'],
+      'หมู': ['mǔu', 'pork'],
+      'ถั่วงอก': ['thùa-ngôok', 'bean sprouts'],
+      'พริก': ['phrík', 'chili'],
+      'ผักชี': ['phàk-chii', 'cilantro'],
+      'ไทย': ['thai', 'Thai'],
+      'ปกติ': ['bpòk-gà-dtì', 'normal / usual'],
+      'หลอด': ['lɔ̀ɔt', 'straw'],
+      'อเมริกา': ['a-mee-rí-gaa', 'America'],
+      'เค้ก': ['khéek', 'cake'],
+      'สนใจ': ['sǒn-jai', 'interested'],
+      'ง่าย': ['ngâai', 'easy'],
+      'เรา': ['rao', 'we / I (casual)'],
+      'แม่': ['mâe', 'mother / polite for an older woman'],
+      'น่ะ': ['nâ', 'casual ending ("you know")'],
+      'ส้มสายชู': ['sôm-sǎai-chuu', 'vinegar'],
+      'ตรง': ['dtrong', 'straight / right there'],
+      'ยอด': ['yɔ̂ɔt', 'total amount'],
+      'ๆ': ['—', 'repeat the word (softens / emphasizes)'],
     };
 
     const THAI_CONVO_TURNS_MAP = {
@@ -10746,10 +10766,91 @@
       }
     };
 
+    // ---- Level 1/2 difficulty tuning (from scripts/audit_convo_vocab.js) ----
+    // Level 2 ("standard") used the long natural lines, which averaged ~5 not-yet-taught words per line.
+    // Items listed here use their shorter "easier" lines at Level 2, and items that only had one long
+    // version get a short single-question partner line (the learner's reply line is unchanged).
+    const THAI_L2_USE_EASIER = new Set(["ST_lek", "ST_yaak_nam", "ST_mhii_haeng", "ST_phet_noi", "ST_mai_sai_phrik", "ST_waan_noi", "ST_mai_waan", "ST_nong_staff", "ST_scan_dai_mai", "ST_mai_ao_thung", "ST_phii_driver", "ST_poet_meter", "ST_khaang_naa", "ST_arai", "ST_khrap", "ST_aroi_aloi", "ST_yang_nii", "ST_yang_nan", "ST_baep_nueng", "ST_tham_mai", "ST_chai_pa", "ST_nor", "ST_roe", "ST_na", "ST_la", "ST_rao", "ST_khao", "ST_dtua_eeng", "ST_jing_roe", "ST_mai_pen_rai", "ST_khoot_dii", "ST_sut_yoot", "ST_chill_chill", "ST_ao_ngai_dii"]);
+    const THAI_L2_SIMPLE_PARTNER = {
+          "ST_noodle_shorthand": {
+                "script": "เอาอะไรดีครับ?",
+                "spoken": "ao à-rai dii kháp?",
+                "meaning": "What would you like?",
+                "tts": "เอาอะไรดีครับ"
+          },
+          "ST_mai_sai_phakchii": {
+                "script": "ใส่ผักชีไหมคะ?",
+                "spoken": "sài phàk-chii mǎi khá?",
+                "meaning": "Want cilantro on top?",
+                "tts": "ใส่ผักชีไหมคะ"
+          },
+          "ST_mai_sai_phongchurot": {
+                "script": "ใส่ผงชูรสไหมคะ?",
+                "spoken": "sài phǒng-chuu-rót mǎi khá?",
+                "meaning": "Want MSG in it?",
+                "tts": "ใส่ผงชูรสไหมคะ"
+          },
+          "ST_sai_hor": {
+                "script": "กินนี่หรือใส่ห่อคะ?",
+                "spoken": "gin nîi rǒe sài hɔ̀ɔ khá?",
+                "meaning": "Eating here or takeaway?",
+                "tts": "กินนี่หรือใส่ห่อคะ"
+          },
+          "ST_phiseet": {
+                "script": "ธรรมดาหรือพิเศษครับ?",
+                "spoken": "tham-má-daa rǒe phí-sèet kháp?",
+                "meaning": "Regular or special?",
+                "tts": "ธรรมดาหรือพิเศษครับ"
+          },
+          "ST_nam_kheng_plao": {
+                "script": "รับน้ำแข็งไหมคะ?",
+                "spoken": "ráp nám-khɛ̌ng mǎi khá?",
+                "meaning": "Would you like ice?",
+                "tts": "รับน้ำแข็งไหมคะ"
+          },
+          "ST_waan_pokati": {
+                "script": "หวานน้อยหรือหวานปกติคะ?",
+                "spoken": "wǎan nɔ́ɔi rǒe wǎan bpòk-gà-dtì khá?",
+                "meaning": "Less sweet or normal sweet?",
+                "tts": "หวานน้อยหรือหวานปกติคะ"
+          },
+          "ST_gep_dtang": {
+                "script": "รับอะไรเพิ่มไหมคะ?",
+                "spoken": "ráp à-rai phôem mǎi khá?",
+                "meaning": "Would you like anything else?",
+                "tts": "รับอะไรเพิ่มไหมคะ"
+          },
+          "ST_thao_rai": {
+                "script": "เอาอันนี้ไหมคะ?",
+                "spoken": "ao an-níi mǎi khá?",
+                "meaning": "Want this one?",
+                "tts": "เอาอันนี้ไหมคะ"
+          },
+          "ST_mii_hlort": {
+                "script": "รับอะไรเพิ่มไหมคะ?",
+                "spoken": "ráp à-rai phôem mǎi khá?",
+                "meaning": "Anything else with that?",
+                "tts": "รับอะไรเพิ่มไหมคะ"
+          },
+          "ST_wen_dai_mai": {
+                "script": "อุ่นไหมคะ?",
+                "spoken": "ùn mǎi khá?",
+                "meaning": "Want it warmed up?",
+                "tts": "อุ่นไหมคะ"
+          }
+    };
+
     // Synthesizes level-appropriate Thai sentence complexity for any mapped turn or vocabulary word
     function getTieredDialoguePair(mapped, item, difficulty = 'standard') {
       const diff = difficulty || 'standard';
       const tiered = item && item.id ? THAI_CONVO_TIERS_MAP[item.id] : null;
+      // Level 2: prefer the short lines when the long ones pile up too many untaught words
+      if (diff === 'standard' && item && THAI_L2_USE_EASIER.has(item.id) && tiered && tiered.easier) {
+        return { partner: { ...tiered.easier.partner }, user: { ...tiered.easier.user } };
+      }
+      if ((diff === 'standard' || diff === 'easier') && item && THAI_L2_SIMPLE_PARTNER[item.id] && mapped && !(tiered && tiered[diff])) {
+        return { partner: { ...THAI_L2_SIMPLE_PARTNER[item.id] }, user: { ...mapped.user } };
+      }
       if (tiered && tiered[diff]) {
         return {
           partner: { ...tiered[diff].partner },

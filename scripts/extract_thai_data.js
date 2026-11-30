@@ -30,7 +30,12 @@ function extractConst(src, name) {
   const re = new RegExp(`(?:const|let|var)\\s+${name}\\s*=\\s*`);
   const m = re.exec(src);
   if (!m) return undefined;
-  const start = m.index + m[0].length;
+  let start = m.index + m[0].length;
+  if (src.startsWith('new Set(', start)) {   // new Set([...]) -> evaluate the array, then wrap
+    const arrStart = start + 8;
+    const arrEnd = matchLiteral(src, arrStart);
+    return new Set(new Function(`return (${src.slice(arrStart, arrEnd)});`)());
+  }
   const end = matchLiteral(src, start);
   // eslint-disable-next-line no-new-func
   return new Function(`return (${src.slice(start, end)});`)();

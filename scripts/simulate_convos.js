@@ -4,7 +4,7 @@
 const { loadThaiData, matchLiteral } = require('./extract_thai_data.js');
 
 const CONSTS = ['STREET_DB', 'STREET_CURRICULUM', 'THAI_CONVO_TURNS_MAP', 'THAI_CONVO_TIERS_MAP',
-  'THAI_CONVO_SCRIPTS_MAP', 'THAI_COMPATIBLE_REPLIES', 'CURVEBALL_CHOICE_GROUPS', 'COMPOUND_DOMAINS', 'COMPOUND_CONFLICTS'];
+  'THAI_CONVO_SCRIPTS_MAP', 'THAI_L2_USE_EASIER', 'THAI_L2_SIMPLE_PARTNER', 'THAI_COMPATIBLE_REPLIES', 'CURVEBALL_CHOICE_GROUPS', 'COMPOUND_DOMAINS', 'COMPOUND_CONFLICTS'];
 const FUNCS = ['getTieredDialoguePair', 'canShareCurveballChoice', 'canCombineCompoundTurns', 'getConvoTurnDataForItem',
   'isItemDomainCompatibleWithNode', 'getKnownPoolForConversation', 'createCompoundOldNewTurn', 'isCompatibleTurnReply',
   'isReasonableConvoOption', 'getThaiTwoPersonCast', 'buildScriptedConvoExchange', 'createLiveConversationStep', 'getPastLearnedStreetItems',
