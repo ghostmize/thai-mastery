@@ -4648,7 +4648,7 @@
     "meaning": "How many people?",
     "streetShift": "กี่ + counting word = 'how many ___?'. คน is the counting word for people, so กี่คน = how many people. A restaurant host asks this the moment you walk in.",
     "unit": 2,
-    "theme": "Core: Numbers",
+    "theme": "Core: Counting",
     "category": "How many people",
     "tts": "กี่คน",
     "words": [
@@ -4688,7 +4688,7 @@
     "meaning": "Two iced teas (noun → number → counting word)",
     "streetShift": "Thai word order: THING + NUMBER + COUNTING WORD. ชาเย็น + สอง + แก้ว. The number never comes first like in English.",
     "unit": 2,
-    "theme": "Core: Numbers",
+    "theme": "Core: Counting",
     "category": "Noun + number + counting word",
     "tts": "ชาเย็นสองแก้ว",
     "words": [
@@ -4733,7 +4733,7 @@
     "meaning": "plate / bowl (counting words for food)",
     "streetShift": "Food is counted by the dish it comes in: จาน (plate) for fried rice & stir-fries, ชาม (bowl) for noodle soup. ก๋วยเตี๋ยวสองชาม = two bowls of noodles.",
     "unit": 2,
-    "theme": "Core: Numbers",
+    "theme": "Core: Counting",
     "category": "Plates & bowls",
     "tts": "จาน ชาม",
     "words": [
@@ -4773,7 +4773,7 @@
     "meaning": "this one / that one (อัน = general counting word)",
     "streetShift": "อัน is the all-purpose counting word for small things, so อันนี้ = 'this one', อันนั้น = 'that one'. Pointing + อันนี้ gets you through any market.",
     "unit": 2,
-    "theme": "Core: Numbers",
+    "theme": "Core: Counting",
     "category": "This one / that one",
     "tts": "อันนี้ อันนั้น",
     "words": [
@@ -4818,7 +4818,7 @@
     "meaning": "What time does it close? (… กี่โมง = what time?)",
     "streetShift": "กี่โมง = 'what time?'. Put the action first: ปิดกี่โมง (what time close?), เปิดกี่โมง (what time open?), ไปกี่โมง (what time go?).",
     "unit": 2,
-    "theme": "Core: Numbers",
+    "theme": "Core: Time & Days",
     "category": "What time?",
     "tts": "ปิดกี่โมง",
     "words": [
@@ -4858,7 +4858,7 @@
     "meaning": "today / tomorrow / yesterday",
     "streetShift": "Time words go at the start (or end) of the sentence and never change: พรุ่งนี้ไป = 'tomorrow go'. No tense endings needed.",
     "unit": 2,
-    "theme": "Core: Numbers",
+    "theme": "Core: Time & Days",
     "category": "Today / tomorrow / yesterday",
     "tts": "วันนี้ พรุ่งนี้ เมื่อวาน",
     "words": [
@@ -4903,7 +4903,7 @@
     "meaning": "morning / afternoon / evening",
     "streetShift": "เช้านี้ = this morning, บ่ายนี้ = this afternoon, เย็นนี้ = this evening. Thais use these far more than 'AM/PM'.",
     "unit": 2,
-    "theme": "Core: Numbers",
+    "theme": "Core: Time & Days",
     "category": "Parts of the day",
     "tts": "เช้า บ่าย เย็น",
     "words": [
@@ -4941,22 +4941,57 @@
     "responseTts": "ได้ค่ะ เย็นนี้มา"
   },
   {
-    "id": "ST_time_say",
-    "thai": "บ่ายสองโมง / สองทุ่ม",
-    "spoken": "bàai sɔ̌ɔng moong / sɔ̌ɔng thûm",
-    "roman": "bàai sɔ̌ɔng moong / sɔ̌ɔng thûm",
-    "meaning": "2 pm / 8 pm (Thai 6-hour clock)",
-    "streetShift": "Thais split the day: โมง for daytime (บ่ายสองโมง = 2 pm, หกโมงเย็น = 6 pm), ทุ่ม for night (สองทุ่ม = 8 pm), ตี for after midnight (ตีสอง = 2 am).",
+    "id": "ST_time_day",
+    "thai": "บ่ายสองโมง",
+    "spoken": "bàai sɔ̌ɔng moong",
+    "roman": "bàai sɔ̌ɔng moong",
+    "meaning": "2 pm (daytime: part of day + number + moong)",
+    "streetShift": "Daytime pattern: part of day + number + โมง. บ่ายสองโมง = 2 pm, สิบโมงเช้า = 10 am, หกโมงเย็น = 6 pm. Thais rarely say 'AM/PM'.",
     "unit": 2,
-    "theme": "Core: Numbers",
-    "category": "Telling the time",
-    "tts": "บ่ายสองโมง สองทุ่ม",
+    "theme": "Core: Time & Days",
+    "category": "Telling the time: daytime",
+    "tts": "บ่ายสองโมง",
     "words": [
+      {
+        "th": "บ่าย",
+        "ro": "bàai",
+        "en": "afternoon"
+      },
       {
         "th": "โมง",
         "ro": "moong",
         "en": "o’clock (day)"
-      },
+      }
+    ],
+    "situationPrompt": "The shop says it opens at 'สิบโมงเช้า' (sìp moong cháao). What time is that?",
+    "situationCorrect": "10 am (สิบโมงเช้า sìp moong cháao)",
+    "situationDistractors": [
+      "10 pm (สี่ทุ่ม sìi thûm)",
+      "2 pm (บ่ายสองโมง bàai sɔ̌ɔng moong)",
+      "2 am (ตีสอง dtii sɔ̌ɔng)"
+    ],
+    "situationDialogue": {
+      "speaker": "Vendor",
+      "thai": "เปิดสิบโมงเช้าค่ะ",
+      "spoken": "bpə̀ət sìp moong cháao khâ",
+      "meaning": "We open at 10 am.",
+      "tts": "เปิดสิบโมงเช้าค่ะ"
+    },
+    "situationEverydayTip": "Afternoon counts from 1: บ่ายโมง = 1 pm, บ่ายสองโมง = 2 pm, บ่ายสามโมง = 3 pm. Evening: สี่โมงเย็น … หกโมงเย็น.",
+    "responseTts": "โอเคค่ะ เดี๋ยวมา"
+  },
+  {
+    "id": "ST_time_night",
+    "thai": "สองทุ่ม",
+    "spoken": "sɔ̌ɔng thûm",
+    "roman": "sɔ̌ɔng thûm",
+    "meaning": "8 pm (night: number + thûm)",
+    "streetShift": "Night pattern: number + ทุ่ม, counting from 7 pm. หนึ่งทุ่ม = 7 pm, สองทุ่ม = 8 pm, สามทุ่ม = 9 pm. After midnight it switches to ตี (ตีสอง = 2 am).",
+    "unit": 2,
+    "theme": "Core: Time & Days",
+    "category": "Telling the time: night",
+    "tts": "สองทุ่ม",
+    "words": [
       {
         "th": "ทุ่ม",
         "ro": "thûm",
@@ -4988,7 +5023,7 @@
     "meaning": "When are you coming? (เมื่อไหร่ = when)",
     "streetShift": "Textbook เมื่อไหร่ is 'mɯ̂a-rài' but people say 'mɯ̂a-lài' (the same ร → ล shift). Put it at the end: ไปเมื่อไหร่ = when are you going?",
     "unit": 2,
-    "theme": "Core: Numbers",
+    "theme": "Core: Time & Days",
     "category": "When?",
     "tts": "มาเมื่อไหร่",
     "words": [
@@ -6175,16 +6210,26 @@
                   },
                   {
                     "id": "s2_c3",
-                    "title": "Core: Time & Days",
+                    "title": "Core: Days & Parts of the Day",
                     "type": "street",
-                    "icon": "🕒",
-                    "description": "What time (gìi moong), today / tomorrow / yesterday, morning / afternoon / evening, the Thai clock, and when (mɯ̂a-lài).",
+                    "icon": "📅",
+                    "description": "Today / tomorrow / yesterday, morning / afternoon / evening, and when (mɯ̂a-lài).",
                     "itemIds": [
-                      "ST_gii_moong",
                       "ST_wan_nii_phrung",
                       "ST_chao_baai_yen",
-                      "ST_time_say",
                       "ST_muea_rai"
+                    ]
+                  },
+                  {
+                    "id": "s2_c4",
+                    "title": "Core: Telling the Time",
+                    "type": "street",
+                    "icon": "🕒",
+                    "description": "What time (gìi moong), then the Thai clock one half at a time: daytime โมง and night ทุ่ม.",
+                    "itemIds": [
+                      "ST_gii_moong",
+                      "ST_time_day",
+                      "ST_time_night"
                     ]
                   },
                   {
@@ -11975,7 +12020,14 @@
         intentCue: "🌇 Ask: what time this evening?",
         earDistractors: ["Which bus goes to the market?","Is the shop open on Sundays?","Do you want your soup packed in a plastic bag?"]
       },
-      ST_time_say: {
+      ST_time_day: {
+        role: "👩‍🍳 Vendor",
+        partner: {"script":"วันนี้เปิดสิบโมงเช้าค่ะ","spoken":"wan-níi bpə̀ət sìp moong cháao khâ","meaning":"Today we open at 10 am.","tts":"วันนี้เปิดสิบโมงเช้าค่ะ"},
+        user: {"script":"โอเคค่ะ เดี๋ยวมา","spoken":"oo-khee khâ, dǐao maa","meaning":"Okay, I’ll be back soon.","tts":"โอเคค่ะ เดี๋ยวมา"},
+        intentCue: "⏰ Acknowledge: you'll come back around 10 am",
+        earDistractors: ["Is the shop open on Sundays?","Do you want your soup packed in a plastic bag?","Would you like a cup of crushed ice with that?"]
+      },
+      ST_time_night: {
         role: "👩‍🍳 Vendor",
         partner: {"script":"ร้านปิดสองทุ่มค่ะ","spoken":"ráan bpìt sɔ̌ɔng thûm khâ","meaning":"We close at 8 pm.","tts":"ร้านปิดสองทุ่มค่ะ"},
         user: {"script":"โอเคค่ะ เดี๋ยวมา","spoken":"oo-khee khâ, dǐao maa","meaning":"Okay, I’ll be back soon.","tts":"โอเคค่ะ เดี๋ยวมา"},
