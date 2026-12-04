@@ -12041,7 +12041,7 @@
       ST_phom_chan: {
         role: "🧑 Friend",
         partner: {"script":"เอาไหม?","spoken":"ao mǎi?","meaning":"Want it?","tts":"เอาไหม"},
-        user: {"script":"ผมไม่เอาครับ","spoken":"phǒm mâi ao kráp","meaning":"I don’t want it.","tts":"ผมไม่เอาครับ"},
+        user: {"script":"ฉันไม่เอาค่ะ","spoken":"chǎn mâi ao khâ","meaning":"I don’t want it.","tts":"ฉันไม่เอาค่ะ"},
         intentCue: "🙋 Say \"I don't want it\" using I (ผม/ฉัน)",
         earDistractors: ["Which bus goes to the market?","Is the shop open on Sundays?","Do you want your soup packed in a plastic bag?"]
       },
@@ -12062,7 +12062,7 @@
       ST_khong_khrai: {
         role: "🧑 Friend",
         partner: {"script":"อันนี้ของใครคะ?","spoken":"an níi khɔ̌ɔng khrai khá?","meaning":"Whose is this?","tts":"อันนี้ของใครคะ"},
-        user: {"script":"ของผมครับ","spoken":"khɔ̌ɔng phǒm kháp","meaning":"It’s mine.","tts":"ของผมครับ"},
+        user: {"script":"ของฉันค่ะ","spoken":"khɔ̌ɔng chǎn khâ","meaning":"It’s mine.","tts":"ของฉันค่ะ"},
         intentCue: "📱 Say it's yours",
         earDistractors: ["Would you like a cup of crushed ice with that?","Should I turn left into this small alley?","Do you want your toastie microwaved?"]
       },
@@ -12780,6 +12780,295 @@
 
     // Coherent, scene-ordered 2-person conversation scripts per Street node & difficulty tier
     const THAI_CONVO_SCRIPTS_MAP = {
+      // ── Core grammar nodes: one continuous scene each, so the conversation hangs together ──
+      s1_c1: {
+        easier: [
+          { itemId: 'ST_mai_chai', partner: { script: 'เอาหมูใช่ไหมครับ?', spoken: 'ao mǔu châi mǎi kháp?', meaning: 'You want pork, right?' }, user: { script: 'ไม่ใช่ค่ะ เอาไก่', spoken: 'mâi châi khâ, ao gài', meaning: 'No, that\'s not it — I want chicken.' } },
+          { itemId: 'ST_chai', partner: { script: 'ไก่ใช่ไหมครับ?', spoken: 'gài châi mǎi kháp?', meaning: 'Chicken, right?' }, user: { script: 'ใช่ค่ะ', spoken: 'châi khâ', meaning: 'Yes, that\'s right.' } }
+        ],
+        standard: [
+          { itemId: 'ST_mai_chai', partner: { script: 'เอาหมูใช่ไหมครับ?', spoken: 'ao mǔu châi mǎi kháp?', meaning: 'You want pork, right?' }, user: { script: 'ไม่ใช่ค่ะ เอาไก่', spoken: 'mâi châi khâ, ao gài', meaning: 'No, that\'s not it — I want chicken.' } },
+          { itemId: 'ST_chai', partner: { script: 'ไก่ใช่ไหมครับ?', spoken: 'gài châi mǎi kháp?', meaning: 'Chicken, right?' }, user: { script: 'ใช่ค่ะ', spoken: 'châi khâ', meaning: 'Yes, that\'s right.' } },
+          { itemId: 'ST_mai_ao', partner: { script: 'เอาน้ำไหมครับ?', spoken: 'ao nám mǎi kháp?', meaning: 'Want some water?' }, user: { script: 'ไม่เอาค่ะ', spoken: 'mâi ao khâ', meaning: 'No thanks.' } }
+        ],
+        harder: [
+          { itemId: 'ST_mai_chai', partner: { script: 'เอาหมูใช่ไหมครับ?', spoken: 'ao mǔu châi mǎi kháp?', meaning: 'You want pork, right?' }, user: { script: 'ไม่ใช่ค่ะ เอาไก่', spoken: 'mâi châi khâ, ao gài', meaning: 'No, that\'s not it — I want chicken.' } },
+          { itemId: 'ST_chai', partner: { script: 'ไก่ใช่ไหมครับ?', spoken: 'gài châi mǎi kháp?', meaning: 'Chicken, right?' }, user: { script: 'ใช่ค่ะ', spoken: 'châi khâ', meaning: 'Yes, that\'s right.' } },
+          { itemId: 'ST_mii_mai_mii', partner: { script: 'เอาน้ำไหมครับ?', spoken: 'ao nám mǎi kháp?', meaning: 'Want some water?' }, user: { script: 'มีน้ำเย็นไหมคะ?', spoken: 'mii nám yen mǎi khá?', meaning: 'Do you have cold water?' } },
+          { itemId: 'ST_mai_ao', partner: { script: 'ไม่มีครับ มีแต่น้ำเปล่า', spoken: 'mâi mii kháp, mii dtɛ̀ɛ nám-bplào', meaning: 'We don\'t — only plain water.' }, user: { script: 'ไม่เอาค่ะ', spoken: 'mâi ao khâ', meaning: 'No thanks.' } }
+        ],
+        overdrive: [
+          { itemId: 'ST_mai_chai', partner: { script: 'คิวต่อไปครับ เอาหมูใช่ไหมครับ?', spoken: 'khiu dtɔ̀ɔ-bpai kháp, ao mǔu châi mǎi kháp?', meaning: 'Next! You want pork, right?' }, user: { script: 'ไม่ใช่ค่ะ เอาไก่', spoken: 'mâi châi khâ, ao gài', meaning: 'No, that\'s not it — I want chicken.' } },
+          { itemId: 'ST_chai', partner: { script: 'ไก่ใช่ไหมครับ?', spoken: 'gài châi mǎi kháp?', meaning: 'Chicken, right?' }, user: { script: 'ใช่ค่ะ', spoken: 'châi khâ', meaning: 'Yes, that\'s right.' } },
+          { itemId: 'ST_mai_ao', partner: { script: 'เอาข้าวเหนียวด้วยไหมครับ?', spoken: 'ao khâao-nǐao dûai mǎi kháp?', meaning: 'Sticky rice too?' }, user: { script: 'ไม่เอาค่ะ', spoken: 'mâi ao khâ', meaning: 'No thanks.' } },
+          { itemId: 'ST_mii_mai_mii', partner: { script: 'เอาน้ำไหมครับ?', spoken: 'ao nám mǎi kháp?', meaning: 'Want some water?' }, user: { script: 'มีน้ำเย็นไหมคะ?', spoken: 'mii nám yen mǎi khá?', meaning: 'Do you have cold water?' } },
+          { itemId: 'ST_mai_ao', partner: { script: 'ไม่มีครับ มีแต่น้ำเปล่า', spoken: 'mâi mii kháp, mii dtɛ̀ɛ nám-bplào', meaning: 'We don\'t — only plain water.' }, user: { script: 'ไม่เอาค่ะ ขอบคุณค่ะ', spoken: 'mâi ao khâ, khɔ̀ɔp-khun khâ', meaning: 'No thanks — thank you.' } }
+        ]
+      },
+      s1_c2: {
+        easier: [
+          { itemId: 'ST_dai_mai_pattern', partner: { script: 'เชิญครับ', spoken: 'chəən kháp', meaning: 'Please, come on in.' }, user: { script: 'นั่งตรงนี้ได้ไหมคะ?', spoken: 'nâng dtrong-níi dâi mǎi khá?', meaning: 'Can I sit here?' } },
+          { itemId: 'ST_yaak_gin', partner: { script: 'ได้ครับ วันนี้อยากกินอะไรครับ?', spoken: 'dâi kháp, wan-níi yàak gin à-rai kháp?', meaning: 'Sure! What do you feel like eating today?' }, user: { script: 'อยากกินก๋วยเตี๋ยวค่ะ', spoken: 'yàak gin gǔai-dtǐao khâ', meaning: 'I\'d like to eat noodles.' } }
+        ],
+        standard: [
+          { itemId: 'ST_dai_mai_pattern', partner: { script: 'เชิญครับ', spoken: 'chəən kháp', meaning: 'Please, come on in.' }, user: { script: 'นั่งตรงนี้ได้ไหมคะ?', spoken: 'nâng dtrong-níi dâi mǎi khá?', meaning: 'Can I sit here?' } },
+          { itemId: 'ST_yaak_gin', partner: { script: 'ได้ครับ วันนี้อยากกินอะไรครับ?', spoken: 'dâi kháp, wan-níi yàak gin à-rai kháp?', meaning: 'Sure! What do you feel like eating today?' }, user: { script: 'อยากกินก๋วยเตี๋ยวค่ะ', spoken: 'yàak gin gǔai-dtǐao khâ', meaning: 'I\'d like to eat noodles.' } },
+          { itemId: 'ST_khoo_noi', partner: { script: 'รับน้ำไหมครับ?', spoken: 'ráp nám mǎi kháp?', meaning: 'Want some water?' }, user: { script: 'ขอน้ำหน่อยค่ะ', spoken: 'khɔ̌ɔ nám nɔ̀i khâ', meaning: 'Some water, please.' } }
+        ],
+        harder: [
+          { itemId: 'ST_dai_mai_pattern', partner: { script: 'เชิญครับ', spoken: 'chəən kháp', meaning: 'Please, come on in.' }, user: { script: 'นั่งตรงนี้ได้ไหมคะ?', spoken: 'nâng dtrong-níi dâi mǎi khá?', meaning: 'Can I sit here?' } },
+          { itemId: 'ST_yaak_gin', partner: { script: 'ได้ครับ วันนี้อยากกินอะไรครับ?', spoken: 'dâi kháp, wan-níi yàak gin à-rai kháp?', meaning: 'Sure! What do you feel like eating today?' }, user: { script: 'อยากกินก๋วยเตี๋ยวค่ะ', spoken: 'yàak gin gǔai-dtǐao khâ', meaning: 'I\'d like to eat noodles.' } },
+          { itemId: 'ST_khoo_noi', partner: { script: 'รับน้ำไหมครับ?', spoken: 'ráp nám mǎi kháp?', meaning: 'Want some water?' }, user: { script: 'ขอน้ำหน่อยค่ะ', spoken: 'khɔ̌ɔ nám nɔ̀i khâ', meaning: 'Some water, please.' } },
+          { itemId: 'ST_dtong_roo', partner: { script: 'วันนี้คนเยอะครับ', spoken: 'wan-níi khon yə́ kháp', meaning: 'Lots of people today.' }, user: { script: 'ต้องรอไหมคะ?', spoken: 'dtɔ̂ng rɔɔ mǎi khá?', meaning: 'Do I have to wait?' } }
+        ],
+        overdrive: [
+          { itemId: 'ST_dai_mai_pattern', partner: { script: 'เชิญครับ', spoken: 'chəən kháp', meaning: 'Please, come on in.' }, user: { script: 'นั่งตรงนี้ได้ไหมคะ?', spoken: 'nâng dtrong-níi dâi mǎi khá?', meaning: 'Can I sit here?' } },
+          { itemId: 'ST_yaak_gin', partner: { script: 'ได้ครับ วันนี้อยากกินอะไรครับ มีก๋วยเตี๋ยว ข้าวผัด ส้มตำครับ', spoken: 'dâi kháp, wan-níi yàak gin à-rai kháp? mii gǔai-dtǐao, khâao-phàt, sôm-dtam kháp', meaning: 'Sure! What do you feel like eating? We have noodles, fried rice, papaya salad.' }, user: { script: 'อยากกินก๋วยเตี๋ยวค่ะ', spoken: 'yàak gin gǔai-dtǐao khâ', meaning: 'I\'d like to eat noodles.' } },
+          { itemId: 'ST_khoo_noi', partner: { script: 'รับน้ำไหมครับ?', spoken: 'ráp nám mǎi kháp?', meaning: 'Want some water?' }, user: { script: 'ขอน้ำหน่อยค่ะ', spoken: 'khɔ̌ɔ nám nɔ̀i khâ', meaning: 'Some water, please.' } },
+          { itemId: 'ST_dtong_roo', partner: { script: 'วันนี้คนเยอะครับ', spoken: 'wan-níi khon yə́ kháp', meaning: 'Lots of people today.' }, user: { script: 'ต้องรอไหมคะ?', spoken: 'dtɔ̂ng rɔɔ mǎi khá?', meaning: 'Do I have to wait?' } },
+          { itemId: 'ST_dai_mai_pattern', partner: { script: 'นี่ก๋วยเตี๋ยวครับ เชิญครับ', spoken: 'nîi gǔai-dtǐao kháp, chəən kháp', meaning: 'Here\'s your noodles — enjoy!' }, user: { script: 'ขอช้อนได้ไหมคะ?', spoken: 'khɔ̌ɔ chɔ́ɔn dâi mǎi khá?', meaning: 'Could I have a spoon?' } }
+        ]
+      },
+      s2_c1: {
+        easier: [
+          { itemId: 'ST_num_1_3', partner: { script: 'ขนมอันนี้ เอากี่อันคะ?', spoken: 'khà-nǒm an níi, ao gìi an khá?', meaning: 'How many of these sweets would you like?' }, user: { script: 'ขอสองอันค่ะ', spoken: 'khɔ̌ɔ sɔ̌ɔng an khâ', meaning: 'Two, please.' } },
+          { itemId: 'ST_num_4_6', partner: { script: 'แล้วคุกกี้ล่ะคะ กี่อันดีคะ?', spoken: 'láaeo khúk-gîi lâ khá, gìi an dii khá?', meaning: 'And the cookies — how many shall I give you?' }, user: { script: 'ขอสี่อันค่ะ', spoken: 'khɔ̌ɔ sìi an khâ', meaning: 'Four, please.' } }
+        ],
+        standard: [
+          { itemId: 'ST_num_1_3', partner: { script: 'สวัสดีค่ะ ขนมปังไส้ครีมอันนี้ เอากี่อันคะ?', spoken: 'sà-wàt-dii khâ, khà-nǒm-bpang sâi khriim an níi, ao gìi an khá?', meaning: 'Hello! How many of these cream buns would you like?' }, user: { script: 'ขอสองอันค่ะ', spoken: 'khɔ̌ɔ sɔ̌ɔng an khâ', meaning: 'Two, please.' } },
+          { itemId: 'ST_num_4_6', partner: { script: 'แล้วขนมปังไส้หมูล่ะคะ กี่อันดีคะ?', spoken: 'láaeo khà-nǒm-bpang sâi mǔu lâ khá, gìi an dii khá?', meaning: 'And the pork buns — how many shall I give you?' }, user: { script: 'ขอสี่อันค่ะ', spoken: 'khɔ̌ɔ sìi an khâ', meaning: 'Four, please.' } },
+          { itemId: 'ST_num_7_10', partner: { script: 'คุกกี้ด้วยไหมคะ เอากี่อันดีคะ?', spoken: 'khúk-gîi dûai mǎi khá, ao gìi an dii khá?', meaning: 'Cookies too? How many would you like?' }, user: { script: 'ขอสิบอันค่ะ', spoken: 'khɔ̌ɔ sìp an khâ', meaning: 'Ten, please.' } }
+        ],
+        harder: [
+          { itemId: 'ST_num_1_3', partner: { script: 'สวัสดีค่ะ ขนมปังไส้ครีมอันนี้ เอากี่อันคะ?', spoken: 'sà-wàt-dii khâ, khà-nǒm-bpang sâi khriim an níi, ao gìi an khá?', meaning: 'Hello! How many of these cream buns would you like?' }, user: { script: 'ขอสองอันค่ะ', spoken: 'khɔ̌ɔ sɔ̌ɔng an khâ', meaning: 'Two, please.' } },
+          { itemId: 'ST_num_4_6', partner: { script: 'แล้วขนมปังไส้หมูล่ะคะ กี่อันดีคะ?', spoken: 'láaeo khà-nǒm-bpang sâi mǔu lâ khá, gìi an dii khá?', meaning: 'And the pork buns — how many shall I give you?' }, user: { script: 'ขอสี่อันค่ะ', spoken: 'khɔ̌ɔ sìi an khâ', meaning: 'Four, please.' } },
+          { itemId: 'ST_num_7_10', partner: { script: 'คุกกี้ด้วยไหมคะ เอากี่อันดีคะ?', spoken: 'khúk-gîi dûai mǎi khá, ao gìi an dii khá?', meaning: 'Cookies too? How many would you like?' }, user: { script: 'ขอสิบอันค่ะ', spoken: 'khɔ̌ɔ sìp an khâ', meaning: 'Ten, please.' } },
+          { itemId: 'ST_num_tens', partner: { script: 'ทั้งหมดร้อยบาทค่ะ', spoken: 'tháng-mòt rɔ́ɔi bàat khâ', meaning: '100 baht in total.' }, user: { script: 'ร้อยบาทใช่ไหมคะ?', spoken: 'rɔ́ɔi bàat châi mǎi khá?', meaning: 'One hundred baht, right?' } }
+        ],
+        overdrive: [
+          { itemId: 'ST_num_1_3', partner: { script: 'สวัสดีค่ะ ขนมปังไส้ครีมอันนี้ เอากี่อันคะ?', spoken: 'sà-wàt-dii khâ, khà-nǒm-bpang sâi khriim an níi, ao gìi an khá?', meaning: 'Hello! How many of these cream buns would you like?' }, user: { script: 'ขอสองอันค่ะ', spoken: 'khɔ̌ɔ sɔ̌ɔng an khâ', meaning: 'Two, please.' } },
+          { itemId: 'ST_num_4_6', partner: { script: 'แล้วขนมปังไส้หมูล่ะคะ กี่อันดีคะ?', spoken: 'láaeo khà-nǒm-bpang sâi mǔu lâ khá, gìi an dii khá?', meaning: 'And the pork buns — how many shall I give you?' }, user: { script: 'ขอสี่อันค่ะ', spoken: 'khɔ̌ɔ sìi an khâ', meaning: 'Four, please.' } },
+          { itemId: 'ST_num_7_10', partner: { script: 'คุกกี้ด้วยไหมคะ เอากี่อันดีคะ?', spoken: 'khúk-gîi dûai mǎi khá, ao gìi an dii khá?', meaning: 'Cookies too? How many would you like?' }, user: { script: 'ขอสิบอันค่ะ', spoken: 'khɔ̌ɔ sìp an khâ', meaning: 'Ten, please.' } },
+          { itemId: 'ST_num_1_3', partner: { script: 'ชาเย็นด้วยไหมคะ เอากี่แก้วคะ?', spoken: 'chaa-yen dûai mǎi khá, ao gìi gâaeo khá?', meaning: 'Iced tea too? How many glasses?' }, user: { script: 'ขอสามแก้วค่ะ', spoken: 'khɔ̌ɔ sǎam gâaeo khâ', meaning: 'Three glasses, please.' } },
+          { itemId: 'ST_num_tens', partner: { script: 'ทั้งหมดร้อยห้าสิบบาทค่ะ', spoken: 'tháng-mòt rɔ́ɔi hâa-sìp bàat khâ', meaning: '150 baht in total.' }, user: { script: 'ร้อยห้าสิบบาทใช่ไหมคะ?', spoken: 'rɔ́ɔi hâa-sìp bàat châi mǎi khá?', meaning: '150 baht, right?' } }
+        ]
+      },
+      s2_c2: {
+        easier: [
+          { itemId: 'ST_gii_khon', partner: { script: 'สวัสดีค่ะ กี่คนคะ?', spoken: 'sà-wàt-dii khâ, gìi khon khá?', meaning: 'Hello! How many people?' }, user: { script: 'สองคนค่ะ', spoken: 'sɔ̌ɔng khon khâ', meaning: 'Two people.' } },
+          { itemId: 'ST_song_gaeo', partner: { script: 'รับเครื่องดื่มอะไรดีคะ?', spoken: 'ráp khrɯ̂ang-dɯ̀ɯm à-rai dii khá?', meaning: 'What would you like to drink?' }, user: { script: 'ชาเย็นสองแก้วค่ะ', spoken: 'chaa-yen sɔ̌ɔng gâaeo khâ', meaning: 'Two iced teas, please.' } }
+        ],
+        standard: [
+          { itemId: 'ST_gii_khon', partner: { script: 'สวัสดีค่ะ กี่คนคะ?', spoken: 'sà-wàt-dii khâ, gìi khon khá?', meaning: 'Hello! How many people?' }, user: { script: 'สองคนค่ะ', spoken: 'sɔ̌ɔng khon khâ', meaning: 'Two people.' } },
+          { itemId: 'ST_song_gaeo', partner: { script: 'รับเครื่องดื่มอะไรดีคะ?', spoken: 'ráp khrɯ̂ang-dɯ̀ɯm à-rai dii khá?', meaning: 'What would you like to drink?' }, user: { script: 'ชาเย็นสองแก้วค่ะ', spoken: 'chaa-yen sɔ̌ɔng gâaeo khâ', meaning: 'Two iced teas, please.' } },
+          { itemId: 'ST_jaan_chaam', partner: { script: 'แล้วรับอาหารด้วยไหมคะ?', spoken: 'láaeo ráp aa-hǎan dûai mǎi khá?', meaning: 'And would you like some food?' }, user: { script: 'ก๋วยเตี๋ยวสองชามค่ะ', spoken: 'gǔai-dtǐao sɔ̌ɔng chaam khâ', meaning: 'Two bowls of noodles, please.' } }
+        ],
+        harder: [
+          { itemId: 'ST_gii_khon', partner: { script: 'สวัสดีค่ะ กี่คนคะ?', spoken: 'sà-wàt-dii khâ, gìi khon khá?', meaning: 'Hello! How many people?' }, user: { script: 'สองคนค่ะ', spoken: 'sɔ̌ɔng khon khâ', meaning: 'Two people.' } },
+          { itemId: 'ST_song_gaeo', partner: { script: 'รับเครื่องดื่มอะไรดีคะ?', spoken: 'ráp khrɯ̂ang-dɯ̀ɯm à-rai dii khá?', meaning: 'What would you like to drink?' }, user: { script: 'ชาเย็นสองแก้วค่ะ', spoken: 'chaa-yen sɔ̌ɔng gâaeo khâ', meaning: 'Two iced teas, please.' } },
+          { itemId: 'ST_jaan_chaam', partner: { script: 'แล้วรับอาหารด้วยไหมคะ?', spoken: 'láaeo ráp aa-hǎan dûai mǎi khá?', meaning: 'And would you like some food?' }, user: { script: 'ก๋วยเตี๋ยวสองชามค่ะ', spoken: 'gǔai-dtǐao sɔ̌ɔng chaam khâ', meaning: 'Two bowls of noodles, please.' } },
+          { itemId: 'ST_an_nii_nan', partner: { script: 'ของหวานเอาไหมคะ? ดูในเมนูได้เลยค่ะ', spoken: 'khɔ̌ɔng-wǎan ao mǎi khá? duu nai mee-nuu dâi loei khâ', meaning: 'Want dessert? Have a look at the menu.' }, user: { script: 'เอาอันนี้ค่ะ', spoken: 'ao an níi khâ', meaning: 'I\'ll take this one.' } }
+        ],
+        overdrive: [
+          { itemId: 'ST_gii_khon', partner: { script: 'สวัสดีค่ะ กี่คนคะ?', spoken: 'sà-wàt-dii khâ, gìi khon khá?', meaning: 'Hello! How many people?' }, user: { script: 'สองคนค่ะ', spoken: 'sɔ̌ɔng khon khâ', meaning: 'Two people.' } },
+          { itemId: 'ST_song_gaeo', partner: { script: 'รับเครื่องดื่มอะไรดีคะ?', spoken: 'ráp khrɯ̂ang-dɯ̀ɯm à-rai dii khá?', meaning: 'What would you like to drink?' }, user: { script: 'ชาเย็นสองแก้วค่ะ', spoken: 'chaa-yen sɔ̌ɔng gâaeo khâ', meaning: 'Two iced teas, please.' } },
+          { itemId: 'ST_jaan_chaam', partner: { script: 'แล้วรับอาหารด้วยไหมคะ?', spoken: 'láaeo ráp aa-hǎan dûai mǎi khá?', meaning: 'And would you like some food?' }, user: { script: 'ก๋วยเตี๋ยวสองชามค่ะ', spoken: 'gǔai-dtǐao sɔ̌ɔng chaam khâ', meaning: 'Two bowls of noodles, please.' } },
+          { itemId: 'ST_jaan_chaam', partner: { script: 'เพิ่มข้าวผัดไหมคะ?', spoken: 'phôem khâao-phàt mǎi khá?', meaning: 'Would you like to add fried rice?' }, user: { script: 'ข้าวผัดหนึ่งจานค่ะ', spoken: 'khâao-phàt nɯ̀ng jaan khâ', meaning: 'One plate of fried rice, please.' } },
+          { itemId: 'ST_an_nii_nan', partner: { script: 'ของหวานเอาไหมคะ? ดูในเมนูได้เลยค่ะ', spoken: 'khɔ̌ɔng-wǎan ao mǎi khá? duu nai mee-nuu dâi loei khâ', meaning: 'Want dessert? Have a look at the menu.' }, user: { script: 'เอาอันนี้ค่ะ', spoken: 'ao an níi khâ', meaning: 'I\'ll take this one.' } }
+        ]
+      },
+      s2_c3: {
+        easier: [
+          { itemId: 'ST_gii_moong', partner: { script: 'วันนี้ปิดเร็วนะคะ', spoken: 'wan-níi bpìt reo ná khá', meaning: 'We close early today.' }, user: { script: 'ปิดกี่โมงคะ?', spoken: 'bpìt gìi moong khá?', meaning: 'What time do you close?' } },
+          { itemId: 'ST_wan_nii_phrung', partner: { script: 'ปิดบ่ายสามโมงค่ะ จะมาเมื่อไหร่คะ?', spoken: 'bpìt bàai sǎam moong khâ, jà maa mɯ̂a-lài khá?', meaning: 'We close at 3 pm. When will you come?' }, user: { script: 'พรุ่งนี้ค่ะ', spoken: 'phrûng-níi khâ', meaning: 'Tomorrow.' } }
+        ],
+        standard: [
+          { itemId: 'ST_gii_moong', partner: { script: 'วันนี้ปิดเร็วนะคะ', spoken: 'wan-níi bpìt reo ná khá', meaning: 'We close early today.' }, user: { script: 'ปิดกี่โมงคะ?', spoken: 'bpìt gìi moong khá?', meaning: 'What time do you close?' } },
+          { itemId: 'ST_wan_nii_phrung', partner: { script: 'ปิดบ่ายสามโมงค่ะ จะมาเมื่อไหร่คะ?', spoken: 'bpìt bàai sǎam moong khâ, jà maa mɯ̂a-lài khá?', meaning: 'We close at 3 pm. When will you come?' }, user: { script: 'พรุ่งนี้ค่ะ', spoken: 'phrûng-níi khâ', meaning: 'Tomorrow.' } },
+          { itemId: 'ST_time_say', partner: { script: 'ได้ค่ะ พรุ่งนี้เปิดแปดโมงเช้า จะมารับกี่โมงคะ?', spoken: 'dâi khâ, phrûng-níi bpə̀ət bpɛ̀ɛt moong cháao, jà maa ráp gìi moong khá?', meaning: 'OK! We open at 8 am tomorrow — what time will you pick up?' }, user: { script: 'บ่ายสองโมงค่ะ', spoken: 'bàai sɔ̌ɔng moong khâ', meaning: '2 pm.' } }
+        ],
+        harder: [
+          { itemId: 'ST_gii_moong', partner: { script: 'วันนี้ปิดเร็วนะคะ', spoken: 'wan-níi bpìt reo ná khá', meaning: 'We close early today.' }, user: { script: 'ปิดกี่โมงคะ?', spoken: 'bpìt gìi moong khá?', meaning: 'What time do you close?' } },
+          { itemId: 'ST_wan_nii_phrung', partner: { script: 'ปิดบ่ายสามโมงค่ะ จะมาเมื่อไหร่คะ?', spoken: 'bpìt bàai sǎam moong khâ, jà maa mɯ̂a-lài khá?', meaning: 'We close at 3 pm. When will you come?' }, user: { script: 'พรุ่งนี้ค่ะ', spoken: 'phrûng-níi khâ', meaning: 'Tomorrow.' } },
+          { itemId: 'ST_chao_baai_yen', partner: { script: 'ได้ค่ะ พรุ่งนี้เปิดแปดโมงเช้า มารับเช้า บ่าย หรือเย็นดีคะ?', spoken: 'dâi khâ, phrûng-níi bpə̀ət bpɛ̀ɛt moong cháao, maa ráp cháao, bàai, rɯ̌ɯ yen dii khá?', meaning: 'OK! We open at 8 am tomorrow — morning, afternoon or evening pick-up?' }, user: { script: 'บ่ายค่ะ', spoken: 'bàai khâ', meaning: 'Afternoon, please.' } },
+          { itemId: 'ST_time_say', partner: { script: 'บ่ายกี่โมงดีคะ?', spoken: 'bàai gìi moong dii khá?', meaning: 'What time in the afternoon?' }, user: { script: 'บ่ายสองโมงค่ะ', spoken: 'bàai sɔ̌ɔng moong khâ', meaning: '2 pm.' } }
+        ],
+        overdrive: [
+          { itemId: 'ST_gii_moong', partner: { script: 'วันนี้ปิดเร็วนะคะ', spoken: 'wan-níi bpìt reo ná khá', meaning: 'We close early today.' }, user: { script: 'ปิดกี่โมงคะ?', spoken: 'bpìt gìi moong khá?', meaning: 'What time do you close?' } },
+          { itemId: 'ST_wan_nii_phrung', partner: { script: 'ปิดบ่ายสามโมงค่ะ จะมาเมื่อไหร่คะ?', spoken: 'bpìt bàai sǎam moong khâ, jà maa mɯ̂a-lài khá?', meaning: 'We close at 3 pm. When will you come?' }, user: { script: 'พรุ่งนี้ค่ะ', spoken: 'phrûng-níi khâ', meaning: 'Tomorrow.' } },
+          { itemId: 'ST_chao_baai_yen', partner: { script: 'ได้ค่ะ พรุ่งนี้เปิดแปดโมงเช้า มารับเช้า บ่าย หรือเย็นดีคะ?', spoken: 'dâi khâ, phrûng-níi bpə̀ət bpɛ̀ɛt moong cháao, maa ráp cháao, bàai, rɯ̌ɯ yen dii khá?', meaning: 'OK! We open at 8 am tomorrow — morning, afternoon or evening pick-up?' }, user: { script: 'บ่ายค่ะ', spoken: 'bàai khâ', meaning: 'Afternoon, please.' } },
+          { itemId: 'ST_time_say', partner: { script: 'บ่ายกี่โมงดีคะ?', spoken: 'bàai gìi moong dii khá?', meaning: 'What time in the afternoon?' }, user: { script: 'บ่ายสองโมงค่ะ', spoken: 'bàai sɔ̌ɔng moong khâ', meaning: '2 pm.' } },
+          { itemId: 'ST_muea_rai', partner: { script: 'พรุ่งนี้พี่เจ้าของร้านจะมาที่ร้านด้วยค่ะ', spoken: 'phrûng-níi phîi jâo-khɔ̌ɔng ráan jà maa thîi ráan dûai khâ', meaning: 'The owner will be at the shop tomorrow too.' }, user: { script: 'มาเมื่อไหร่คะ?', spoken: 'maa mɯ̂a-lài khá?', meaning: 'When is she coming?' } }
+        ]
+      },
+      s3_c1: {
+        easier: [
+          { itemId: 'ST_bpai_nai', partner: { script: 'สวัสดีครับ ไปไหนครับ?', spoken: 'sà-wàt-dii kháp, bpai nǎi kháp?', meaning: 'Hello! Where are you going?' }, user: { script: 'ไปตลาดค่ะ', spoken: 'bpai dtà-làat khâ', meaning: 'To the market.' } },
+          { itemId: 'ST_klai_mai', partner: { script: 'ตลาดอยู่ทางโน้นครับ', spoken: 'dtà-làat yùu thaang nóon kháp', meaning: 'The market is over that way.' }, user: { script: 'ไกลไหมคะ?', spoken: 'glai mǎi khá?', meaning: 'Is it far?' } }
+        ],
+        standard: [
+          { itemId: 'ST_bpai_nai', partner: { script: 'สวัสดีครับ ไปไหนครับ?', spoken: 'sà-wàt-dii kháp, bpai nǎi kháp?', meaning: 'Hello! Where are you going?' }, user: { script: 'ไปตลาดค่ะ', spoken: 'bpai dtà-làat khâ', meaning: 'To the market.' } },
+          { itemId: 'ST_klai_mai', partner: { script: 'ตลาดอยู่ทางโน้นครับ', spoken: 'dtà-làat yùu thaang nóon kháp', meaning: 'The market is over that way.' }, user: { script: 'ไกลไหมคะ?', spoken: 'glai mǎi khá?', meaning: 'Is it far?' } },
+          { itemId: 'ST_an_nai', partner: { script: 'ในแผนที่มีสองทางครับ เอาอันไหนครับ?', spoken: 'nai pɛ̌ɛn-thîi mii sɔ̌ɔng thaang kháp, ao an nǎi kháp?', meaning: 'The map shows two routes — which one?' }, user: { script: 'อันนี้ค่ะ', spoken: 'an níi khâ', meaning: 'This one.' } }
+        ],
+        harder: [
+          { itemId: 'ST_bpai_nai', partner: { script: 'สวัสดีครับ ไปไหนครับ?', spoken: 'sà-wàt-dii kháp, bpai nǎi kháp?', meaning: 'Hello! Where are you going?' }, user: { script: 'ไปตลาดค่ะ', spoken: 'bpai dtà-làat khâ', meaning: 'To the market.' } },
+          { itemId: 'ST_klai_mai', partner: { script: 'ตลาดอยู่ทางโน้นครับ', spoken: 'dtà-làat yùu thaang nóon kháp', meaning: 'The market is over that way.' }, user: { script: 'ไกลไหมคะ?', spoken: 'glai mǎi khá?', meaning: 'Is it far?' } },
+          { itemId: 'ST_an_nai', partner: { script: 'ในแผนที่มีสองทางครับ เอาอันไหนครับ?', spoken: 'nai pɛ̌ɛn-thîi mii sɔ̌ɔng thaang kháp, ao an nǎi kháp?', meaning: 'The map shows two routes — which one?' }, user: { script: 'อันนี้ค่ะ', spoken: 'an níi khâ', meaning: 'This one.' } },
+          { itemId: 'ST_yuu_thii_nai', partner: { script: 'ใกล้ถึงตลาดแล้วครับ', spoken: 'glâi thɯ̌ng dtà-làat láaeo kháp', meaning: 'We\'re almost at the market.' }, user: { script: 'เซเว่นอยู่ที่ไหนคะ?', spoken: 'see-wêen yùu thîi-nǎi khá?', meaning: 'Where is the 7-Eleven?' } }
+        ],
+        overdrive: [
+          { itemId: 'ST_bpai_nai', partner: { script: 'สวัสดีครับ ไปไหนครับ?', spoken: 'sà-wàt-dii kháp, bpai nǎi kháp?', meaning: 'Hello! Where are you going?' }, user: { script: 'ไปตลาดค่ะ', spoken: 'bpai dtà-làat khâ', meaning: 'To the market.' } },
+          { itemId: 'ST_klai_mai', partner: { script: 'ตลาดอยู่ทางโน้นครับ', spoken: 'dtà-làat yùu thaang nóon kháp', meaning: 'The market is over that way.' }, user: { script: 'ไกลไหมคะ?', spoken: 'glai mǎi khá?', meaning: 'Is it far?' } },
+          { itemId: 'ST_an_nai', partner: { script: 'ในแผนที่มีสองทางครับ เอาอันไหนครับ?', spoken: 'nai pɛ̌ɛn-thîi mii sɔ̌ɔng thaang kháp, ao an nǎi kháp?', meaning: 'The map shows two routes — which one?' }, user: { script: 'อันนี้ค่ะ', spoken: 'an níi khâ', meaning: 'This one.' } },
+          { itemId: 'ST_yuu_thii_nai', partner: { script: 'ใกล้ถึงตลาดแล้วครับ', spoken: 'glâi thɯ̌ng dtà-làat láaeo kháp', meaning: 'We\'re almost at the market.' }, user: { script: 'เซเว่นอยู่ที่ไหนคะ?', spoken: 'see-wêen yùu thîi-nǎi khá?', meaning: 'Where is the 7-Eleven?' } },
+          { itemId: 'ST_bpai_nai', partner: { script: 'ถึงแล้วครับ ไปไหนต่อครับ?', spoken: 'thɯ̌ng láaeo kháp, bpai nǎi dtɔ̀ɔ kháp?', meaning: 'We’re here! Where to next?' }, user: { script: 'ไปวัดค่ะ', spoken: 'bpai wát khâ', meaning: 'To the temple.' } }
+        ]
+      },
+      s3_c2: {
+        easier: [
+          { itemId: 'ST_hong_nam', partner: { script: 'จอดที่ปั๊มน้ำมันแป๊บนึงนะครับ', spoken: 'jɔ̀ɔt thîi bpám nám-man bpɛ́p nɯng ná kháp', meaning: 'I\'ll stop at the gas station for a moment.' }, user: { script: 'ห้องน้ำอยู่ที่ไหนคะ?', spoken: 'hɔ̂ng-nám yùu thîi-nǎi khá?', meaning: 'Where is the toilet?' } },
+          { itemId: 'ST_khaang_dtrong_khaam', partner: { script: 'ห้องน้ำอยู่ข้างๆ เซเว่นครับ', spoken: 'hɔ̂ng-nám yùu khâang-khâang see-wêen kháp', meaning: 'The toilet is next to the 7-Eleven.' }, user: { script: 'ข้างๆ เซเว่นใช่ไหมคะ?', spoken: 'khâang-khâang see-wêen châi mǎi khá?', meaning: 'Next to the 7-Eleven, right?' } }
+        ],
+        standard: [
+          { itemId: 'ST_hong_nam', partner: { script: 'จอดที่ปั๊มน้ำมันแป๊บนึงนะครับ', spoken: 'jɔ̀ɔt thîi bpám nám-man bpɛ́p nɯng ná kháp', meaning: 'I\'ll stop at the gas station for a moment.' }, user: { script: 'ห้องน้ำอยู่ที่ไหนคะ?', spoken: 'hɔ̂ng-nám yùu thîi-nǎi khá?', meaning: 'Where is the toilet?' } },
+          { itemId: 'ST_khaang_dtrong_khaam', partner: { script: 'ห้องน้ำอยู่ข้างๆ เซเว่นครับ', spoken: 'hɔ̂ng-nám yùu khâang-khâang see-wêen kháp', meaning: 'The toilet is next to the 7-Eleven.' }, user: { script: 'ข้างๆ เซเว่นใช่ไหมคะ?', spoken: 'khâang-khâang see-wêen châi mǎi khá?', meaning: 'Next to the 7-Eleven, right?' } },
+          { itemId: 'ST_doen_dai_mai', partner: { script: 'ตลาดอยู่ตรงข้ามถนนครับ', spoken: 'dtà-làat yùu dtrong-khâam thà-nǒn kháp', meaning: 'The market is across the road.' }, user: { script: 'เดินไปได้ไหมคะ?', spoken: 'dəən bpai dâi mǎi khá?', meaning: 'Can I walk there?' } }
+        ],
+        harder: [
+          { itemId: 'ST_hong_nam', partner: { script: 'จอดที่ปั๊มน้ำมันแป๊บนึงนะครับ', spoken: 'jɔ̀ɔt thîi bpám nám-man bpɛ́p nɯng ná kháp', meaning: 'I\'ll stop at the gas station for a moment.' }, user: { script: 'ห้องน้ำอยู่ที่ไหนคะ?', spoken: 'hɔ̂ng-nám yùu thîi-nǎi khá?', meaning: 'Where is the toilet?' } },
+          { itemId: 'ST_khaang_dtrong_khaam', partner: { script: 'ห้องน้ำอยู่ข้างๆ เซเว่นครับ', spoken: 'hɔ̂ng-nám yùu khâang-khâang see-wêen kháp', meaning: 'The toilet is next to the 7-Eleven.' }, user: { script: 'ข้างๆ เซเว่นใช่ไหมคะ?', spoken: 'khâang-khâang see-wêen châi mǎi khá?', meaning: 'Next to the 7-Eleven, right?' } },
+          { itemId: 'ST_doen_dai_mai', partner: { script: 'ตลาดอยู่ตรงข้ามถนนครับ', spoken: 'dtà-làat yùu dtrong-khâam thà-nǒn kháp', meaning: 'The market is across the road.' }, user: { script: 'เดินไปได้ไหมคะ?', spoken: 'dəən bpai dâi mǎi khá?', meaning: 'Can I walk there?' } },
+          { itemId: 'ST_khaang_dtrong_khaam', partner: { script: 'ได้ครับ ข้ามถนนไปเลยครับ', spoken: 'dâi kháp, khâam thà-nǒn bpai loei kháp', meaning: 'Sure — just cross the road.' }, user: { script: 'ตลาดอยู่ตรงข้ามเซเว่นใช่ไหมคะ?', spoken: 'dtà-làat yùu dtrong-khâam see-wêen châi mǎi khá?', meaning: 'The market is opposite the 7-Eleven, right?' } }
+        ],
+        overdrive: [
+          { itemId: 'ST_hong_nam', partner: { script: 'จอดที่ปั๊มน้ำมันแป๊บนึงนะครับ', spoken: 'jɔ̀ɔt thîi bpám nám-man bpɛ́p nɯng ná kháp', meaning: 'I\'ll stop at the gas station for a moment.' }, user: { script: 'ห้องน้ำอยู่ที่ไหนคะ?', spoken: 'hɔ̂ng-nám yùu thîi-nǎi khá?', meaning: 'Where is the toilet?' } },
+          { itemId: 'ST_khaang_dtrong_khaam', partner: { script: 'ห้องน้ำอยู่ข้างๆ เซเว่นครับ', spoken: 'hɔ̂ng-nám yùu khâang-khâang see-wêen kháp', meaning: 'The toilet is next to the 7-Eleven.' }, user: { script: 'ข้างๆ เซเว่นใช่ไหมคะ?', spoken: 'khâang-khâang see-wêen châi mǎi khá?', meaning: 'Next to the 7-Eleven, right?' } },
+          { itemId: 'ST_doen_dai_mai', partner: { script: 'ตลาดอยู่ตรงข้ามถนนครับ', spoken: 'dtà-làat yùu dtrong-khâam thà-nǒn kháp', meaning: 'The market is across the road.' }, user: { script: 'เดินไปได้ไหมคะ?', spoken: 'dəən bpai dâi mǎi khá?', meaning: 'Can I walk there?' } },
+          { itemId: 'ST_khaang_dtrong_khaam', partner: { script: 'ได้ครับ ข้ามถนนไปเลยครับ', spoken: 'dâi kháp, khâam thà-nǒn bpai loei kháp', meaning: 'Sure — just cross the road.' }, user: { script: 'ตลาดอยู่ตรงข้ามเซเว่นใช่ไหมคะ?', spoken: 'dtà-làat yùu dtrong-khâam see-wêen châi mǎi khá?', meaning: 'The market is opposite the 7-Eleven, right?' } },
+          { itemId: 'ST_doen_dai_mai', partner: { script: 'ใช่ครับ จากตลาดจะไปวัดต่อไหมครับ?', spoken: 'châi kháp, jàak dtà-làat jà bpai wát dtɔ̀ɔ mǎi kháp?', meaning: 'Right! Heading to the temple afterwards?' }, user: { script: 'วัดเดินไปได้ไหมคะ?', spoken: 'wát dəən bpai dâi mǎi khá?', meaning: 'Can I walk to the temple?' } }
+        ]
+      },
+      s4_c1: {
+        easier: [
+          { itemId: 'ST_phom_chan', partner: { script: 'ผมสั่งชาเย็นนะครับ คุณเอาอะไรครับ?', spoken: 'phǒm sàng chaa-yen ná kháp, khun ao à-rai kháp?', meaning: 'I\'m having iced tea — what will you have?' }, user: { script: 'ฉันเอากาแฟค่ะ', spoken: 'chǎn ao gaa-fɛɛ khâ', meaning: 'I\'ll have coffee.' } },
+          { itemId: 'ST_khrai', partner: { script: 'มีคนโทรมาครับ', spoken: 'mii khon too maa kháp', meaning: 'Someone\'s calling.' }, user: { script: 'ใครคะ?', spoken: 'khrai khá?', meaning: 'Who is it?' } }
+        ],
+        standard: [
+          { itemId: 'ST_phom_chan', partner: { script: 'ผมสั่งชาเย็นนะครับ คุณเอาอะไรครับ?', spoken: 'phǒm sàng chaa-yen ná kháp, khun ao à-rai kháp?', meaning: 'I\'m having iced tea — what will you have?' }, user: { script: 'ฉันเอากาแฟค่ะ', spoken: 'chǎn ao gaa-fɛɛ khâ', meaning: 'I\'ll have coffee.' } },
+          { itemId: 'ST_khrai', partner: { script: 'มีคนโทรมาครับ', spoken: 'mii khon too maa kháp', meaning: 'Someone\'s calling.' }, user: { script: 'ใครคะ?', spoken: 'khrai khá?', meaning: 'Who is it?' } },
+          { itemId: 'ST_khun_khao', partner: { script: 'พี่โอ๊ตครับ เขาจะมาช้านะ', spoken: 'phîi óot kháp, khǎo jà maa cháa ná', meaning: 'It\'s Oat — he\'ll be late.' }, user: { script: 'เขามาเมื่อไหร่คะ?', spoken: 'khǎo maa mɯ̂a-lài khá?', meaning: 'When is he coming?' } }
+        ],
+        harder: [
+          { itemId: 'ST_phom_chan', partner: { script: 'ผมสั่งชาเย็นนะครับ คุณเอาอะไรครับ?', spoken: 'phǒm sàng chaa-yen ná kháp, khun ao à-rai kháp?', meaning: 'I\'m having iced tea — what will you have?' }, user: { script: 'ฉันเอากาแฟค่ะ', spoken: 'chǎn ao gaa-fɛɛ khâ', meaning: 'I\'ll have coffee.' } },
+          { itemId: 'ST_khrai', partner: { script: 'มีคนโทรมาครับ', spoken: 'mii khon too maa kháp', meaning: 'Someone\'s calling.' }, user: { script: 'ใครคะ?', spoken: 'khrai khá?', meaning: 'Who is it?' } },
+          { itemId: 'ST_khun_khao', partner: { script: 'พี่โอ๊ตครับ เขาจะมาช้านะ', spoken: 'phîi óot kháp, khǎo jà maa cháa ná', meaning: 'It\'s Oat — he\'ll be late.' }, user: { script: 'เขามาเมื่อไหร่คะ?', spoken: 'khǎo maa mɯ̂a-lài khá?', meaning: 'When is he coming?' } },
+          { itemId: 'ST_khong_khrai', partner: { script: 'มีกระเป๋าวางอยู่ที่โต๊ะ อันนี้ของใครครับ?', spoken: 'mii grà-bpǎo waang yùu thîi dtó, an níi khɔ̌ɔng khrai kháp?', meaning: 'There\'s a bag on the table — whose is this?' }, user: { script: 'ของฉันค่ะ', spoken: 'khɔ̌ɔng chǎn khâ', meaning: 'It\'s mine.' } }
+        ],
+        overdrive: [
+          { itemId: 'ST_phom_chan', partner: { script: 'ผมสั่งชาเย็นนะครับ คุณเอาอะไรครับ?', spoken: 'phǒm sàng chaa-yen ná kháp, khun ao à-rai kháp?', meaning: 'I\'m having iced tea — what will you have?' }, user: { script: 'ฉันเอากาแฟค่ะ', spoken: 'chǎn ao gaa-fɛɛ khâ', meaning: 'I\'ll have coffee.' } },
+          { itemId: 'ST_khrai', partner: { script: 'มีคนโทรมาครับ', spoken: 'mii khon too maa kháp', meaning: 'Someone\'s calling.' }, user: { script: 'ใครคะ?', spoken: 'khrai khá?', meaning: 'Who is it?' } },
+          { itemId: 'ST_khun_khao', partner: { script: 'พี่โอ๊ตครับ เขาจะมาช้านะ', spoken: 'phîi óot kháp, khǎo jà maa cháa ná', meaning: 'It\'s Oat — he\'ll be late.' }, user: { script: 'เขามาเมื่อไหร่คะ?', spoken: 'khǎo maa mɯ̂a-lài khá?', meaning: 'When is he coming?' } },
+          { itemId: 'ST_khong_khrai', partner: { script: 'มีกระเป๋าวางอยู่ที่โต๊ะ อันนี้ของใครครับ?', spoken: 'mii grà-bpǎo waang yùu thîi dtó, an níi khɔ̌ɔng khrai kháp?', meaning: 'There\'s a bag on the table — whose is this?' }, user: { script: 'ของฉันค่ะ', spoken: 'khɔ̌ɔng chǎn khâ', meaning: 'It\'s mine.' } },
+          { itemId: 'ST_phom_chan', partner: { script: 'ผมสั่งเค้กสองชิ้นครับ ใครอยากกินช็อกโกแลตครับ?', spoken: 'phǒm sàng khéek sɔ̌ɔng chín kháp, khrai yàak gin chók-goo-lɛ́ɛt kháp?', meaning: 'I ordered two slices of cake — who wants chocolate?' }, user: { script: 'ฉันอยากกินค่ะ', spoken: 'chǎn yàak gin khâ', meaning: 'I do!' } }
+        ]
+      },
+      s4_c2: {
+        easier: [
+          { itemId: 'ST_tham_arai', partner: { script: 'ทำอะไรอยู่ครับ?', spoken: 'tham à-rai yùu kháp?', meaning: 'What are you up to?' }, user: { script: 'กินข้าวอยู่ค่ะ', spoken: 'gin khâao yùu khâ', meaning: 'Eating.' } },
+          { itemId: 'ST_yuu', partner: { script: 'อยู่ที่ไหนครับ?', spoken: 'yùu thîi-nǎi kháp?', meaning: 'Where are you?' }, user: { script: 'อยู่บ้านค่ะ', spoken: 'yùu bâan khâ', meaning: 'I\'m at home.' } }
+        ],
+        standard: [
+          { itemId: 'ST_tham_arai', partner: { script: 'ทำอะไรอยู่ครับ?', spoken: 'tham à-rai yùu kháp?', meaning: 'What are you up to?' }, user: { script: 'กินข้าวอยู่ค่ะ', spoken: 'gin khâao yùu khâ', meaning: 'Eating.' } },
+          { itemId: 'ST_yuu', partner: { script: 'อยู่ที่ไหนครับ?', spoken: 'yùu thîi-nǎi kháp?', meaning: 'Where are you?' }, user: { script: 'อยู่บ้านค่ะ', spoken: 'yùu bâan khâ', meaning: 'I\'m at home.' } },
+          { itemId: 'ST_chop', partner: { script: 'ร้านส้มตำร้านนั้นเผ็ดนะครับ ชอบเผ็ดไหมครับ?', spoken: 'ráan sôm-dtam ráan nán phèt ná kháp, chɔ̂ɔp phèt mǎi kháp?', meaning: 'That papaya salad shop is spicy — do you like spicy food?' }, user: { script: 'ชอบค่ะ เผ็ดๆ เลย', spoken: 'chɔ̂ɔp khâ, phèt-phèt loei', meaning: 'I do — the spicier the better.' } }
+        ],
+        harder: [
+          { itemId: 'ST_tham_arai', partner: { script: 'ทำอะไรอยู่ครับ?', spoken: 'tham à-rai yùu kháp?', meaning: 'What are you up to?' }, user: { script: 'กินข้าวอยู่ค่ะ', spoken: 'gin khâao yùu khâ', meaning: 'Eating.' } },
+          { itemId: 'ST_yuu', partner: { script: 'อยู่ที่ไหนครับ?', spoken: 'yùu thîi-nǎi kháp?', meaning: 'Where are you?' }, user: { script: 'อยู่บ้านค่ะ', spoken: 'yùu bâan khâ', meaning: 'I\'m at home.' } },
+          { itemId: 'ST_chop', partner: { script: 'ร้านส้มตำร้านนั้นเผ็ดนะครับ ชอบเผ็ดไหมครับ?', spoken: 'ráan sôm-dtam ráan nán phèt ná kháp, chɔ̂ɔp phèt mǎi kháp?', meaning: 'That papaya salad shop is spicy — do you like spicy food?' }, user: { script: 'ชอบค่ะ เผ็ดๆ เลย', spoken: 'chɔ̂ɔp khâ, phèt-phèt loei', meaning: 'I do — the spicier the better.' } },
+          { itemId: 'ST_mai_ru', partner: { script: 'ร้านนั้นปิดกี่โมงครับ?', spoken: 'ráan nán bpìt gìi moong kháp?', meaning: 'What time does that shop close?' }, user: { script: 'ไม่รู้ค่ะ', spoken: 'mâi rúu khâ', meaning: 'I don\'t know.' } }
+        ],
+        overdrive: [
+          { itemId: 'ST_tham_arai', partner: { script: 'ทำอะไรอยู่ครับ?', spoken: 'tham à-rai yùu kháp?', meaning: 'What are you up to?' }, user: { script: 'กินข้าวอยู่ค่ะ', spoken: 'gin khâao yùu khâ', meaning: 'Eating.' } },
+          { itemId: 'ST_yuu', partner: { script: 'อยู่ที่ไหนครับ?', spoken: 'yùu thîi-nǎi kháp?', meaning: 'Where are you?' }, user: { script: 'อยู่บ้านค่ะ', spoken: 'yùu bâan khâ', meaning: 'I\'m at home.' } },
+          { itemId: 'ST_chop', partner: { script: 'ร้านส้มตำร้านนั้นเผ็ดนะครับ ชอบเผ็ดไหมครับ?', spoken: 'ráan sôm-dtam ráan nán phèt ná kháp, chɔ̂ɔp phèt mǎi kháp?', meaning: 'That papaya salad shop is spicy — do you like spicy food?' }, user: { script: 'ชอบค่ะ เผ็ดๆ เลย', spoken: 'chɔ̂ɔp khâ, phèt-phèt loei', meaning: 'I do — the spicier the better.' } },
+          { itemId: 'ST_mai_ru', partner: { script: 'ร้านนั้นปิดกี่โมงครับ?', spoken: 'ráan nán bpìt gìi moong kháp?', meaning: 'What time does that shop close?' }, user: { script: 'ไม่รู้ค่ะ', spoken: 'mâi rúu khâ', meaning: 'I don\'t know.' } },
+          { itemId: 'ST_mai_ru', partner: { script: 'ถ้าร้านปิด พรุ่งนี้ไปกินที่ไหนดีครับ?', spoken: 'thâa ráan bpìt, phrûng-níi bpai gin thîi-nǎi dii kháp?', meaning: 'If it\'s closed, where should we eat tomorrow?' }, user: { script: 'ไม่รู้ค่ะ คุณชอบอะไรคะ?', spoken: 'mâi rúu khâ, khun chɔ̂ɔp à-rai khá?', meaning: 'I don\'t know — what do you like?' } }
+        ]
+      },
+      s5_c1: {
+        easier: [
+          { itemId: 'ST_laeo_done', partner: { script: 'กินข้าวหรือยังครับ?', spoken: 'gin khâao rɯ̌ɯ-yang kháp?', meaning: 'Have you eaten yet?' }, user: { script: 'กินแล้วค่ะ', spoken: 'gin láaeo khâ', meaning: 'Already ate.' } },
+          { itemId: 'ST_yang_mai', partner: { script: 'ร้านก๋วยเตี๋ยวร้านนั้น คุณไปหรือยังครับ?', spoken: 'ráan gǔai-dtǐao ráan nán, khun bpai rɯ̌ɯ-yang kháp?', meaning: 'Have you been to that noodle shop yet?' }, user: { script: 'ยังไม่ไปค่ะ', spoken: 'yang mâi bpai khâ', meaning: 'Not yet.' } }
+        ],
+        standard: [
+          { itemId: 'ST_rue_yang', partner: { script: 'ผมเพิ่งเสร็จงานครับ', spoken: 'phǒm phə̂ng sèt ngaan kháp', meaning: 'I just finished work.' }, user: { script: 'คุณกินข้าวหรือยังคะ?', spoken: 'khun gin khâao rɯ̌ɯ-yang khá?', meaning: 'Have you eaten yet?' } },
+          { itemId: 'ST_laeo_done', partner: { script: 'ยังไม่กินครับ คุณล่ะครับ กินแล้วหรือยัง?', spoken: 'yang mâi gin kháp, khun lâ kháp, gin láaeo rɯ̌ɯ-yang?', meaning: 'Not yet. And you — have you eaten?' }, user: { script: 'กินแล้วค่ะ', spoken: 'gin láaeo khâ', meaning: 'Already ate.' } },
+          { itemId: 'ST_yang_mai', partner: { script: 'ร้านก๋วยเตี๋ยวร้านนั้น คุณไปหรือยังครับ?', spoken: 'ráan gǔai-dtǐao ráan nán, khun bpai rɯ̌ɯ-yang kháp?', meaning: 'Have you been to that noodle shop yet?' }, user: { script: 'ยังไม่ไปค่ะ', spoken: 'yang mâi bpai khâ', meaning: 'Not yet.' } }
+        ],
+        harder: [
+          { itemId: 'ST_rue_yang', partner: { script: 'ผมเพิ่งเสร็จงานครับ', spoken: 'phǒm phə̂ng sèt ngaan kháp', meaning: 'I just finished work.' }, user: { script: 'คุณกินข้าวหรือยังคะ?', spoken: 'khun gin khâao rɯ̌ɯ-yang khá?', meaning: 'Have you eaten yet?' } },
+          { itemId: 'ST_laeo_done', partner: { script: 'ยังไม่กินครับ คุณล่ะครับ กินแล้วหรือยัง?', spoken: 'yang mâi gin kháp, khun lâ kháp, gin láaeo rɯ̌ɯ-yang?', meaning: 'Not yet. And you — have you eaten?' }, user: { script: 'กินแล้วค่ะ', spoken: 'gin láaeo khâ', meaning: 'Already ate.' } },
+          { itemId: 'ST_gam_lang', partner: { script: 'งั้นไปเป็นเพื่อนผมนะครับ ผมถึงร้านก๋วยเตี๋ยวแล้ว คุณถึงหรือยัง?', spoken: 'ngán bpai bpen phɯ̂an phǒm ná kháp, phǒm thɯ̌ng ráan gǔai-dtǐao láaeo, khun thɯ̌ng rɯ̌ɯ-yang?', meaning: 'Then keep me company! I\'m at the noodle shop — have you arrived yet?' }, user: { script: 'กำลังไปค่ะ', spoken: 'gam-lang bpai khâ', meaning: 'I\'m on my way.' } },
+          { itemId: 'ST_ja_future', partner: { script: 'กินเสร็จแล้ว คุณจะไปไหนต่อครับ?', spoken: 'gin sèt láaeo, khun jà bpai nǎi dtɔ̀ɔ kháp?', meaning: 'After we eat, where will you go next?' }, user: { script: 'จะไปตลาดค่ะ', spoken: 'jà bpai dtà-làat khâ', meaning: 'I\'ll go to the market.' } }
+        ],
+        overdrive: [
+          { itemId: 'ST_rue_yang', partner: { script: 'ผมเพิ่งเสร็จงานครับ', spoken: 'phǒm phə̂ng sèt ngaan kháp', meaning: 'I just finished work.' }, user: { script: 'คุณกินข้าวหรือยังคะ?', spoken: 'khun gin khâao rɯ̌ɯ-yang khá?', meaning: 'Have you eaten yet?' } },
+          { itemId: 'ST_laeo_done', partner: { script: 'ยังไม่กินครับ คุณล่ะครับ กินแล้วหรือยัง?', spoken: 'yang mâi gin kháp, khun lâ kháp, gin láaeo rɯ̌ɯ-yang?', meaning: 'Not yet. And you — have you eaten?' }, user: { script: 'กินแล้วค่ะ', spoken: 'gin láaeo khâ', meaning: 'Already ate.' } },
+          { itemId: 'ST_yang_mai', partner: { script: 'ร้านก๋วยเตี๋ยวร้านนั้น คุณไปหรือยังครับ?', spoken: 'ráan gǔai-dtǐao ráan nán, khun bpai rɯ̌ɯ-yang kháp?', meaning: 'Have you been to that noodle shop yet?' }, user: { script: 'ยังไม่ไปค่ะ', spoken: 'yang mâi bpai khâ', meaning: 'Not yet.' } },
+          { itemId: 'ST_gam_lang', partner: { script: 'ผมถึงร้านก๋วยเตี๋ยวแล้วครับ คุณถึงหรือยังครับ?', spoken: 'phǒm thɯ̌ng ráan gǔai-dtǐao láaeo kháp, khun thɯ̌ng rɯ̌ɯ-yang kháp?', meaning: 'I\'m at the noodle shop — have you arrived yet?' }, user: { script: 'กำลังไปค่ะ', spoken: 'gam-lang bpai khâ', meaning: 'I\'m on my way.' } },
+          { itemId: 'ST_ja_future', partner: { script: 'กินเสร็จแล้ว คุณจะไปไหนต่อครับ?', spoken: 'gin sèt láaeo, khun jà bpai nǎi dtɔ̀ɔ kháp?', meaning: 'After we eat, where will you go next?' }, user: { script: 'จะไปตลาดค่ะ', spoken: 'jà bpai dtà-làat khâ', meaning: 'I\'ll go to the market.' } }
+        ]
+      },
+      s5_c2: {
+        easier: [
+          { itemId: 'ST_bpen_yang_ngai', partner: { script: 'ผมเพิ่งกลับมาจากเที่ยวครับ', spoken: 'phǒm phə̂ng glàp maa jàak thîao kháp', meaning: 'I just got back from a trip.' }, user: { script: 'เป็นยังไงบ้างคะ?', spoken: 'bpen yang-ngai bâang khá?', meaning: 'So, how was it?' } },
+          { itemId: 'ST_khue_arai', partner: { script: 'สนุกมากครับ ผมซื้อขนมมาฝากด้วย', spoken: 'sà-nùk mâak kháp, phǒm sɯ́ɯ khà-nǒm maa fàak dûai', meaning: 'Great fun! I brought you a snack too.' }, user: { script: 'นี่คืออะไรคะ?', spoken: 'nîi khɯɯ à-rai khá?', meaning: 'What is this?' } }
+        ],
+        standard: [
+          { itemId: 'ST_bpen_yang_ngai', partner: { script: 'ผมเพิ่งกลับมาจากเที่ยวครับ', spoken: 'phǒm phə̂ng glàp maa jàak thîao kháp', meaning: 'I just got back from a trip.' }, user: { script: 'เป็นยังไงบ้างคะ?', spoken: 'bpen yang-ngai bâang khá?', meaning: 'So, how was it?' } },
+          { itemId: 'ST_khue_arai', partner: { script: 'สนุกมากครับ ผมซื้อขนมมาฝากด้วย', spoken: 'sà-nùk mâak kháp, phǒm sɯ́ɯ khà-nǒm maa fàak dûai', meaning: 'Great fun! I brought you a snack too.' }, user: { script: 'นี่คืออะไรคะ?', spoken: 'nîi khɯɯ à-rai khá?', meaning: 'What is this?' } },
+          { itemId: 'ST_yang_ngai_how', partner: { script: 'ขนมของที่นั่นครับ ลองชิมดูสิครับ', spoken: 'khà-nǒm khɔ̌ɔng thîi nân kháp, lɔɔng chim duu sì kháp', meaning: 'A local snack — give it a try!' }, user: { script: 'กินยังไงคะ?', spoken: 'gin yang-ngai khá?', meaning: 'How do you eat it?' } }
+        ],
+        harder: [
+          { itemId: 'ST_bpen_yang_ngai', partner: { script: 'ผมเพิ่งกลับมาจากเที่ยวครับ', spoken: 'phǒm phə̂ng glàp maa jàak thîao kháp', meaning: 'I just got back from a trip.' }, user: { script: 'เป็นยังไงบ้างคะ?', spoken: 'bpen yang-ngai bâang khá?', meaning: 'So, how was it?' } },
+          { itemId: 'ST_khue_arai', partner: { script: 'สนุกมากครับ ผมซื้อขนมมาฝากด้วย', spoken: 'sà-nùk mâak kháp, phǒm sɯ́ɯ khà-nǒm maa fàak dûai', meaning: 'Great fun! I brought you a snack too.' }, user: { script: 'นี่คืออะไรคะ?', spoken: 'nîi khɯɯ à-rai khá?', meaning: 'What is this?' } },
+          { itemId: 'ST_yang_ngai_how', partner: { script: 'ขนมของที่นั่นครับ ลองชิมดูสิครับ', spoken: 'khà-nǒm khɔ̌ɔng thîi nân kháp, lɔɔng chim duu sì kháp', meaning: 'A local snack — give it a try!' }, user: { script: 'กินยังไงคะ?', spoken: 'gin yang-ngai khá?', meaning: 'How do you eat it?' } },
+          { itemId: 'ST_khue_arai', partner: { script: 'ในถุงนี้มีอีกอย่างครับ', spoken: 'nai thǔng níi mii ìik yàang kháp', meaning: 'There\'s one more thing in this bag.' }, user: { script: 'อันนั้นคืออะไรคะ?', spoken: 'an nán khɯɯ à-rai khá?', meaning: 'What\'s that one?' } }
+        ],
+        overdrive: [
+          { itemId: 'ST_bpen_yang_ngai', partner: { script: 'ผมเพิ่งกลับมาจากเที่ยวครับ', spoken: 'phǒm phə̂ng glàp maa jàak thîao kháp', meaning: 'I just got back from a trip.' }, user: { script: 'เป็นยังไงบ้างคะ?', spoken: 'bpen yang-ngai bâang khá?', meaning: 'So, how was it?' } },
+          { itemId: 'ST_khue_arai', partner: { script: 'สนุกมากครับ ผมซื้อขนมมาฝากด้วย', spoken: 'sà-nùk mâak kháp, phǒm sɯ́ɯ khà-nǒm maa fàak dûai', meaning: 'Great fun! I brought you a snack too.' }, user: { script: 'นี่คืออะไรคะ?', spoken: 'nîi khɯɯ à-rai khá?', meaning: 'What is this?' } },
+          { itemId: 'ST_yang_ngai_how', partner: { script: 'ขนมของที่นั่นครับ ลองชิมดูสิครับ', spoken: 'khà-nǒm khɔ̌ɔng thîi nân kháp, lɔɔng chim duu sì kháp', meaning: 'A local snack — give it a try!' }, user: { script: 'กินยังไงคะ?', spoken: 'gin yang-ngai khá?', meaning: 'How do you eat it?' } },
+          { itemId: 'ST_khue_arai', partner: { script: 'ในถุงนี้มีอีกอย่างครับ', spoken: 'nai thǔng níi mii ìik yàang kháp', meaning: 'There\'s one more thing in this bag.' }, user: { script: 'อันนั้นคืออะไรคะ?', spoken: 'an nán khɯɯ à-rai khá?', meaning: 'What\'s that one?' } },
+          { itemId: 'ST_bpen_yang_ngai', partner: { script: 'เป็นน้ำจิ้มครับ จิ้มกับขนมได้เลย ถ้าชอบ คราวหน้าไปด้วยกันนะครับ', spoken: 'bpen nám-jîm kháp, jîm gàp khà-nǒm dâi loei. thâa chɔ̂ɔp, khraao nâa bpai dûai gan ná kháp', meaning: 'It\'s a dipping sauce — dip the snack in it. If you like it, come with me next time!' }, user: { script: 'ที่นั่นเป็นยังไงบ้างคะ?', spoken: 'thîi nân bpen yang-ngai bâang khá?', meaning: 'How is it there?' } }
+        ]
+      },
+      s6_c1: {
+        easier: [
+          { itemId: 'ST_mak_nit_noi', partner: { script: 'ส้มตำนี้เผ็ดไหมครับ?', spoken: 'sôm-dtam níi phèt mǎi kháp?', meaning: 'Is this papaya salad spicy?' }, user: { script: 'เผ็ดนิดหน่อยค่ะ', spoken: 'phèt nít-nɔ̀i khâ', meaning: 'A little spicy.' } },
+          { itemId: 'ST_mai_khoi', partner: { script: 'แล้วอันนี้ล่ะครับ เผ็ดไหม?', spoken: 'láaeo an níi lâ kháp, phèt mǎi?', meaning: 'And this one — is it spicy?' }, user: { script: 'ไม่ค่อยเผ็ดค่ะ', spoken: 'mâi khɔ̂i phèt khâ', meaning: 'Not very spicy.' } }
+        ],
+        standard: [
+          { itemId: 'ST_mak_nit_noi', partner: { script: 'ส้มตำนี้เผ็ดไหมครับ?', spoken: 'sôm-dtam níi phèt mǎi kháp?', meaning: 'Is this papaya salad spicy?' }, user: { script: 'เผ็ดนิดหน่อยค่ะ', spoken: 'phèt nít-nɔ̀i khâ', meaning: 'A little spicy.' } },
+          { itemId: 'ST_mai_khoi', partner: { script: 'แล้วอันนี้ล่ะครับ เผ็ดไหม?', spoken: 'láaeo an níi lâ kháp, phèt mǎi?', meaning: 'And this one — is it spicy?' }, user: { script: 'ไม่ค่อยเผ็ดค่ะ', spoken: 'mâi khɔ̂i phèt khâ', meaning: 'Not very spicy.' } },
+          { itemId: 'ST_gaen_bpai', partner: { script: 'เดินไปดูเสื้อกันไหมครับ? ตัวนี้ห้าร้อยบาทครับ', spoken: 'dəən bpai duu sûea gan mǎi kháp? dtua níi hâa-rɔ́ɔi bàat kháp', meaning: 'Shall we look at shirts? This one is 500 baht.' }, user: { script: 'แพงเกินไปค่ะ', spoken: 'phɛɛng gəən bpai khâ', meaning: 'That\'s too expensive.' } }
+        ],
+        harder: [
+          { itemId: 'ST_mak_nit_noi', partner: { script: 'ส้มตำนี้เผ็ดไหมครับ?', spoken: 'sôm-dtam níi phèt mǎi kháp?', meaning: 'Is this papaya salad spicy?' }, user: { script: 'เผ็ดนิดหน่อยค่ะ', spoken: 'phèt nít-nɔ̀i khâ', meaning: 'A little spicy.' } },
+          { itemId: 'ST_mai_khoi', partner: { script: 'แล้วอันนี้ล่ะครับ เผ็ดไหม?', spoken: 'láaeo an níi lâ kháp, phèt mǎi?', meaning: 'And this one — is it spicy?' }, user: { script: 'ไม่ค่อยเผ็ดค่ะ', spoken: 'mâi khɔ̂i phèt khâ', meaning: 'Not very spicy.' } },
+          { itemId: 'ST_mak_nit_noi', partner: { script: 'อร่อยไหมครับ?', spoken: 'à-rɔ̀i mǎi kháp?', meaning: 'Is it tasty?' }, user: { script: 'อร่อยมากค่ะ', spoken: 'à-rɔ̀i mâak khâ', meaning: 'Very tasty!' } },
+          { itemId: 'ST_gaen_bpai', partner: { script: 'เดินไปดูเสื้อกันไหมครับ? ตัวนี้ห้าร้อยบาทครับ', spoken: 'dəən bpai duu sûea gan mǎi kháp? dtua níi hâa-rɔ́ɔi bàat kháp', meaning: 'Shall we look at shirts? This one is 500 baht.' }, user: { script: 'แพงเกินไปค่ะ', spoken: 'phɛɛng gəən bpai khâ', meaning: 'That\'s too expensive.' } }
+        ],
+        overdrive: [
+          { itemId: 'ST_mak_nit_noi', partner: { script: 'ส้มตำนี้เผ็ดไหมครับ?', spoken: 'sôm-dtam níi phèt mǎi kháp?', meaning: 'Is this papaya salad spicy?' }, user: { script: 'เผ็ดนิดหน่อยค่ะ', spoken: 'phèt nít-nɔ̀i khâ', meaning: 'A little spicy.' } },
+          { itemId: 'ST_mai_khoi', partner: { script: 'แล้วอันนี้ล่ะครับ เผ็ดไหม?', spoken: 'láaeo an níi lâ kháp, phèt mǎi?', meaning: 'And this one — is it spicy?' }, user: { script: 'ไม่ค่อยเผ็ดค่ะ', spoken: 'mâi khɔ̂i phèt khâ', meaning: 'Not very spicy.' } },
+          { itemId: 'ST_mak_nit_noi', partner: { script: 'อร่อยไหมครับ?', spoken: 'à-rɔ̀i mǎi kháp?', meaning: 'Is it tasty?' }, user: { script: 'อร่อยมากค่ะ', spoken: 'à-rɔ̀i mâak khâ', meaning: 'Very tasty!' } },
+          { itemId: 'ST_gaen_bpai', partner: { script: 'เดินไปดูเสื้อกันไหมครับ? ตัวนี้ห้าร้อยบาทครับ', spoken: 'dəən bpai duu sûea gan mǎi kháp? dtua níi hâa-rɔ́ɔi bàat kháp', meaning: 'Shall we look at shirts? This one is 500 baht.' }, user: { script: 'แพงเกินไปค่ะ', spoken: 'phɛɛng gəən bpai khâ', meaning: 'That\'s too expensive.' } },
+          { itemId: 'ST_mai_khoi', partner: { script: 'ตัวนั้นสามร้อยบาทครับ', spoken: 'dtua nán sǎam rɔ́ɔi bàat kháp', meaning: 'That one is 300 baht.' }, user: { script: 'ไม่ค่อยแพงค่ะ', spoken: 'mâi khɔ̂i phɛɛng khâ', meaning: 'That\'s not very expensive.' } }
+        ]
+      },
       s1_n1: {
         easier: [
           { itemId: 'ST_lek', partner: { script: 'เอาเส้นอะไรครับ?', spoken: 'ao sên à-rai kháp?', meaning: 'What noodles would you like?' }, user: { script: 'เอาเล็กค่ะ', spoken: 'ao lék khâ', meaning: "I'll take thin rice noodles." } },

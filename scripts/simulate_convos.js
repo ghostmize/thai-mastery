@@ -36,14 +36,14 @@ const setConsts = ['CURVEBALL_DINE_OR_GO_IDS', 'CURVEBALL_FOLLOWUP_ADDON_IDS'];
 
 const code = [
   ...CONSTS.map(extractConstSrc), ...setConsts.map(extractConstSrc), ...FUNCS.map(extractFn),
-  'return { createLiveConversationStep, STREET_CURRICULUM, STREET_DB, appState };'
+  'return { createLiveConversationStep, STREET_CURRICULUM, STREET_DB, THAI_CONVO_SCRIPTS_MAP, appState };'
 ].join('\n\n');
 
 const appState = { courseLevel: 2, itemStats: {}, levelOverdrive: false, convoDifficulty: null };
 // eslint-disable-next-line no-new-func
 const env = new Function('appState', 'getAllWords', 'getEffectiveCourseLevel', 'UNITS_CURRICULUM',
-  code.replace('return { createLiveConversationStep, STREET_CURRICULUM, STREET_DB, appState };',
-    'return { createLiveConversationStep, STREET_CURRICULUM, STREET_DB };'))(
+  code.replace('return { createLiveConversationStep, STREET_CURRICULUM, STREET_DB, THAI_CONVO_SCRIPTS_MAP, appState };',
+    'return { createLiveConversationStep, STREET_CURRICULUM, STREET_DB, THAI_CONVO_SCRIPTS_MAP };'))(
   appState, () => [], () => (appState.levelOverdrive || appState.courseLevel === 3 ? 3 : appState.courseLevel), []);
 
 const args = process.argv.slice(2);
@@ -68,9 +68,16 @@ env.STREET_CURRICULUM.forEach(unit => unit.nodes.forEach(node => {
     total++;
     const L = step.dialogueLines;
     const probs = [];
+    // Every node needs a hand-written scene; the random stitcher produces conversations that don't hang together.
+    if (!env.THAI_CONVO_SCRIPTS_MAP[node.id] || !env.THAI_CONVO_SCRIPTS_MAP[node.id][diff]) probs.push('no scripted scene (falls back to the random stitcher)');
+    // Speaker gender: Ton / taxi driver / vendor are male (ครับ, ผม); Ploy / barista are female (ค่ะ, คะ, ฉัน)
+    const genderOf = name => /Ploy|Barista/.test(name) ? 'f' : /Ton|Taxi|Vendor/.test(name) ? 'm' : null;
     const seenA = {}, seenB = {};
     L.forEach((l, i) => {
       const k = norm(l.script);
+      const g = genderOf(l.speaker === 'A' ? step.cast.speakerA : step.cast.speakerB);
+      if (g === 'f' && /ครับ|คับ|ผม/.test(l.script)) probs.push(`line ${i + 1} female speaker uses male particle/pronoun: ${l.script}`);
+      if (g === 'm' && /ค่ะ|คะ/.test(l.script)) probs.push(`line ${i + 1} male speaker uses female particle: ${l.script}`);
       const bucket = l.speaker === 'A' ? seenA : seenB;
       if (bucket[k] !== undefined) probs.push(`line ${i + 1} repeats line ${bucket[k] + 1} (${l.speaker}): ${l.script}`);
       else bucket[k] = i;
