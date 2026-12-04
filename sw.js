@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mastery-pwa-v8';          // rolling cache (replaced every version)
+const CACHE_NAME = 'mastery-pwa-v9';          // rolling cache (replaced every version)
 const OFFLINE_CACHE = 'mastery-offline-v1';   // filled by the in-app "Download for offline" button
 const EXT_CACHE = 'mastery-ext-v1';           // CDN libraries + fonts, kept across versions
 const KEEP = [CACHE_NAME, OFFLINE_CACHE, EXT_CACHE];
