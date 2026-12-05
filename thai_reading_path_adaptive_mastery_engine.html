@@ -9347,6 +9347,31 @@
         // Phase 1: Progressive Sentence & Dialogue Buildup
         // Teach all conversational chunks and assemble the full real-world sentences first!
         streetItems.forEach(item => {
+          // List-style items (e.g. "morning / afternoon / evening"): teach ONE word per card first,
+          // then show the full set as a recap card. Word cards carry no itemId (no skip/mastery side effects).
+          const isList = Array.isArray(item.words) && item.words.length > 1 && /[\/\s]/.test(item.thai || '');
+          if (isList) {
+            const seen = new Set();
+            const uniq = item.words.filter(w => w && w.th && !seen.has(w.th) && seen.add(w.th));
+            uniq.forEach((w, wi) => {
+              steps.push({
+                type: 'street_listen_spotlight',
+                item: {
+                  id: `${item.id}__w${wi}`,
+                  isWordIntro: true,
+                  thai: w.th,
+                  spoken: w.ro,
+                  roman: w.ro,
+                  meaning: w.en,
+                  tts: w.th,
+                  theme: item.theme,
+                  category: `${item.category} • word ${wi + 1} of ${uniq.length}`,
+                  words: [w]
+                },
+                isBonusThemeWord: false
+              });
+            });
+          }
           steps.push({
             type: 'street_listen_spotlight',
             itemId: item.id,
@@ -10981,7 +11006,7 @@
       if (step.type === 'street_listen_spotlight') {
         const item = step.item;
         const lvl = getEffectiveCourseLevel();
-        const exp = lvl === 1 ? getThaiLevelExpansion(item) : null;
+        const exp = (lvl === 1 && !item.isWordIntro) ? getThaiLevelExpansion(item) : null;
 
         stage.innerHTML = `
           <div class="max-w-xl mx-auto bg-[#14161d] border border-[#232735] rounded-3xl p-6 sm:p-8 space-y-5 shadow-2xl text-center">
