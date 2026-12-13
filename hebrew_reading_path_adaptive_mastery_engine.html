@@ -6793,7 +6793,7 @@
     // =========================================================================
     // 3. REAL SPEAKING AUDIO ENGINE (Hebrew Speech + English Scenario Narrator + Mute System)
     // =========================================================================
-    let activeSession = null;
+    var activeSession = null;
     let currentAudio = null;
     let hebrewVoice = null;
     let thaiVoice = null;
@@ -7402,7 +7402,7 @@
       renderSkillTree();
 
       if (activeSession) {
-        rebuildRemainingLessonStepsForLevel();
+        rebuildRemainingLessonStepsForLevel(isManual);
       }
 
       if (isManual) {
@@ -7485,7 +7485,7 @@
       }
     }
 
-    function rebuildRemainingLessonStepsForLevel() {
+    function rebuildRemainingLessonStepsForLevel(isManual = true) {
       if (!activeSession || !activeSession.steps) return;
       const curIdx = activeSession.currentIndex || 0;
       const curStep = activeSession.steps[curIdx];
@@ -7496,8 +7496,10 @@
         ? allCurricula.flatMap(u => u.nodes).find(n => n.id === activeSession.nodeId)
         : null;
 
-      // If currently inside the 2-Person Live Conversation step, rebuild it in-place for the new level!
+      // If currently inside the 2-Person Live Conversation step, only rebuild on manual level change before answering
       if (curStep.type === 'live_conversation') {
+        const hasConvoProgress = curStep.allTurnsCompleted || curStep.phase === 'recap' || (curStep.questions || []).some(q => q.answered);
+        if (!isManual || hasConvoProgress) return;
         stopFullConversationPlayback();
         const targetNode = node || allCurricula.flatMap(u => u.nodes).find(n => n.id === curStep.nodeId) || allCurricula[0].nodes[0];
         const rebuilt = createLiveConversationStep(targetNode, appState.convoDifficulty, curStep.remixSeed || 0);
@@ -7507,6 +7509,7 @@
         if (typeof curStep.slow === 'boolean') rebuilt.slow = curStep.slow;
         if (curStep.phase && CONVO_PHASES.some(p => p.id === curStep.phase)) rebuilt.phase = curStep.phase;
         if (Array.isArray(curStep.phasesReached)) rebuilt.phasesReached = [...curStep.phasesReached];
+        if (rebuilt.phase === 'recap') rebuilt.allTurnsCompleted = true;
         activeSession.steps[curIdx] = rebuilt;
         renderCurrentLessonStep();
         return;

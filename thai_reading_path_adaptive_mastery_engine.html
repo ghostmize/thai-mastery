@@ -1068,17 +1068,27 @@
     //    Tied to Kru Ying & Kru Fah's Noodle Shop Video (anq_42sCdP0)
     // =========================================================================
     const LETTERS_DB = [
-      // UNIT 1 LETTERS (ก, น, ม, -า, เ-ะ)
+      // UNIT 1 LETTERS (ก, น, ม, -า, เ-)
       {
         id: 'L_ko',
         char: 'ก',
         display: 'ก',
         tts: 'กอ ไก่',
+        soundTts: 'กา',
+        soundShort: 'g',
+        soundLike: 'crisp "g" (between g & k, like "scar")',
         sound: 'g (unaspirated "k/g")',
         name: 'ko kai (chicken)',
         category: 'Mid-Class Consonant',
-        position: 'Base consonant (no top loop, pointed beak)',
+        position: 'Base consonant (no loop, pointed beak)',
         clue: 'Looks like a chicken beak pointing left. Makes a crisp, unaspirated "g/k" sound like "scar" (written "g" in romanization).',
+        mnemonic: 'Pointed chicken beak facing left — the ONLY base roof letter with NO loop at all.',
+        anchorWord: { thai: 'กา', roman: 'gaa', meaning: 'kettle / crow', breakdown: 'ก (g) + -า (aa)' },
+        twins: [
+          { char: 'ด', sound: 'd', diff: 'adds inner loop' },
+          { char: 'ค', sound: 'kh', diff: 'inner loop + round roof' },
+          { char: 'ถ', sound: 'th', diff: 'inner loop on left leg' }
+        ],
         unit: 1
       },
       {
@@ -1086,11 +1096,20 @@
         char: 'น',
         display: 'น',
         tts: 'นอ หนู',
+        soundTts: 'นา',
+        soundShort: 'n',
+        soundLike: '"n" as in no',
         sound: 'n',
         name: 'no nu (mouse)',
         category: 'Low-Class Consonant',
-        position: 'Base consonant (bottom-left loop, bottom-right loop)',
+        position: 'Base consonant (top-left loop, bottom-right loop)',
         clue: 'Starts with a small loop on the top-left and loops again at the bottom-right. Sound: "n".',
+        mnemonic: 'N-shaped trough with a neat little loop tucked on the bottom-right.',
+        anchorWord: { thai: 'นา', roman: 'naa', meaning: 'rice field', breakdown: 'น (n) + -า (aa)' },
+        twins: [
+          { char: 'ม', sound: 'm', diff: 'bottom loop crosses to the left' },
+          { char: 'บ', sound: 'b', diff: 'wide bucket, no bottom loop' }
+        ],
         unit: 1
       },
       {
@@ -1098,11 +1117,19 @@
         char: 'ม',
         display: 'ม',
         tts: 'มอ ม้า',
+        soundTts: 'มา',
+        soundShort: 'm',
+        soundLike: '"m" as in mom',
         sound: 'm',
         name: 'mo ma (horse)',
         category: 'Low-Class Consonant',
         position: 'Base consonant (left loop, crossover at bottom-left)',
         clue: 'Like น, except the bottom loop crosses over to the left side. Sound: "m".',
+        mnemonic: 'Galloping horse (Ma) — the bottom loop crosses LEFT like hooves kicking forward.',
+        anchorWord: { thai: 'มา', roman: 'maa', meaning: 'to come', breakdown: 'ม (m) + -า (aa)' },
+        twins: [
+          { char: 'น', sound: 'n', diff: 'bottom loop stays on right' }
+        ],
         unit: 1
       },
       {
@@ -1110,11 +1137,19 @@
         char: 'า',
         display: '-า',
         tts: 'สระ อา',
+        soundTts: 'อา',
+        soundShort: 'aa',
+        soundLike: 'long "ah" as in father',
         sound: 'aa (long "ah")',
         name: 'sara aa',
         category: 'Long Vowel (After)',
         position: 'Sits to the RIGHT of the consonant (e.g., มา)',
         clue: 'A tall cane curving down on the right side of a consonant. Long "aa" as in "father".',
+        mnemonic: 'A tall walking cane on the RIGHT — open your mouth wide and say "aaah".',
+        anchorWord: { thai: 'มา', roman: 'maa', meaning: 'to come', breakdown: 'ม (m) + -า (aa)' },
+        twins: [
+          { char: 'ำ', sound: 'am', diff: 'adds a small circle on top' }
+        ],
         unit: 1
       },
       {
@@ -1122,11 +1157,21 @@
         char: 'เ',
         display: 'เ-',
         tts: 'สระ เอ',
+        soundTts: 'เอ',
+        soundShort: 'ee / ay',
+        soundLike: 'long "ay" as in say',
         sound: 'ee / ay (long "ay")',
         name: 'sara e',
         category: 'Front Vowel (Before)',
         position: 'Written BEFORE (to the left of) the consonant, pronounced AFTER!',
         clue: 'Tall vertical post standing to the LEFT of the consonant, even though you pronounce it after.',
+        mnemonic: 'One tall flagpole standing BEFORE the consonant — always read the consonant first, then "ay".',
+        anchorWord: { thai: 'เก', roman: 'gee', meaning: 'to tilt / play hooky', breakdown: 'เ- (ay) + ก (g)' },
+        twins: [
+          { char: 'แ', sound: 'ae', diff: 'TWO posts = wider "ae" sound' },
+          { char: 'ไ', sound: 'ai', diff: 'zig-zag lightning top' },
+          { char: 'ใ', sound: 'ai', diff: 'curled top loop' }
+        ],
         unit: 1
       },
 
@@ -1136,11 +1181,20 @@
         char: 'ส',
         display: 'ส',
         tts: 'สอ เสือ',
+        soundTts: 'สา',
+        soundShort: 's',
+        soundLike: '"s" as in sun',
+        finalNote: 'At word end, stops cleanly as "-t"',
         sound: 's',
         name: 'so suea (tiger)',
         category: 'High-Class Consonant',
         position: 'Base consonant (like ล with a tail flick at top-right)',
         clue: 'Looks like ล with a sharp tail flicking up on the top right. Gives a rising tone on open syllables.',
+        mnemonic: 'A Tiger (Suea) with its tail flicking up on the top-right — "s" for swishing tail.',
+        anchorWord: { thai: 'สี', roman: 'sǐi', meaning: 'color', breakdown: 'ส (s) + -ี (ii)' },
+        twins: [
+          { char: 'ล', sound: 'l', diff: 'smooth dome, NO top-right tail' }
+        ],
         unit: 2
       },
       {
@@ -1148,11 +1202,20 @@
         char: 'ล',
         display: 'ล',
         tts: 'ลอ ลิง',
+        soundTts: 'ลา',
+        soundShort: 'l',
+        soundLike: '"l" as in lamp',
+        finalNote: 'At word end, becomes "-n"',
         sound: 'l (initial) / n (final)',
         name: 'lo ling (monkey)',
         category: 'Low-Class Consonant',
         position: 'Base consonant (smooth arch, no tail)',
         clue: 'Smooth dome arch starting from a bottom-left loop. Sounds like "l" at the start of a word.',
+        mnemonic: 'A smooth Loop-de-Loop roller coaster arch with no tail — "l" for loop.',
+        anchorWord: { thai: 'ลา', roman: 'laa', meaning: 'goodbye / donkey', breakdown: 'ล (l) + -า (aa)' },
+        twins: [
+          { char: 'ส', sound: 's', diff: 'adds a sharp top-right tail' }
+        ],
         unit: 2
       },
       {
@@ -1160,11 +1223,21 @@
         char: 'ค',
         display: 'ค',
         tts: 'คอ ควาย',
+        soundTts: 'คา',
+        soundShort: 'kh',
+        soundLike: 'breathy "k" as in key',
+        finalNote: 'At word end, stops cleanly as "-k"',
         sound: 'kh (aspirated "k")',
         name: 'kho khwai (buffalo)',
         category: 'Low-Class Consonant',
         position: 'Base consonant (inner loop, smooth curved roof)',
         clue: 'Like ก but with an inner loop on the left and a rounded roof. Breathy "kh" sound (as in คะ).',
+        mnemonic: 'Curved buffalo horns on top — smooth rounded roof + inward loop = breathy "kh".',
+        anchorWord: { thai: 'คา', roman: 'khaa', meaning: 'stuck / galangal', breakdown: 'ค (kh) + -า (aa)' },
+        twins: [
+          { char: 'ด', sound: 'd', diff: 'pointed ก-style beak roof' },
+          { char: 'ก', sound: 'g', diff: 'no loop + pointed beak' }
+        ],
         unit: 2
       },
       {
@@ -1172,11 +1245,19 @@
         char: 'ี',
         display: '-ี',
         tts: 'สระ อี',
+        soundTts: 'อี',
+        soundShort: 'ii',
+        soundLike: 'long "ee" as in see',
         sound: 'ii (long "ee")',
         name: 'sara ii',
         category: 'Long Vowel (Above)',
         position: 'Sits directly ABOVE the consonant (e.g., มี, สี)',
         clue: 'Cap with one vertical tick sitting on top of the consonant. Long "ee" as in "see".',
+        mnemonic: 'A little cap with ONE feather sticking up on top — smiling "eeee!".',
+        anchorWord: { thai: 'มี', roman: 'mii', meaning: 'to have', breakdown: 'ม (m) + -ี (ii)' },
+        twins: [
+          { char: 'ุ', sound: 'u', diff: 'sits BELOW the consonant' }
+        ],
         unit: 2
       },
       {
@@ -1184,11 +1265,20 @@
         char: 'ไ',
         display: 'ไ-',
         tts: 'สระ ไอ ไม้มลาย',
+        soundTts: 'ไอ',
+        soundShort: 'ai',
+        soundLike: '"eye" as in sky',
         sound: 'ai (like "eye")',
         name: 'sara ai mai malai',
         category: 'Front Vowel (Before)',
         position: 'Written BEFORE (to the left of) the consonant (e.g., ไก่, ไม่)',
         clue: 'Zig-zag lightning top standing to the LEFT of the consonant. Sounds like "ai".',
+        mnemonic: 'A lightning bolt standing to the LEFT — think "lightn-AI-ng" ("eye").',
+        anchorWord: { thai: 'ไก่', roman: 'gài', meaning: 'chicken', breakdown: 'ไ- (ai) + ก (g)' },
+        twins: [
+          { char: 'ใ', sound: 'ai', diff: 'curled loop top (same "ai" sound, 20 words)' },
+          { char: 'เ', sound: 'ee / ay', diff: 'straight flat top, no zig-zag' }
+        ],
         unit: 2
       },
 
@@ -1198,11 +1288,19 @@
         char: 'ห',
         display: 'ห',
         tts: 'หอ หีบ',
+        soundTts: 'หา',
+        soundShort: 'h',
+        soundLike: '"h" as in hat (or silent tone-helper)',
         sound: 'h (or silent tone-raiser)',
         name: 'ho hip (chest)',
         category: 'High-Class Consonant',
         position: 'Base consonant (two top loops; also acts as silent High-Class helper)',
         clue: 'Pronounced "h", OR placed silently in front of น/ม/ย/ล/ว (like หมู, ใหญ่) to shift the tone!',
+        mnemonic: 'Two handles on a treasure chest (H = Handles) — also silently lifts tones before น/ม/ย/ล/ว.',
+        anchorWord: { thai: 'หา', roman: 'hǎa', meaning: 'to look for', breakdown: 'ห (h) + -า (aa)' },
+        twins: [
+          { char: 'น', sound: 'n', diff: 'loop at bottom-right, not top-right' }
+        ],
         unit: 3
       },
       {
@@ -1210,11 +1308,19 @@
         char: 'ย',
         display: 'ย',
         tts: 'ยอ ยักษ์',
+        soundTts: 'ยา',
+        soundShort: 'y',
+        soundLike: '"y" as in yes',
         sound: 'y',
         name: 'yo yak (giant)',
         category: 'Low-Class Consonant',
         position: 'Base consonant (indented left waist)',
         clue: 'Has a distinctive inward notch on its left side. Sounds like "y" in "yes".',
+        mnemonic: 'Giant (Yak) with a pinched waist on the left — "Y" for Yak.',
+        anchorWord: { thai: 'ยา', roman: 'yaa', meaning: 'medicine', breakdown: 'ย (y) + -า (aa)' },
+        twins: [
+          { char: 'บ', sound: 'b', diff: 'straight left wall, no waist notch' }
+        ],
         unit: 3
       },
       {
@@ -1222,11 +1328,19 @@
         char: 'ว',
         display: 'ว',
         tts: 'วอ แหวน',
+        soundTts: 'วา',
+        soundShort: 'w',
+        soundLike: '"w" as in water (or "ua" vowel)',
         sound: 'w (or "ua" vowel)',
         name: 'wo waen (ring)',
         category: 'Low-Class Consonant',
         position: 'Base consonant (open hook curving left)',
         clue: 'Clean open hook curving over to the left. Sounds like "w" (or joins to make "ua" in ก๋วย).',
+        mnemonic: 'A clean Wave curling to the left — "W" for Wave.',
+        anchorWord: { thai: 'ไว', roman: 'wai', meaning: 'fast / quick', breakdown: 'ไ- (ai) + ว (w)' },
+        twins: [
+          { char: 'ง', sound: 'ng', diff: 'tall thin hook curving bottom-left' }
+        ],
         unit: 3
       },
       {
@@ -1234,11 +1348,20 @@
         char: 'ใ',
         display: 'ใ-',
         tts: 'สระ ใอ ไม้ม้วน',
+        soundTts: 'ใอ',
+        soundShort: 'ai',
+        soundLike: '"eye" (used in 20 core words)',
         sound: 'ai (like "eye")',
         name: 'sara ai mai muan',
         category: 'Front Vowel (Before)',
         position: 'Written BEFORE the consonant (used in 20 core words like ใส, ใหญ่, ใส่)',
         clue: 'Curled top loop standing to the LEFT of the consonant. Same "ai" sound as ไ-, used in ใส & ใหญ่.',
+        mnemonic: 'A rolled-up snail shell on top — same "eye" sound as ไ-, reserved for 20 high-frequency words.',
+        anchorWord: { thai: 'ใส', roman: 'sǎi', meaning: 'clear (broth)', breakdown: 'ใ- (ai) + ส (s)' },
+        twins: [
+          { char: 'ไ', sound: 'ai', diff: 'zig-zag top (most common "ai")' },
+          { char: 'เ', sound: 'ee / ay', diff: 'straight top, no curl' }
+        ],
         unit: 3
       },
       {
@@ -1246,11 +1369,19 @@
         char: 'ำ',
         display: '-ำ',
         tts: 'สระ อำ',
+        soundTts: 'อำ',
+        soundShort: 'am',
+        soundLike: '"ahm" as in calm',
         sound: 'am ("ahm")',
         name: 'sara am',
         category: 'Special Vowel (Above + Right)',
         position: 'Small circle ABOVE + tall cane on the RIGHT (e.g., น้ำ)',
         clue: 'Combines a circle on top and า on the right. Has a built-in "-m" ending (น้ำ = nám).',
+        mnemonic: 'A bubble floating over the -า cane — built-in "-m" ending ("ahm"), like น้ำ (water).',
+        anchorWord: { thai: 'น้ำ', roman: 'nám', meaning: 'water', breakdown: 'น (n) + -ำ (am)' },
+        twins: [
+          { char: 'า', sound: 'aa', diff: 'no bubble on top = plain "aa"' }
+        ],
         unit: 3
       },
 
@@ -1260,11 +1391,19 @@
         char: 'ง',
         display: 'ง',
         tts: 'งอ งู',
+        soundTts: 'งา',
+        soundShort: 'ng',
+        soundLike: '"ng" as in sing',
         sound: 'ng (as in "sing")',
         name: 'ngo ngu (snake)',
         category: 'Low-Class Consonant',
         position: 'Base consonant (slender vertical hook)',
         clue: 'Simple loop at top-right dropping down and sweeping left. Appears at the end of แห้ง & เหลือง.',
+        mnemonic: 'A slender coiled snake dropping down and flicking left — hum "ng" like the end of "sing".',
+        anchorWord: { thai: 'งา', roman: 'ngaa', meaning: 'sesame / tusk', breakdown: 'ง (ng) + -า (aa)' },
+        twins: [
+          { char: 'ว', sound: 'w', diff: 'open hook curving at the TOP' }
+        ],
         unit: 4
       },
       {
@@ -1272,11 +1411,21 @@
         char: 'ด',
         display: 'ด',
         tts: 'ดอ เด็ก',
+        soundTts: 'ดา',
+        soundShort: 'd',
+        soundLike: '"d" as in dog',
+        finalNote: 'At word end, stops cleanly as "-t"',
         sound: 'd (initial) / t (final)',
         name: 'do dek (child)',
         category: 'Mid-Class Consonant',
         position: 'Base consonant (loop curls INWARD, ก-style roof)',
         clue: 'Like ก with an inner loop curling to the right. Sounds like "d" (or unreleased "t" at word end).',
+        mnemonic: 'A Duck facing left with its round belly curling INSIDE — "d" for duck.',
+        anchorWord: { thai: 'ดี', roman: 'dii', meaning: 'good', breakdown: 'ด (d) + -ี (ii)' },
+        twins: [
+          { char: 'ก', sound: 'g', diff: 'no inner loop at all' },
+          { char: 'ค', sound: 'kh', diff: 'smooth round roof (no beak)' }
+        ],
         unit: 4
       },
       {
@@ -1284,11 +1433,21 @@
         char: 'บ',
         display: 'บ',
         tts: 'บอ ใบไม้',
+        soundTts: 'บา',
+        soundShort: 'b',
+        soundLike: '"b" as in boy',
+        finalNote: 'At word end, stops cleanly as "-p"',
         sound: 'b (initial) / p (final)',
         name: 'bo baimai (leaf)',
         category: 'Mid-Class Consonant',
         position: 'Base consonant (wide U-bucket shape)',
         clue: 'Wide open bucket shape with a small outer loop on the top-left. Sounds like "b" (e.g., บะหมี่).',
+        mnemonic: 'A wide open Bucket — "B" for Bucket.',
+        anchorWord: { thai: 'ใบ', roman: 'bai', meaning: 'leaf / ticket', breakdown: 'ใ- (ai) + บ (b)' },
+        twins: [
+          { char: 'ป', sound: 'p', diff: 'right wall shoots up tall like a pole' },
+          { char: 'น', sound: 'n', diff: 'adds a bottom-right loop' }
+        ],
         unit: 4
       },
       {
@@ -1296,11 +1455,19 @@
         char: 'ุ',
         display: '-ุ',
         tts: 'สระ อุ',
+        soundTts: 'อุ',
+        soundShort: 'u',
+        soundLike: 'short "oo" as in put',
         sound: 'u (short "oo")',
         name: 'sara u',
         category: 'Short Vowel (Below)',
         position: 'Sits directly BELOW the consonant (e.g., วุ้น)',
         clue: 'Small comma-like hook tucked underneath the consonant. Short "oo" sound as in "put".',
+        mnemonic: 'A tiny drop hanging UNDERNEATH the letter — "u" for under.',
+        anchorWord: { thai: 'ดุ', roman: 'dù', meaning: 'fierce / strict', breakdown: 'ด (d) + -ุ (u)' },
+        twins: [
+          { char: 'ี', sound: 'ii', diff: 'sits ABOVE the consonant' }
+        ],
         unit: 4
       },
       {
@@ -1308,11 +1475,19 @@
         char: 'แ',
         display: 'แ-',
         tts: 'สระ แอ',
+        soundTts: 'แอ',
+        soundShort: 'ae',
+        soundLike: 'wide "a" as in cat',
         sound: 'ae (long "a" in "cat")',
         name: 'sara ae',
         category: 'Front Vowel (Before)',
         position: 'Double vertical bars BEFORE the consonant (e.g., แห้ง)',
         clue: 'Two tall posts standing to the LEFT of the consonant. Broad "ae" sound as in แห้ง (dry).',
+        mnemonic: 'Double-wide doorway (two เ- posts) — open twice as wide for "ae" as in "cat".',
+        anchorWord: { thai: 'แม่', roman: 'mâae', meaning: 'mother', breakdown: 'แ- (ae) + ม (m)' },
+        twins: [
+          { char: 'เ', sound: 'ee / ay', diff: 'single post = narrower "ay"' }
+        ],
         unit: 4
       },
 
@@ -1322,11 +1497,20 @@
         char: 'ช',
         display: 'ช',
         tts: 'ชอ ช้าง',
+        soundTts: 'ชา',
+        soundShort: 'ch',
+        soundLike: '"ch" as in tea / chai',
+        finalNote: 'At word end, stops cleanly as "-t"',
         sound: 'ch',
         name: 'cho chang (elephant)',
         category: 'Low-Class Consonant',
         position: 'Base consonant (looped head with rising right tail)',
         clue: 'Starts with a small left notch and sweeps up into a right tail. Sound: "ch" (as in ลูกชิ้น).',
+        mnemonic: 'An elephant (Chang) raising its trunk/tail on the right — "ch" for Chang / Chai.',
+        anchorWord: { thai: 'ชา', roman: 'chaa', meaning: 'tea', breakdown: 'ช (ch) + -า (aa)' },
+        twins: [
+          { char: 'บ', sound: 'b', diff: 'flat bucket, no rising tail' }
+        ],
         unit: 5
       },
       {
@@ -1334,11 +1518,21 @@
         char: 'ถ',
         display: 'ถ',
         tts: 'ถอ ถุง',
+        soundTts: 'ถา',
+        soundShort: 'th',
+        soundLike: 'breathy "t" as in top (NOT "the")',
+        finalNote: 'At word end, stops cleanly as "-t"',
         sound: 'th (aspirated "t")',
         name: 'tho thung (bag)',
         category: 'High-Class Consonant',
         position: 'Base consonant (like ก with an inner loop on the left)',
         clue: 'Looks like ก with a loop tucked inside the left leg. Breathy "th" sound (as in ถั่วงอก).',
+        mnemonic: 'A ก-beak with a knot tied on the left leg like a grocery bag (Thung) — breathy "t".',
+        anchorWord: { thai: 'ถา', roman: 'thǎa', meaning: 'to glide / swoop', breakdown: 'ถ (th) + -า (aa)' },
+        twins: [
+          { char: 'ก', sound: 'g', diff: 'no loop at all' },
+          { char: 'ด', sound: 'd', diff: 'loop is at the bottom-center, not left leg' }
+        ],
         unit: 5
       },
       {
@@ -1346,11 +1540,19 @@
         char: 'ผ',
         display: 'ผ',
         tts: 'ผอ ผึ้ง',
+        soundTts: 'ผา',
+        soundShort: 'ph',
+        soundLike: 'breathy "p" as in pie (NOT "f")',
         sound: 'ph (aspirated "p")',
         name: 'pho phueng (bee)',
         category: 'High-Class Consonant',
         position: 'Base consonant (W-shape with inner loop)',
         clue: 'Compact W-shape with an inward loop on top-left. Breathy "ph" sound (as in ผักชี).',
+        mnemonic: 'Two buzzing bee wings (W-shape) with an inward loop — puff of air "p" as in "pie".',
+        anchorWord: { thai: 'ผี', roman: 'phǐi', meaning: 'ghost', breakdown: 'ผ (ph) + -ี (ii)' },
+        twins: [
+          { char: 'บ', sound: 'b', diff: 'flat bottom bucket, no middle peak' }
+        ],
         unit: 5
       },
       {
@@ -1358,11 +1560,20 @@
         char: 'ป',
         display: 'ป',
         tts: 'ปอ ปลา',
+        soundTts: 'ปา',
+        soundShort: 'p',
+        soundLike: 'crisp "p" (like "spin", no puff of air)',
+        finalNote: 'At word end, stops cleanly as "-p"',
         sound: 'p (unaspirated)',
         name: 'po pla (fish)',
         category: 'Mid-Class Consonant',
         position: 'Base consonant (like บ with a tall right ascender)',
         clue: 'Identical to บ except the right stem shoots up extra tall! Crisp "p" sound (as in เป็ด).',
+        mnemonic: 'A Bucket (บ) with a tall Pole sticking up — "P" for Pole.',
+        anchorWord: { thai: 'ปี', roman: 'bpii', meaning: 'year', breakdown: 'ป (p) + -ี (ii)' },
+        twins: [
+          { char: 'บ', sound: 'b', diff: 'short right side (plain bucket)' }
+        ],
         unit: 5
       },
       {
@@ -1370,11 +1581,19 @@
         char: 'อ',
         display: 'อ',
         tts: 'ออ อ่าง',
+        soundTts: 'ออ',
+        soundShort: 'silent / aw',
+        soundLike: 'silent vowel-holder, or "aw" as in saw',
         sound: 'silent carrier / "aw" vowel',
         name: 'o ang (basin)',
         category: 'Mid-Class Consonant / Vowel',
         position: 'Square bowl shape (holds vowels or acts as "aw" vowel)',
         clue: 'Acts as a silent holder for starting vowels (เอา, อะไร) or as the "aw" vowel inside words (งอก).',
+        mnemonic: 'An empty Basin (Ang) — holds starting vowels silently, or says "aw" between consonants.',
+        anchorWord: { thai: 'อา', roman: 'aa', meaning: 'uncle / aunt', breakdown: 'อ (silent) + -า (aa)' },
+        twins: [
+          { char: 'บ', sound: 'b', diff: 'open top bucket (อ closes on top)' }
+        ],
         unit: 5
       }
     ];
@@ -7213,6 +7432,7 @@
       autoReadScenario: true, // Auto-read intro prompt for street scenarios
       completedNodes: [],
       itemStats: {}, // { [id]: { exposures, correct, wrong, avgMs, masteryScore, status, nextReviewAt, intervalDays } }
+      recentPracticeIds: [], // Ring buffer of recently practiced item IDs to prevent repeat sessions
       customWords: []
     };
     window.appState = appState;
@@ -7617,13 +7837,13 @@
                 replayCurrentScenarioIntro();
               }
             } else if (step.letter) {
-              playThaiAudio(step.letter.tts);
+              playThaiAudio(step.letter.soundTts || step.letter.tts);
             } else if (step.word) {
               playThaiAudio(step.word.thai);
             } else if (step.type === 'sound_to_letter' && step.target) {
-              playThaiAudio(getLetterDrillAudio(step.target));
-            } else if (step.target?.tts) {
-              playThaiAudio(step.target.tts);
+              playThaiAudio(step.target.soundTts || getLetterDrillAudio(step.target));
+            } else if (step.target?.soundTts || step.target?.tts) {
+              playThaiAudio(step.target.soundTts || step.target.tts);
             }
           }
         } else if ((e.key === 'm' || e.key === 'M') && e.target.tagName !== 'INPUT' && e.target.tagName !== 'TEXTAREA') {
@@ -7780,7 +8000,7 @@
     // =========================================================================
     // 3. REAL SPEAKING AUDIO ENGINE (Thai Speech + English Scenario Narrator + Mute System)
     // =========================================================================
-    let activeSession = null;
+    var activeSession = null;
     let currentAudio = null;
     let thaiVoice = null;
     let englishVoice = null;
@@ -8363,7 +8583,7 @@
       renderSkillTree();
 
       if (activeSession) {
-        rebuildRemainingLessonStepsForLevel();
+        rebuildRemainingLessonStepsForLevel(isManual);
       }
 
       if (isManual) {
@@ -8446,7 +8666,7 @@
       }
     }
 
-    function rebuildRemainingLessonStepsForLevel() {
+    function rebuildRemainingLessonStepsForLevel(isManual = true) {
       if (!activeSession || !activeSession.steps) return;
       const curIdx = activeSession.currentIndex || 0;
       const curStep = activeSession.steps[curIdx];
@@ -8457,8 +8677,10 @@
         ? allCurricula.flatMap(u => u.nodes).find(n => n.id === activeSession.nodeId)
         : null;
 
-      // If currently inside the 2-Person Live Conversation step, rebuild it in-place for the new level!
+      // If currently inside the 2-Person Live Conversation step, only rebuild on manual level change before answering
       if (curStep.type === 'live_conversation') {
+        const hasConvoProgress = curStep.allTurnsCompleted || curStep.phase === 'recap' || (curStep.questions || []).some(q => q.answered);
+        if (!isManual || hasConvoProgress) return;
         stopFullConversationPlayback();
         const targetNode = node || allCurricula.flatMap(u => u.nodes).find(n => n.id === curStep.nodeId) || allCurricula[0].nodes[0];
         const rebuilt = createLiveConversationStep(targetNode, appState.convoDifficulty, curStep.remixSeed || 0);
@@ -8468,12 +8690,15 @@
         if (typeof curStep.slow === 'boolean') rebuilt.slow = curStep.slow;
         if (curStep.phase && CONVO_PHASES.some(p => p.id === curStep.phase)) rebuilt.phase = curStep.phase;
         if (Array.isArray(curStep.phasesReached)) rebuilt.phasesReached = [...curStep.phasesReached];
+        if (rebuilt.phase === 'recap') rebuilt.allTurnsCompleted = true;
         activeSession.steps[curIdx] = rebuilt;
         renderCurrentLessonStep();
         return;
       }
 
       if (curStep.type === 'word_reading_finale') {
+        const hasWordProgress = curStep.allWordsCompleted || (curStep.questions || []).some(q => q.answered);
+        if (!isManual || hasWordProgress || curStep.isOntheFlyTest || activeSession.isOntheFlyTest) return;
         const targetNode = node || UNITS_CURRICULUM.flatMap(u => u.nodes).find(n => n.id === curStep.nodeId) || UNITS_CURRICULUM[0].nodes[0];
         activeSession.steps[curIdx] = createWordReadingFinaleStep(targetNode);
         renderCurrentLessonStep();
@@ -9075,10 +9300,11 @@
     }
 
     /**
-     * Weighted random sampler that prioritizes weak, due, or unpracticed items while keeping variety.
+     * Weighted random sampler that prioritizes weak, due, or unpracticed items while avoiding recent repeats.
      */
-    function pickSmartRandomItems(entries, count) {
+    function pickSmartRandomItems(entries, count, recentIds = []) {
       const now = Date.now();
+      const recentList = Array.isArray(recentIds) ? recentIds : [];
       const scored = entries.map(entry => {
         const id = entry.item?.id;
         const st = id && appState?.itemStats ? appState.itemStats[id] : null;
@@ -9089,8 +9315,16 @@
           if ((st.masteryScore || 0) < 60 || (st.wrong || 0) > (st.correct || 0)) weight += 2.0;
           if (st.nextReviewAt && st.nextReviewAt <= now) weight += 1.5;
         }
+        // Strongly deprioritize items just seen in recent Smart Practice sessions
+        if (id && recentList.length) {
+          const recencyIdx = recentList.lastIndexOf(id);
+          if (recencyIdx !== -1) {
+            const distFromEnd = recentList.length - 1 - recencyIdx;
+            weight -= distFromEnd < 7 ? 4.0 : 2.2;
+          }
+        }
         // Add random jitter so every practice session feels fresh
-        return { entry, score: weight + Math.random() * 1.8 };
+        return { entry, score: weight + Math.random() * 2.5 };
       });
       scored.sort((a, b) => b.score - a.score);
       const picked = scored.slice(0, count).map(x => x.entry);
@@ -9101,31 +9335,144 @@
       return picked;
     }
 
+    /**
+     * Creates varied Street Thai drill formats (listen->meaning, meaning->Thai, street-shift clue, or scenario)
+     * so Smart Practice doesn't repeat the exact same static scenario card every time.
+     */
+    function createStreetVariedDrillStep(targetItem, pastItems = [], mode = 'situation') {
+      if (mode === 'situation' || !targetItem) {
+        return createStreetListeningDrillStep(targetItem, pastItems);
+      }
+
+      const lvl = getEffectiveCourseLevel();
+      const isOverdrive = (lvl === 3 && !!appState.levelOverdrive);
+      const distractorCount = lvl === 1 ? 2 : (isOverdrive ? 4 : 3);
+      const allDb = (typeof STREET_DB !== 'undefined' ? STREET_DB : []);
+      const candidatePool = [
+        ...(pastItems || []).filter(p => p.id !== targetItem.id && p.meaning !== targetItem.meaning),
+        ...allDb.filter(s => s.id !== targetItem.id && s.meaning !== targetItem.meaning && !(pastItems || []).some(p => p.id === s.id))
+      ];
+      // Prefer same-theme distractors first, then shuffle for variety
+      const sameTheme = candidatePool.filter(c => c.theme === targetItem.theme || c.unit === targetItem.unit).sort(() => Math.random() - 0.5);
+      const otherTheme = candidatePool.filter(c => c.theme !== targetItem.theme && c.unit !== targetItem.unit).sort(() => Math.random() - 0.5);
+      const distractors = [...sameTheme, ...otherTheme].slice(0, distractorCount);
+
+      if (distractors.length < distractorCount) {
+        return createStreetListeningDrillStep(targetItem, pastItems);
+      }
+
+      if (mode === 'listen_to_meaning') {
+        const clonedTarget = {
+          ...targetItem,
+          responseTts: targetItem.tts || targetItem.thai,
+          situationDialogue: {
+            speaker: 'Native Speaker',
+            thai: targetItem.thai,
+            spoken: targetItem.spoken || targetItem.roman,
+            meaning: targetItem.meaning,
+            tts: targetItem.tts || targetItem.thai
+          }
+        };
+        const options = [
+          { id: targetItem.id, text: targetItem.meaning, isCorrect: true },
+          ...distractors.map((d, idx) => ({ id: `dist_${targetItem.id}_${idx}`, text: d.meaning, isCorrect: false }))
+        ].sort(() => Math.random() - 0.5);
+
+        return {
+          type: 'street_listening_drill',
+          itemId: targetItem.id,
+          target: clonedTarget,
+          hideMeaningHint: true,
+          prompt: `You hear a local say "${targetItem.thai}". What does it mean?`,
+          options
+        };
+      }
+
+      if (mode === 'meaning_to_thai' || (mode === 'street_shift' && targetItem.streetShift)) {
+        const correctLabel = `${targetItem.spoken || targetItem.roman} (${targetItem.thai})`;
+        const options = [
+          { id: targetItem.id, text: correctLabel, isCorrect: true },
+          ...distractors.map((d, idx) => ({
+            id: `dist_${targetItem.id}_${idx}`,
+            text: `${d.spoken || d.roman} (${d.thai})`,
+            isCorrect: false
+          }))
+        ].sort(() => Math.random() - 0.5);
+
+        const promptText = mode === 'street_shift'
+          ? `Street Clue: ${targetItem.streetShift} Which phrase matches this?`
+          : `How do you naturally say "${targetItem.meaning}" in everyday Street Thai?`;
+
+        // Strip incoming dialogue so the audio/hint box doesn't spoil the target Thai phrase
+        const clonedTarget = { ...targetItem, situationDialogue: null };
+
+        return {
+          type: 'street_listening_drill',
+          itemId: targetItem.id,
+          target: clonedTarget,
+          prompt: promptText,
+          options
+        };
+      }
+
+      return createStreetListeningDrillStep(targetItem, pastItems);
+    }
+
     function startRecentPracticeSession() {
       const recentNodes = getRecentPracticeNodes(3);
       if (!recentNodes.length) return;
 
       const isStreet = appState.currentTrack === 'street';
+      const activeCurriculum = isStreet ? STREET_CURRICULUM : UNITS_CURRICULUM;
+      const allTrackNodes = activeCurriculum.flatMap(u => u.nodes);
+      const completedSet = new Set(appState.completedNodes || []);
+      const recentNodeIds = new Set(recentNodes.map(n => n.id));
+      const earlierCompletedNodes = allTrackNodes.filter(n => completedSet.has(n.id) && !recentNodeIds.has(n.id));
+      const recentHistory = Array.isArray(appState.recentPracticeIds) ? appState.recentPracticeIds : [];
+      const newlyPickedIds = [];
       const steps = [];
 
       if (isStreet) {
         const seenIds = new Set();
-        const pool = [];
+        const recentPool = [];
+        const earlierPool = [];
+
         recentNodes.forEach(node => {
           (node.itemIds || []).forEach(id => {
             if (seenIds.has(id)) return;
             const item = STREET_DB.find(s => s.id === id);
             if (item) {
               seenIds.add(id);
-              pool.push({ item, node });
+              recentPool.push({ item, node });
             }
           });
         });
 
-        const picked = pickSmartRandomItems(pool, Math.min(7, pool.length));
-        const pastLearned = pool.map(p => p.item);
-        const rawDrills = picked.map(({ item, node }) => {
-          const drill = createStreetListeningDrillStep(item, pastLearned);
+        earlierCompletedNodes.forEach(node => {
+          (node.itemIds || []).forEach(id => {
+            if (seenIds.has(id)) return;
+            const item = STREET_DB.find(s => s.id === id);
+            if (item) {
+              seenIds.add(id);
+              earlierPool.push({ item, node });
+            }
+          });
+        });
+
+        const earlierTargetCount = earlierPool.length > 0 ? Math.min(2, earlierPool.length) : 0;
+        const recentTargetCount = Math.min(7 - earlierTargetCount, recentPool.length);
+        const pickedRecent = pickSmartRandomItems(recentPool, recentTargetCount, recentHistory);
+        const pickedEarlier = earlierTargetCount > 0 ? pickSmartRandomItems(earlierPool, earlierTargetCount, recentHistory) : [];
+        const picked = [...pickedRecent, ...pickedEarlier].sort(() => Math.random() - 0.5);
+
+        picked.forEach(p => newlyPickedIds.push(p.item.id));
+        const pastLearned = [...recentPool, ...earlierPool].map(p => p.item);
+
+        // Rotate across varied question angles so sessions aren't identical scenario cards
+        const baseModes = ['listen_to_meaning', 'meaning_to_thai', 'street_shift', 'situation'];
+        const rawDrills = picked.map(({ item, node }, idx) => {
+          const mode = baseModes[(idx + Math.floor(Math.random() * baseModes.length)) % baseModes.length];
+          const drill = createStreetVariedDrillStep(item, pastLearned, mode);
           drill.reviewBadge = `🎲 Practice • ${node.title}`;
           return drill;
         });
@@ -9133,7 +9480,10 @@
         const spaced = spaceDrillsAfterSpotlights(rawDrills, null);
         spaced.forEach(d => steps.push(d));
 
-        const convoNode = recentNodes[Math.floor(Math.random() * recentNodes.length)];
+        const convoCandidates = earlierCompletedNodes.length > 0 && Math.random() < 0.35
+          ? earlierCompletedNodes
+          : recentNodes;
+        const convoNode = convoCandidates[Math.floor(Math.random() * convoCandidates.length)];
         if (convoNode) {
           steps.push(createLiveConversationStep(convoNode, appState.convoDifficulty, Math.floor(Math.random() * 10000)));
         }
@@ -9143,44 +9493,64 @@
         const knownChars = getKnownThaiCharsForNode(latestNode.id);
 
         const seenLetters = new Set();
-        const letterPool = [];
+        const recentLetterPool = [];
+        const earlierLetterPool = [];
         const seenWords = new Set();
-        const wordPool = [];
+        const recentWordPool = [];
+        const earlierWordPool = [];
         const allWords = getAllWords();
 
-        recentNodes.forEach(node => {
-          (node.letterIds || []).forEach(lid => {
-            if (seenLetters.has(lid)) return;
-            const letter = LETTERS_DB.find(l => l.id === lid);
-            if (letter) {
-              seenLetters.add(lid);
-              letterPool.push({ item: letter, node });
-            }
+        const collectReadingPools = (nodes, targetLetters, targetWords) => {
+          nodes.forEach(node => {
+            (node.letterIds || []).forEach(lid => {
+              if (seenLetters.has(lid)) return;
+              const letter = LETTERS_DB.find(l => l.id === lid);
+              if (letter) {
+                seenLetters.add(lid);
+                targetLetters.push({ item: letter, node });
+              }
+            });
+            (node.wordIds || []).forEach(wid => {
+              if (seenWords.has(wid)) return;
+              const word = allWords.find(w => w.id === wid);
+              if (word) {
+                seenWords.add(wid);
+                targetWords.push({ item: word, node });
+              }
+            });
           });
-          (node.wordIds || []).forEach(wid => {
-            if (seenWords.has(wid)) return;
-            const word = allWords.find(w => w.id === wid);
-            if (word) {
-              seenWords.add(wid);
-              wordPool.push({ item: word, node });
-            }
-          });
-        });
+        };
 
-        const pickedLetters = pickSmartRandomItems(letterPool, Math.min(4, letterPool.length));
-        const pickedWords = pickSmartRandomItems(wordPool, Math.min(4, wordPool.length));
+        collectReadingPools(recentNodes, recentLetterPool, recentWordPool);
+        collectReadingPools(earlierCompletedNodes, earlierLetterPool, earlierWordPool);
+
+        const earlierLetterCount = earlierLetterPool.length > 0 ? Math.min(1, earlierLetterPool.length) : 0;
+        const pickedLetters = [
+          ...pickSmartRandomItems(recentLetterPool, Math.min(4 - earlierLetterCount, recentLetterPool.length), recentHistory),
+          ...(earlierLetterCount > 0 ? pickSmartRandomItems(earlierLetterPool, earlierLetterCount, recentHistory) : [])
+        ];
+
+        const earlierWordCount = earlierWordPool.length > 0 ? Math.min(1, earlierWordPool.length) : 0;
+        const pickedWords = [
+          ...pickSmartRandomItems(recentWordPool, Math.min(4 - earlierWordCount, recentWordPool.length), recentHistory),
+          ...(earlierWordCount > 0 ? pickSmartRandomItems(earlierWordPool, earlierWordCount, recentHistory) : [])
+        ];
+
+        pickedLetters.forEach(p => newlyPickedIds.push(p.item.id));
+        pickedWords.forEach(p => newlyPickedIds.push(p.item.id));
 
         const rawDrills = [];
-        pickedLetters.forEach(({ item, node }) => {
+        pickedLetters.forEach(({ item, node }, idx) => {
           const allowed = new Set(allowedLetterIds);
           allowed.add(item.id);
-          const step = createSoundToLetterStep(item, false, allowed);
+          const useModernFont = idx % 2 === 1;
+          const step = createSoundToLetterStep(item, useModernFont, allowed);
           step.reviewBadge = `🎲 Practice • ${node.title}`;
           rawDrills.push(step);
         });
 
         pickedWords.forEach(({ item, node }, idx) => {
-          const step = idx % 2 === 0
+          const step = (idx + Math.floor(Math.random() * 2)) % 2 === 0
             ? createWordDecodeStep(item, node)
             : createBuildWordStep(item, knownChars);
           step.reviewBadge = `🎲 Practice • ${node.title}`;
@@ -9198,6 +9568,11 @@
       if (!steps.length) {
         showToast('Complete at least one lesson first to unlock Smart Practice!');
         return;
+      }
+
+      if (newlyPickedIds.length > 0) {
+        appState.recentPracticeIds = [...recentHistory, ...newlyPickedIds].slice(-18);
+        saveState();
       }
 
       activeSession = {
@@ -9456,51 +9831,66 @@
         words = [...words, ...bonusWords];
       }
 
-      // 1. Letter-focused node: Teach ALL new letters first, then spaced Standard-Looped recall drills
+      // 1. Letter-focused node: Interleaved micro-cycles (Teach 2 -> Recall immediately -> Next chunk -> Look-Alike & Mixed Mastery)
       if (node.type === 'letters') {
-        letters.forEach(letter => {
-          steps.push({
-            type: 'letter_spotlight',
-            itemId: letter.id,
-            letter
-          });
-        });
-
         const pastLetters = getPastLearnedLetters(node);
-        const lastTaughtLetterId = letters[letters.length - 1]?.id;
-        const round1 = spaceDrillsAfterSpotlights(
-          letters.map(letter => createSoundToLetterStep(letter, false, allowedLetterIds)),
-          lastTaughtLetterId
-        );
+        const chunkSize = letters.length <= 3 ? letters.length : 2;
 
-        // On 2-letter nodes, lead with a spiral review letter so retrieval is never immediate
-        if (pastLetters.length > 0 && letters.length <= 2) {
-          const spiralLetter = pastLetters[Math.floor(Math.random() * Math.min(3, pastLetters.length))];
-          const spiralAllowed = new Set(allowedLetterIds);
-          spiralAllowed.add(spiralLetter.id);
-          const spiralStep = createSoundToLetterStep(spiralLetter, false, spiralAllowed);
-          spiralStep.isSpiralReview = true;
-          steps.push(spiralStep);
-        }
+        for (let c = 0; c < letters.length; c += chunkSize) {
+          const chunk = letters.slice(c, c + chunkSize);
+          chunk.forEach(letter => {
+            steps.push({
+              type: 'letter_spotlight',
+              itemId: letter.id,
+              letter
+            });
+          });
 
-        round1.forEach(d => steps.push(d));
-
-        // Second spaced recall round (Lv.2+): Standard Looped font only, shuffled with spacing
-        if (lvl >= 2) {
-          const lastRound1Id = steps[steps.length - 1]?.itemId;
-          const round2 = spaceDrillsAfterSpotlights(
-            letters.map(letter => createSoundToLetterStep(letter, false, allowedLetterIds)),
-            lastRound1Id
+          // Immediate multi-angle active recall on this chunk: Letter -> Sound (trains actual reading!)
+          const lastSpotlightId = chunk[chunk.length - 1]?.id;
+          const chunkAllowed = new Set(allowedLetterIds);
+          const chunkReadDrills = spaceDrillsAfterSpotlights(
+            chunk.map(letter => createLetterToSoundStep(letter, chunkAllowed)),
+            lastSpotlightId
           );
-          if (pastLetters.length > 0 && letters.length > 2) {
-            const spiralLetter = pastLetters[Math.floor(Math.random() * Math.min(4, pastLetters.length))];
+
+          // On small chunks when past letters exist, open with 1 spiral review to prevent instant parrot recall
+          if (c === 0 && pastLetters.length > 0 && chunk.length <= 2) {
+            const spiralLetter = pastLetters[Math.floor(Math.random() * Math.min(3, pastLetters.length))];
             const spiralAllowed = new Set(allowedLetterIds);
             spiralAllowed.add(spiralLetter.id);
-            const spiralStep = createSoundToLetterStep(spiralLetter, false, spiralAllowed);
+            const spiralStep = createLetterToSoundStep(spiralLetter, spiralAllowed);
             spiralStep.isSpiralReview = true;
             steps.push(spiralStep);
           }
-          round2.forEach(d => steps.push(d));
+
+          chunkReadDrills.forEach(d => steps.push(d));
+        }
+
+        // Round 2: Sound -> Letter + Look-Alike Spotter across all letters in this node
+        const lastRound1Id = steps[steps.length - 1]?.itemId;
+        const round2 = spaceDrillsAfterSpotlights(
+          letters.map(letter => createSoundToLetterStep(letter, false, allowedLetterIds, true)),
+          lastRound1Id
+        );
+        if (pastLetters.length > 0 && letters.length > 2) {
+          const spiralLetter = pastLetters[Math.floor(Math.random() * Math.min(4, pastLetters.length))];
+          const spiralAllowed = new Set(allowedLetterIds);
+          spiralAllowed.add(spiralLetter.id);
+          const spiralStep = createSoundToLetterStep(spiralLetter, false, spiralAllowed, true);
+          spiralStep.isSpiralReview = true;
+          steps.push(spiralStep);
+        }
+        round2.forEach(d => steps.push(d));
+
+        // Extra spaced recall round at Lv.3 / Overdrive: reverse direction for rock-solid mastery
+        if (lvl >= 3) {
+          const lastRound2Id = steps[steps.length - 1]?.itemId;
+          const round3 = spaceDrillsAfterSpotlights(
+            letters.map(letter => createLetterToSoundStep(letter, allowedLetterIds)),
+            lastRound2Id
+          );
+          round3.forEach(d => steps.push(d));
         }
       }
 
@@ -9752,7 +10142,7 @@
     }
     function isConsonantLetter(letter) { return /Consonant/.test((letter && letter.category) || ''); }
 
-    function createSoundToLetterStep(targetLetter, isModern = false, allowedLetterIds = null) {
+    function createSoundToLetterStep(targetLetter, isModern = false, allowedLetterIds = null, preferTwins = false) {
       const lvl = getEffectiveCourseLevel();
       const distCount = lvl === 1 ? 2 : (appState.levelOverdrive ? 4 : 3);
       const targetSound = getThaiLetterBaseSound(targetLetter);
@@ -9773,12 +10163,32 @@
       const usedBases = new Set([targetSound]);
       const fallbackPool = LETTERS_DB.filter(l => l.id !== targetLetter.id && !pool.some(p => p.id === l.id));
       const distractors = [];
+      let includedTwin = false;
+
+      // Prioritize look-alike twins first when in Look-Alike Spotter mode so eye contrast is trained directly
+      if (preferTwins && targetLetter.twins && targetLetter.twins.length > 0) {
+        const twinChars = new Set(targetLetter.twins.map(tw => tw.char));
+        const twinCandidates = LETTERS_DB.filter(l =>
+          l.id !== targetLetter.id &&
+          twinChars.has(l.char) &&
+          getThaiLetterBaseSound(l) !== targetSound
+        );
+        for (const twCand of twinCandidates.sort(() => Math.random() - 0.5)) {
+          const base = getThaiLetterBaseSound(twCand);
+          if (usedBases.has(base)) continue;
+          usedBases.add(base);
+          distractors.push(twCand);
+          includedTwin = true;
+          if (distractors.length >= distCount) break;
+        }
+      }
+
       for (const cand of [...pool.sort(() => Math.random() - 0.5), ...fallbackPool]) {
+        if (distractors.length >= distCount) break;
         const base = getThaiLetterBaseSound(cand);
         if (usedBases.has(base)) continue;
         usedBases.add(base);
         distractors.push(cand);
-        if (distractors.length >= distCount) break;
       }
       const options = [targetLetter, ...distractors].sort(() => Math.random() - 0.5);
       return {
@@ -9786,7 +10196,36 @@
         itemId: targetLetter.id,
         target: targetLetter,
         options,
+        isTwinSpotter: includedTwin,
         isModernFont: false // Standard looped Thai script for all drills
+      };
+    }
+
+    function createLetterToSoundStep(targetLetter, allowedLetterIds = null) {
+      const lvl = getEffectiveCourseLevel();
+      const distCount = lvl === 1 ? 2 : (appState.levelOverdrive ? 4 : 3);
+      const targetSound = getThaiLetterBaseSound(targetLetter);
+      let pool = LETTERS_DB.filter(l => l.id !== targetLetter.id && getThaiLetterBaseSound(l) !== targetSound);
+      if (allowedLetterIds && allowedLetterIds.size > 0) {
+        const scoped = pool.filter(l => allowedLetterIds.has(l.id));
+        if (scoped.length > 0) pool = scoped;
+      }
+      const usedBases = new Set([targetSound]);
+      const fallbackPool = LETTERS_DB.filter(l => l.id !== targetLetter.id && !pool.some(p => p.id === l.id));
+      const distractors = [];
+      for (const cand of [...pool.sort(() => Math.random() - 0.5), ...fallbackPool]) {
+        if (distractors.length >= distCount) break;
+        const base = getThaiLetterBaseSound(cand);
+        if (usedBases.has(base)) continue;
+        usedBases.add(base);
+        distractors.push(cand);
+      }
+      const options = [targetLetter, ...distractors].sort(() => Math.random() - 0.5);
+      return {
+        type: 'letter_to_sound',
+        itemId: targetLetter.id,
+        target: targetLetter,
+        options
       };
     }
 
@@ -11184,11 +11623,13 @@
                         <span>Lettering</span>
                       </button>
 
+                      ${!step.hideMeaningHint ? `
                       <!-- 2. Meaning Toggle -->
                       <button type="button" id="btn-hint-meaning" onclick="toggleStreetMeaningHint()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#161924] hover:bg-[#222738] border border-[#2b3248] text-emerald-300 text-xs font-semibold cursor-pointer active:scale-95 transition-all" title="Toggle English Translation">
                         <span>🌐</span>
                         <span>Meaning</span>
                       </button>
+                      ` : ''}
                     </div>
 
                     <!-- Quick Replay Audio Button for Vendor's Question -->
@@ -11264,91 +11705,156 @@
       }
 
       // ---------------------------------------------------------------------
-      // STEP A: LETTER SPOTLIGHT CARD
+      // STEP A: LETTER SPOTLIGHT CARD (Industry-Standard Adult Thai Script Method)
       // ---------------------------------------------------------------------
       if (step.type === 'letter_spotlight') {
         const l = step.letter;
+        const cleanAudio = l.soundTts || l.tts;
+        const classBadgeStyle = l.category.includes('High-Class')
+          ? 'bg-amber-500/15 border-amber-500/35 text-amber-300'
+          : l.category.includes('Low-Class')
+            ? 'bg-violet-500/15 border-violet-500/35 text-violet-300'
+            : l.category.includes('Vowel') && !l.category.includes('Consonant')
+              ? 'bg-emerald-500/15 border-emerald-500/35 text-emerald-300'
+              : 'bg-sky-500/15 border-sky-500/35 text-sky-300';
+        const isConsonant = l.category.includes('Consonant');
+        const twinsHtml = (l.twins && l.twins.length > 0) ? `
+          <div class="pt-2.5 border-t border-[#1c1f28] space-y-2">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-amber-300 flex items-center gap-1.5">
+              <span>👀</span>
+              <span>Don't Confuse With (Shape Twins)</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-${Math.min(2, l.twins.length)} gap-2">
+              ${l.twins.map(tw => `
+                <div class="flex items-center gap-3 bg-[#141720] border border-[#242836] rounded-xl px-3 py-2">
+                  <span class="font-thai-standard text-2xl font-bold text-white w-8 text-center shrink-0">${tw.char}</span>
+                  <div class="min-w-0">
+                    <div class="text-xs font-bold text-sky-300">"${tw.sound}"</div>
+                    <div class="text-[11px] text-slate-400 leading-snug">${tw.diff}</div>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        ` : '';
+        const anchorHtml = l.anchorWord ? `
+          <div class="bg-emerald-500/10 border border-emerald-500/25 rounded-2xl px-4 py-3 flex items-center justify-between gap-3 text-left">
+            <div class="space-y-0.5 min-w-0">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-emerald-300">Read It in a Real Word</div>
+              <div class="flex items-baseline gap-2 flex-wrap">
+                <span class="font-thai-standard text-2xl font-bold text-white">${l.anchorWord.thai}</span>
+                <span class="text-sm font-bold text-emerald-300">${l.anchorWord.roman}</span>
+                <span class="text-xs text-slate-300">— ${l.anchorWord.meaning}</span>
+              </div>
+              <div class="text-[11px] text-slate-400">${l.anchorWord.breakdown}</div>
+            </div>
+            <button onclick="playThaiAudio('${l.anchorWord.thai}', this)" class="w-10 h-10 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-400/40 text-emerald-200 flex items-center justify-center shrink-0 transition-all cursor-pointer" title="Hear Word">
+              🔊
+            </button>
+          </div>
+        ` : '';
+
         stage.innerHTML = `
-          <div class="bg-[#16181d] border border-[#252934] rounded-3xl p-6 sm:p-8 space-y-6 text-center shadow-xl">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/15 border border-sky-500/30 text-sky-300 text-xs font-semibold">
-              New Letter Spotlight • ${l.category}
+          <div class="bg-[#16181d] border border-[#252934] rounded-3xl p-5 sm:p-7 space-y-5 text-center shadow-xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border text-xs font-semibold ${classBadgeStyle}">
+              <span>New Letter</span>
+              <span>•</span>
+              <span>${l.category}</span>
             </div>
 
             <!-- Dual Typography Presentation: Traditional (Looped) Prominent + Modern (Loopless) Beside It -->
-            <div class="py-2">
-              <div class="inline-flex items-center justify-center gap-6 sm:gap-10 bg-[#0e1016] border border-[#232737] rounded-3xl px-7 sm:px-10 py-5 mx-auto shadow-inner">
-                <!-- Standard / Traditional (Looped) Primary -->
+            <div class="py-1">
+              <div class="inline-flex items-center justify-center gap-6 sm:gap-10 bg-[#0e1016] border border-[#232737] rounded-3xl px-7 sm:px-10 py-4 mx-auto shadow-inner">
                 <div class="flex flex-col items-center">
                   <span class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-sky-400 mb-1.5">Standard</span>
                   <div class="font-thai-standard text-7xl sm:text-8xl font-bold text-white select-none leading-none tracking-normal">${l.display}</div>
                 </div>
-
-                <!-- Sleek Divider -->
                 <div class="w-px h-16 sm:h-20 bg-[#252a3a]"></div>
-
-                <!-- Modern (Loopless) ~45% Size -->
                 <div class="flex flex-col items-center">
                   <span class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-1.5">Modern</span>
                   <div class="font-thai-modern text-4xl sm:text-5xl font-bold text-slate-300 select-none leading-none tracking-normal">${l.display}</div>
                 </div>
               </div>
 
-              <div class="text-base font-semibold text-sky-400 mt-4">${l.sound}</div>
-              <div class="text-xs text-slate-400 mt-0.5">${l.name}</div>
+              <!-- Clean Reading Sound Hero -->
+              <div class="mt-4 space-y-1">
+                <div class="text-2xl sm:text-3xl font-extrabold text-sky-300 tracking-tight">"${l.soundShort || l.sound}"</div>
+                <div class="text-xs sm:text-sm text-slate-300">${l.soundLike || l.sound}</div>
+                ${l.finalNote ? `<div class="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-[#1e222d] border border-[#2c3142] text-[11px] text-slate-400">${l.finalNote}</div>` : ''}
+              </div>
             </div>
 
-            <div class="flex justify-center">
-              <button onclick="playThaiAudio('${l.tts}', this)" class="px-5 py-3 rounded-2xl bg-sky-500 hover:bg-sky-400 text-[#0e0f12] text-xs font-bold flex items-center gap-2 shadow-lg shadow-sky-500/20 transition-all cursor-pointer">
+            <!-- Dual Audio: Clean Reading Syllable (Primary) + Traditional Thai Name (Optional) -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5">
+              <button onclick="playThaiAudio('${cleanAudio}', this)" class="px-5 py-2.5 rounded-2xl bg-sky-500 hover:bg-sky-400 text-[#0e0f12] text-xs font-bold flex items-center gap-2 shadow-lg shadow-sky-500/20 transition-all cursor-pointer">
                 <span>🔊</span>
-                <span>Listen to Letter</span>
+                <span>Hear Pure Sound${isConsonant ? ` (${cleanAudio})` : ''}</span>
+              </button>
+              <button onclick="playThaiAudio('${l.tts}', this)" class="px-4 py-2.5 rounded-2xl bg-[#1c202b] hover:bg-[#252a38] border border-[#2e3446] text-slate-300 text-xs font-semibold flex items-center gap-1.5 transition-all cursor-pointer" title="Traditional Thai alphabet name (adds '-aw' + keyword)">
+                <span>🏷️</span>
+                <span>Thai Name: ${l.name}</span>
               </button>
             </div>
 
-            <div class="bg-[#0e0f12] border border-[#22252e] rounded-2xl p-4 text-left space-y-2 text-xs">
-              <div class="text-slate-300"><strong class="text-white">Position:</strong> ${l.position}</div>
-              <div class="text-slate-300"><strong class="text-white">Visual Clue:</strong> ${l.clue}</div>
-              <div class="pt-2 border-t border-[#1c1f28] text-[11px] text-slate-400 flex items-start gap-1.5">
-                <span class="text-sky-400 font-semibold shrink-0">Typography:</span>
-                <span><strong class="text-slate-200">Standard</strong> preserves authentic loops (textbooks &amp; school); <strong class="text-slate-200">Modern</strong> is loopless (contemporary street signs, menus &amp; branding).</span>
+            <!-- Memory Hook + Real Word Anchor + Look-Alike Twins -->
+            <div class="bg-[#0e0f12] border border-[#22252e] rounded-2xl p-4 text-left space-y-3 text-xs">
+              <div class="flex items-start gap-2.5">
+                <span class="text-base leading-none mt-0.5">💡</span>
+                <div class="space-y-0.5">
+                  <div class="text-[11px] font-bold uppercase tracking-wider text-sky-400">Memory Hook</div>
+                  <div class="text-slate-200 text-xs sm:text-sm leading-relaxed">${l.mnemonic || l.clue}</div>
+                </div>
               </div>
+              ${anchorHtml}
+              ${twinsHtml}
             </div>
           </div>
         `;
         actionBtn.textContent = 'Got It →';
         actionBtn.className = 'px-6 py-3 rounded-2xl bg-sky-400 hover:bg-sky-300 text-[#0e0f12] text-sm font-semibold transition-all cursor-pointer shrink-0';
         actionBtn.disabled = false;
-        setTimeout(() => playThaiAudio(l.tts), 250);
+        setTimeout(() => playThaiAudio(cleanAudio), 250);
       }
 
       // ---------------------------------------------------------------------
-      // STEP B: SOUND-TO-LETTER MATCH (Always Standard Looped Thai Font)
+      // STEP B: SOUND-TO-LETTER MATCH (Clean Syllable Audio + Sound Cue / Twin Spotter)
       // ---------------------------------------------------------------------
       else if (step.type === 'sound_to_letter') {
         const t = step.target;
+        const cleanAudio = t.soundTts || t.tts;
         stage.innerHTML = `
           <div class="bg-[#16181d] border border-[#252934] rounded-3xl p-6 sm:p-8 space-y-6 shadow-xl">
             <div class="text-center space-y-3">
-              <div class="flex items-center justify-center gap-2">
+              <div class="flex items-center justify-center gap-2 flex-wrap">
                 ${step.isSpiralReview ? `
                   <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-cyan-500/15 border border-cyan-500/30 text-cyan-300 text-[10px] font-semibold uppercase tracking-wider">
                     <span>🔄</span>
                     <span>Spiral Review</span>
                   </span>
                 ` : ''}
-                <span class="text-xs font-semibold uppercase tracking-wider text-sky-400">Ear &amp; Letter Recognition</span>
-                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-sky-500/10 border border-sky-500/20 text-sky-300 text-[10px] font-semibold uppercase tracking-wider">
-                  <span>Standard Font</span>
-                </span>
+                ${step.isTwinSpotter ? `
+                  <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/35 text-amber-300 text-[10px] font-bold uppercase tracking-wider">
+                    <span>👀</span>
+                    <span>Look-Alike Spotter</span>
+                  </span>
+                ` : `
+                  <span class="text-xs font-semibold uppercase tracking-wider text-sky-400">Sound → Letter</span>
+                `}
               </div>
-              <h3 class="text-lg font-semibold text-white">${isConsonantLetter(t) ? 'Tap the Thai letter that starts with this sound' : 'Tap the Thai vowel you hear'}</h3>
-              ${isConsonantLetter(t) ? `<p class="text-xs text-slate-400 max-w-xs mx-auto">A consonant can’t be said alone, so it is spoken with the vowel “ɔɔ”. Listen to how the sound <b>starts</b>.</p>` : ''}
+              <h3 class="text-base sm:text-lg font-semibold text-white">
+                ${step.isTwinSpotter ? 'Spot the exact letter among its look-alikes' : 'Tap the Thai letter for this sound'}
+              </h3>
 
-              <div class="pt-1 flex justify-center gap-2.5">
-                <button onclick="playThaiAudio('${getLetterDrillAudio(t)}', this)" class="w-14 h-14 rounded-2xl bg-sky-500 hover:bg-sky-400 text-[#0e0f12] text-xl flex items-center justify-center shadow-lg shadow-sky-500/20 transition-all cursor-pointer" title="Play Sound">
+              <!-- Clear Sound Prompt + Clean Syllable Audio Button -->
+              <div class="inline-flex items-center gap-4 bg-[#0e1016] border border-[#242838] rounded-2xl px-5 py-3 mx-auto">
+                <button onclick="playThaiAudio('${cleanAudio}', this)" class="w-12 h-12 rounded-xl bg-sky-500 hover:bg-sky-400 text-[#0e0f12] text-lg flex items-center justify-center shadow-lg shadow-sky-500/20 transition-all cursor-pointer shrink-0" title="Play Pure Sound">
                   🔊
                 </button>
+                <div class="text-left">
+                  <div class="text-xl sm:text-2xl font-extrabold text-sky-300 leading-tight">"${t.soundShort || t.sound}"</div>
+                  <div class="text-xs text-slate-400">${t.soundLike || t.sound}</div>
+                </div>
               </div>
-              ${appState.pace === 'chill' ? `<p class="text-xs text-slate-400">Clue: ${t.sound}</p>` : ''}
             </div>
 
             <div class="grid grid-cols-2 gap-3">
@@ -11357,8 +11863,8 @@
                   id="opt-btn-${opt.id}"
                   onclick="submitSoundToLetter('${opt.id}')"
                   class="p-5 rounded-2xl bg-[#0e0f12] hover:bg-[#1d2028] border-2 border-[#252934] flex flex-col items-center justify-center gap-1.5 transition-all cursor-pointer">
-                  <span class="font-thai-standard text-white text-4xl font-bold">${opt.display}</span>
-                  ${appState.pace === 'chill' ? `<span class="text-[11px] text-slate-400">${opt.sound.split(' ')[0]}</span>` : ''}
+                  <span class="font-thai-standard text-white text-4xl sm:text-5xl font-bold">${opt.display}</span>
+                  ${appState.pace === 'chill' ? `<span class="text-[11px] text-slate-400">${opt.soundShort || opt.sound.split(' ')[0]}</span>` : ''}
                 </button>
               `).join('')}
             </div>
@@ -11371,12 +11877,64 @@
             const cBtn = document.getElementById(`opt-btn-${step.chosenId}`);
             if (cBtn) { cBtn.classList.remove('bg-[#0e0f12]', 'border-[#252934]'); cBtn.classList.add('bg-rose-500/20', 'border-rose-400'); }
           }
-          finalizeStepFeedback(!!step.wasCorrect, step.feedbackDetail || `${t.display} = ${t.sound}`);
+          finalizeStepFeedback(!!step.wasCorrect, step.feedbackDetail || `${t.display} = "${t.soundShort || t.sound}"`);
         } else {
           actionBtn.textContent = 'Pick a Letter';
           actionBtn.className = 'px-6 py-3 rounded-2xl bg-[#22252e] text-slate-500 text-sm font-semibold cursor-not-allowed shrink-0';
           actionBtn.disabled = true;
-          setTimeout(() => playThaiAudio(getLetterDrillAudio(t)), 250);
+          setTimeout(() => playThaiAudio(cleanAudio), 250);
+        }
+      }
+
+      // ---------------------------------------------------------------------
+      // STEP B2: LETTER-TO-SOUND READING RECALL (Trains Instant Script Decoding)
+      // ---------------------------------------------------------------------
+      else if (step.type === 'letter_to_sound') {
+        const t = step.target;
+        stage.innerHTML = `
+          <div class="bg-[#16181d] border border-[#252934] rounded-3xl p-6 sm:p-8 space-y-6 shadow-xl">
+            <div class="text-center space-y-3">
+              <div class="flex items-center justify-center gap-2">
+                ${step.isSpiralReview ? `
+                  <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-cyan-500/15 border border-cyan-500/30 text-cyan-300 text-[10px] font-semibold uppercase tracking-wider">
+                    <span>🔄</span>
+                    <span>Spiral Review</span>
+                  </span>
+                ` : ''}
+                <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Letter → Sound Reading</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-semibold text-white">What sound does this letter make?</h3>
+
+              <div class="inline-flex items-center justify-center bg-[#0e1016] border border-[#242838] rounded-3xl px-10 py-5 mx-auto shadow-inner">
+                <span class="font-thai-standard text-7xl sm:text-8xl font-bold text-white select-none leading-none">${t.display}</span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              ${step.options.map(opt => `
+                <button
+                  id="lsopt-btn-${opt.id}"
+                  onclick="submitLetterToSound('${opt.id}')"
+                  class="p-4 rounded-2xl bg-[#0e0f12] hover:bg-[#1d2028] border-2 border-[#252934] flex flex-col items-center justify-center gap-1 transition-all cursor-pointer text-center">
+                  <span class="text-xl sm:text-2xl font-extrabold text-white">"${opt.soundShort || opt.sound.split(' ')[0]}"</span>
+                  <span class="text-[11px] text-slate-400 leading-snug">${opt.soundLike || opt.sound}</span>
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        `;
+        if (step.answered) {
+          const rightBtn = document.getElementById(`lsopt-btn-${t.id}`);
+          if (rightBtn) { rightBtn.classList.remove('bg-[#0e0f12]', 'border-[#252934]'); rightBtn.classList.add('bg-emerald-500/20', 'border-emerald-400'); }
+          if (!step.wasCorrect && step.chosenId) {
+            const cBtn = document.getElementById(`lsopt-btn-${step.chosenId}`);
+            if (cBtn) { cBtn.classList.remove('bg-[#0e0f12]', 'border-[#252934]'); cBtn.classList.add('bg-rose-500/20', 'border-rose-400'); }
+          }
+          finalizeStepFeedback(!!step.wasCorrect, step.feedbackDetail || `${t.display} = "${t.soundShort || t.sound}"`);
+        } else {
+          actionBtn.textContent = 'Pick a Sound';
+          actionBtn.className = 'px-6 py-3 rounded-2xl bg-[#22252e] text-slate-500 text-sm font-semibold cursor-not-allowed shrink-0';
+          actionBtn.disabled = true;
         }
       }
 
@@ -16400,7 +16958,47 @@ Return ONLY valid JSON array of 3 exchange objects with exact keys:
         saveState();
       }
 
-      const detailHtml = `<span class="inline-flex items-center gap-1.5 font-sans"><span class="font-thai-standard text-base font-bold text-white">${step.target.display}</span> <span class="text-[10px] text-sky-400 uppercase font-semibold">Std</span> <span class="text-slate-500">•</span> <span class="font-thai-modern text-sm font-bold text-slate-300">${step.target.display}</span> <span class="text-[10px] text-slate-400 uppercase font-medium">Mod</span> <span class="text-slate-300 ml-1">= ${step.target.sound}</span></span>${isConsonantLetter(step.target) ? `<div class="mt-1 text-[11px] text-slate-400 font-sans">You heard “${getLetterDrillAudio(step.target)}”, the letter’s name (${String(step.target.name || '').split(' ')[0]}). The sound it starts with is ${step.target.sound}.</div>` : ''}`;
+      const hookNote = step.target.mnemonic ? `<span class="text-slate-400 text-[11px] block mt-0.5">💡 ${step.target.mnemonic}</span>` : '';
+      const detailHtml = `<span class="font-sans"><span class="inline-flex items-center gap-1.5"><span class="font-thai-standard text-base font-bold text-white">${step.target.display}</span> <span class="text-sky-300 font-bold">"${step.target.soundShort || step.target.sound}"</span> <span class="text-slate-400 text-[11px]">(${step.target.soundLike || step.target.sound})</span></span>${hookNote}</span>`;
+      step.answered = true;
+      step.wasCorrect = isRight;
+      step.chosenId = chosenId;
+      step.feedbackDetail = detailHtml;
+      finalizeStepFeedback(isRight, detailHtml);
+    }
+
+    function submitLetterToSound(chosenId) {
+      if (!activeSession || activeSession.stepAnswered) return;
+      const step = activeSession.steps[activeSession.currentIndex];
+      if (step?.answered) return;
+      activeSession.stepAnswered = true;
+
+      const elapsed = Date.now() - activeSession.stepStartTime;
+      const isRight = chosenId === step.target.id;
+      recordItemAttempt(step.target.id, isRight, elapsed);
+
+      const chosenBtn = document.getElementById(`lsopt-btn-${chosenId}`);
+      const rightBtn = document.getElementById(`lsopt-btn-${step.target.id}`);
+
+      if (rightBtn) {
+        rightBtn.classList.remove('bg-[#0e0f12]', 'border-[#252934]');
+        rightBtn.classList.add('bg-emerald-500/20', 'border-emerald-400');
+      }
+      if (!isRight && chosenBtn) {
+        chosenBtn.classList.remove('bg-[#0e0f12]', 'border-[#252934]');
+        chosenBtn.classList.add('bg-rose-500/20', 'border-rose-400');
+      }
+
+      if (isRight) {
+        activeSession.correctCount += 1;
+        saveState();
+      }
+
+      const cleanAudio = step.target.soundTts || step.target.tts;
+      playThaiAudio(cleanAudio);
+
+      const hookNote = step.target.mnemonic ? `<span class="text-slate-400 text-[11px] block mt-0.5">💡 ${step.target.mnemonic}</span>` : '';
+      const detailHtml = `<span class="font-sans"><span class="inline-flex items-center gap-1.5"><span class="font-thai-standard text-base font-bold text-white">${step.target.display}</span> <span class="text-sky-300 font-bold">"${step.target.soundShort || step.target.sound}"</span> <span class="text-slate-400 text-[11px]">(${step.target.soundLike || step.target.sound})</span></span>${hookNote}</span>`;
       step.answered = true;
       step.wasCorrect = isRight;
       step.chosenId = chosenId;
@@ -16577,7 +17175,7 @@ Return ONLY valid JSON array of 3 exchange objects with exact keys:
 
       const sessionDrills = (activeSession.steps || []).filter(s =>
         !s.skippedKnown &&
-        (s.type === 'street_listening_drill' || s.type === 'sound_to_letter' || s.type === 'word_decode' || s.type === 'build_word')
+        (s.type === 'street_listening_drill' || s.type === 'sound_to_letter' || s.type === 'letter_to_sound' || s.type === 'word_decode' || s.type === 'build_word')
       );
       const convoTurnsTotal = (activeSession.steps || [])
         .filter(s => s.type === 'live_conversation')
