@@ -5235,101 +5235,6 @@
     "responseTts": "โอเคค่ะ เดี๋ยวมา"
   },
   {
-    "id": "ST_day_names",
-    "thai": "วันจันทร์ วันอังคาร วันพุธ",
-    "spoken": "wan jan, wan ang-khaan, wan phút",
-    "roman": "wan jan, wan ang-khaan, wan phút",
-    "meaning": "Monday, Tuesday, Wednesday (วัน + day name)",
-    "streetShift": "Every day name is วัน (wan) + a name: Mon จันทร์, Tue อังคาร, Wed พุธ, Thu พฤหัส, Fri ศุกร์, Sat เสาร์, Sun อาทิตย์. Learn them in two chunks.",
-    "unit": 2,
-    "theme": "Core: Days of the Week",
-    "category": "Days: Mon–Wed",
-    "tts": "วันจันทร์ วันอังคาร วันพุธ",
-    "words": [
-      {
-        "th": "วันจันทร์",
-        "ro": "wan jan",
-        "en": "Monday"
-      },
-      {
-        "th": "วันอังคาร",
-        "ro": "wan ang-khaan",
-        "en": "Tuesday"
-      },
-      {
-        "th": "วันพุธ",
-        "ro": "wan phút",
-        "en": "Wednesday"
-      }
-    ],
-    "situationPrompt": "The shop says 'วันอังคารปิดค่ะ' (wan ang-khaan bpìt khâ). Which day is it closed?",
-    "situationCorrect": "Tuesday (วันอังคาร wan ang-khaan)",
-    "situationDistractors": [
-      "Monday (วันจันทร์ wan jan)",
-      "Wednesday (วันพุธ wan phút)",
-      "Sunday (วันอาทิตย์ wan aa-thít)"
-    ],
-    "situationDialogue": {
-      "speaker": "Vendor",
-      "thai": "วันอังคารปิดค่ะ",
-      "spoken": "wan ang-khaan bpìt khâ",
-      "meaning": "We're closed on Tuesday.",
-      "tts": "วันอังคารปิดค่ะ"
-    },
-    "situationEverydayTip": "Tip: วัน + name never changes. Add วัน before any day: วันนี้ = today, วันจันทร์ = Monday.",
-    "responseTts": "วันอังคารไม่เป็นไรค่ะ"
-  },
-  {
-    "id": "ST_day_names2",
-    "thai": "วันพฤหัส วันศุกร์ วันเสาร์ วันอาทิตย์",
-    "spoken": "wan phá-rɯ́-hàt, wan sùk, wan sǎo, wan aa-thít",
-    "roman": "wan phá-rɯ́-hàt, wan sùk, wan sǎo, wan aa-thít",
-    "meaning": "Thursday, Friday, Saturday, Sunday",
-    "streetShift": "The second half of the week. Thais often shorten พฤหัสบดี to พฤหัส (phá-rɯ́-hàt) in speech, and อาทิตย์ (aa-thít) is the Sun.",
-    "unit": 2,
-    "theme": "Core: Days of the Week",
-    "category": "Days: Thu–Sun",
-    "tts": "วันพฤหัส วันศุกร์ วันเสาร์ วันอาทิตย์",
-    "words": [
-      {
-        "th": "วันพฤหัส",
-        "ro": "wan phá-rɯ́-hàt",
-        "en": "Thursday"
-      },
-      {
-        "th": "วันศุกร์",
-        "ro": "wan sùk",
-        "en": "Friday"
-      },
-      {
-        "th": "วันเสาร์",
-        "ro": "wan sǎo",
-        "en": "Saturday"
-      },
-      {
-        "th": "วันอาทิตย์",
-        "ro": "wan aa-thít",
-        "en": "Sunday"
-      }
-    ],
-    "situationPrompt": "The shop says 'วันอาทิตย์เปิดไหมคะ?' (wan aa-thít bpə̀ət mǎi khá?). Which day are they asking about?",
-    "situationCorrect": "Sunday (วันอาทิตย์ wan aa-thít)",
-    "situationDistractors": [
-      "Saturday (วันเสาร์ wan sǎo)",
-      "Friday (วันศุกร์ wan sùk)",
-      "Thursday (วันพฤหัส wan phá-rɯ́-hàt)"
-    ],
-    "situationDialogue": {
-      "speaker": "Customer",
-      "thai": "วันอาทิตย์เปิดไหมคะ",
-      "spoken": "wan aa-thít bpə̀ət mǎi khá?",
-      "meaning": "Are you open on Sunday?",
-      "tts": "วันอาทิตย์เปิดไหมคะ"
-    },
-    "situationEverydayTip": "Ask any day with 'วัน___ เปิดไหม?' (open on ___?). Ask the day itself: วันนี้วันอะไร (wan-níi wan à-rai) = what day is it today?",
-    "responseTts": "วันอาทิตย์เปิดค่ะ"
-  },
-  {
     "id": "ST_time_after_midnight",
     "thai": "ตีสอง",
     "spoken": "dtii sɔ̌ɔng",
@@ -5456,7 +5361,7 @@
     "roman": "dɯan-níi / dɯan-nâa",
     "meaning": "this month / next month",
     "streetShift": "เดือน (dɯan) = month. เดือนนี้ = this month, เดือนหน้า = next month, เดือนที่แล้ว = last month. Month names all end in -คม (31 days) or -ยน (30 days), except กุมภาพันธ์ (Feb).",
-    "unit": 2,
+    "unit": 5,
     "theme": "Core: Months",
     "category": "Months: the word",
     "tts": "เดือนนี้ เดือนหน้า",
@@ -5495,44 +5400,424 @@
     "responseTts": "ไปเดือนหน้าค่ะ"
   },
   {
-    "id": "ST_months_1",
-    "thai": "มกรา กุมภา มีนา เมษา",
-    "spoken": "má-gà-raa, gum-phaa, mii-naa, mee-sǎa",
-    "roman": "má-gà-raa, gum-phaa, mii-naa, mee-sǎa",
-    "meaning": "January, February, March, April (short spoken forms)",
-    "streetShift": "Thais usually drop the ending: มกราคม → มกรา, กุมภาพันธ์ → กุมภา, มีนาคม → มีนา, เมษายน → เมษา. Full names are written on forms.",
+    "id": "ST_day_sat",
+    "thai": "วันเสาร์",
+    "spoken": "wan sǎo",
+    "roman": "wan sǎo",
+    "meaning": "Saturday",
+    "streetShift": "วัน (wan) = day. เสาร์ (sǎo) = Saturn → Saturn-day = Saturday. Same idea as English!",
     "unit": 2,
+    "theme": "Core: Days of the Week",
+    "category": "Days: Saturday",
+    "tts": "วันเสาร์",
+    "words": [
+      {
+        "th": "วัน",
+        "ro": "wan",
+        "en": "day"
+      },
+      {
+        "th": "เสาร์",
+        "ro": "sǎo",
+        "en": "Saturn"
+      }
+    ],
+    "situationPrompt": "The market vendor says 'ตลาดเปิดวันเสาร์ค่ะ' (dtà-làat bpə̀ət wan sǎo khâ). When is the market open?",
+    "situationCorrect": "Saturday (วันเสาร์ wan sǎo)",
+    "situationDistractors": [
+      "Today (วันนี้ wan-níi)",
+      "Tomorrow (พรุ่งนี้ phrûng-níi)",
+      "Yesterday (เมื่อวาน mɯ̂a-waan)"
+    ],
+    "situationDialogue": {
+      "speaker": "Vendor",
+      "thai": "ตลาดเปิดวันเสาร์ค่ะ",
+      "spoken": "dtà-làat bpə̀ət wan sǎo khâ",
+      "meaning": "The market is open on Saturday.",
+      "tts": "ตลาดเปิดวันเสาร์ค่ะ"
+    },
+    "situationEverydayTip": "Memory hook: เสาร์ sǎo ≈ SAturn ≈ SAturday.",
+    "responseTts": "วันเสาร์ไปค่ะ"
+  },
+  {
+    "id": "ST_day_sun",
+    "thai": "วันอาทิตย์",
+    "spoken": "wan aa-thít",
+    "roman": "wan aa-thít",
+    "meaning": "Sunday",
+    "streetShift": "อาทิตย์ (aa-thít) = the sun → Sun-day = Sunday. Same as English again. Bonus: อาทิตย์ on its own also means 'week'.",
+    "unit": 2,
+    "theme": "Core: Days of the Week",
+    "category": "Days: Sunday",
+    "tts": "วันอาทิตย์",
+    "words": [
+      {
+        "th": "วัน",
+        "ro": "wan",
+        "en": "day"
+      },
+      {
+        "th": "อาทิตย์",
+        "ro": "aa-thít",
+        "en": "the sun"
+      }
+    ],
+    "situationPrompt": "You want to know if the shop is open on Sunday. What do you ask?",
+    "situationCorrect": "wan aa-thít bpə̀ət mǎi khá? (วันอาทิตย์เปิดไหมคะ?)",
+    "situationDistractors": [
+      "wan sǎo bpə̀ət mǎi khá? (วันเสาร์เปิดไหมคะ?)",
+      "wan-níi bpə̀ət mǎi khá? (วันนี้เปิดไหมคะ?)",
+      "bpə̀ət gìi moong khá? (เปิดกี่โมงคะ?)"
+    ],
+    "situationDialogue": {
+      "speaker": "Customer",
+      "thai": "วันอาทิตย์เปิดไหมคะ?",
+      "spoken": "wan aa-thít bpə̀ət mǎi khá?",
+      "meaning": "Are you open on Sunday?",
+      "tts": "วันอาทิตย์เปิดไหมคะ"
+    },
+    "situationEverydayTip": "Weekend = เสาร์ + อาทิตย์. Ask about any day: วัน___ เปิดไหม? (open on ___?)",
+    "responseTts": "วันอาทิตย์เปิดค่ะ"
+  },
+  {
+    "id": "ST_day_mon",
+    "thai": "วันจันทร์",
+    "spoken": "wan jan",
+    "roman": "wan jan",
+    "meaning": "Monday",
+    "streetShift": "จันทร์ (jan) = the moon → Moon-day = Monday. Exactly like English.",
+    "unit": 3,
+    "theme": "Core: Days of the Week",
+    "category": "Days: Monday",
+    "tts": "วันจันทร์",
+    "words": [
+      {
+        "th": "วัน",
+        "ro": "wan",
+        "en": "day"
+      },
+      {
+        "th": "จันทร์",
+        "ro": "jan",
+        "en": "the moon"
+      }
+    ],
+    "situationPrompt": "The massage shop says 'วันจันทร์ปิดค่ะ' (wan jan bpìt khâ). Which day is it closed?",
+    "situationCorrect": "Monday (วันจันทร์ wan jan)",
+    "situationDistractors": [
+      "Saturday (วันเสาร์ wan sǎo)",
+      "Sunday (วันอาทิตย์ wan aa-thít)",
+      "Today (วันนี้ wan-níi)"
+    ],
+    "situationDialogue": {
+      "speaker": "Vendor",
+      "thai": "วันจันทร์ปิดค่ะ",
+      "spoken": "wan jan bpìt khâ",
+      "meaning": "We’re closed on Monday.",
+      "tts": "วันจันทร์ปิดค่ะ"
+    },
+    "situationEverydayTip": "So far: Sun = sun, Mon = moon, Sat = Saturn. Three days that match English.",
+    "responseTts": "โอเคค่ะ วันเสาร์มาค่ะ"
+  },
+  {
+    "id": "ST_day_tue",
+    "thai": "วันอังคาร",
+    "spoken": "wan ang-khaan",
+    "roman": "wan ang-khaan",
+    "meaning": "Tuesday",
+    "streetShift": "อังคาร (ang-khaan) = Mars → Mars-day, like French 'mardi'. Mars is the red, angry planet: ANG-khaan.",
+    "unit": 3,
+    "theme": "Core: Days of the Week",
+    "category": "Days: Tuesday",
+    "tts": "วันอังคาร",
+    "words": [
+      {
+        "th": "วัน",
+        "ro": "wan",
+        "en": "day"
+      },
+      {
+        "th": "อังคาร",
+        "ro": "ang-khaan",
+        "en": "Mars"
+      }
+    ],
+    "situationPrompt": "The shop says 'วันอังคารปิดค่ะ' (wan ang-khaan bpìt khâ). Which day is it closed?",
+    "situationCorrect": "Tuesday (วันอังคาร wan ang-khaan)",
+    "situationDistractors": [
+      "Monday (วันจันทร์ wan jan)",
+      "Sunday (วันอาทิตย์ wan aa-thít)",
+      "Tomorrow (พรุ่งนี้ phrûng-níi)"
+    ],
+    "situationDialogue": {
+      "speaker": "Vendor",
+      "thai": "วันอังคารปิดค่ะ",
+      "spoken": "wan ang-khaan bpìt khâ",
+      "meaning": "We’re closed on Tuesday.",
+      "tts": "วันอังคารปิดค่ะ"
+    },
+    "situationEverydayTip": "Order so far: จันทร์ (Mon) → อังคาร (Tue).",
+    "responseTts": "วันอังคารไม่เป็นไรค่ะ"
+  },
+  {
+    "id": "ST_day_wed",
+    "thai": "วันพุธ",
+    "spoken": "wan phút",
+    "roman": "wan phút",
+    "meaning": "Wednesday",
+    "streetShift": "พุธ (phút) = Mercury, like French 'mercredi'. The shortest day name — one quick syllable, right in the middle of the week.",
+    "unit": 4,
+    "theme": "Core: Days of the Week",
+    "category": "Days: Wednesday",
+    "tts": "วันพุธ",
+    "words": [
+      {
+        "th": "วัน",
+        "ro": "wan",
+        "en": "day"
+      },
+      {
+        "th": "พุธ",
+        "ro": "phút",
+        "en": "Mercury"
+      }
+    ],
+    "situationPrompt": "Your friend asks 'วันพุธว่างไหม?' (wan phút wâang mǎi?). Which day are they asking about?",
+    "situationCorrect": "Wednesday (วันพุธ wan phút)",
+    "situationDistractors": [
+      "Monday (วันจันทร์ wan jan)",
+      "Tuesday (วันอังคาร wan ang-khaan)",
+      "Sunday (วันอาทิตย์ wan aa-thít)"
+    ],
+    "situationDialogue": {
+      "speaker": "Friend",
+      "thai": "วันพุธว่างไหม?",
+      "spoken": "wan phút wâang mǎi?",
+      "meaning": "Are you free on Wednesday?",
+      "tts": "วันพุธว่างไหม"
+    },
+    "situationEverydayTip": "ว่างไหม (wâang mǎi) = are you free? Works with any day.",
+    "responseTts": "วันพุธว่างค่ะ"
+  },
+  {
+    "id": "ST_day_thu",
+    "thai": "วันพฤหัส",
+    "spoken": "wan phá-rɯ́-hàt",
+    "roman": "wan phá-rɯ́-hàt",
+    "meaning": "Thursday",
+    "streetShift": "พฤหัส (phá-rɯ́-hàt) = Jupiter, like French 'jeudi'. The longest day name — calendars write พฤหัสบดี, but everyone says พฤหัส.",
+    "unit": 4,
+    "theme": "Core: Days of the Week",
+    "category": "Days: Thursday",
+    "tts": "วันพฤหัส",
+    "words": [
+      {
+        "th": "วัน",
+        "ro": "wan",
+        "en": "day"
+      },
+      {
+        "th": "พฤหัส",
+        "ro": "phá-rɯ́-hàt",
+        "en": "Jupiter"
+      }
+    ],
+    "situationPrompt": "A tour guide says the trip is 'วันพฤหัส' (wan phá-rɯ́-hàt). Which day is that?",
+    "situationCorrect": "Thursday (วันพฤหัส wan phá-rɯ́-hàt)",
+    "situationDistractors": [
+      "Wednesday (วันพุธ wan phút)",
+      "Tuesday (วันอังคาร wan ang-khaan)",
+      "Saturday (วันเสาร์ wan sǎo)"
+    ],
+    "situationDialogue": {
+      "speaker": "Guide",
+      "thai": "ทัวร์ไปวันพฤหัสครับ",
+      "spoken": "thua bpai wan phá-rɯ́-hàt khráp",
+      "meaning": "The tour goes on Thursday.",
+      "tts": "ทัวร์ไปวันพฤหัสครับ"
+    },
+    "situationEverydayTip": "Don’t mix them up: พุธ (Wed) is short, พฤหัส (Thu) is long.",
+    "responseTts": "วันพฤหัสได้ค่ะ"
+  },
+  {
+    "id": "ST_day_fri",
+    "thai": "วันศุกร์",
+    "spoken": "wan sùk",
+    "roman": "wan sùk",
+    "meaning": "Friday",
+    "streetShift": "ศุกร์ (sùk) = Venus, like French 'vendredi'. Memory hook: it sounds exactly like สุข (sùk) = happy. Friday = happy day.",
+    "unit": 4,
+    "theme": "Core: Days of the Week",
+    "category": "Days: Friday",
+    "tts": "วันศุกร์",
+    "words": [
+      {
+        "th": "วัน",
+        "ro": "wan",
+        "en": "day"
+      },
+      {
+        "th": "ศุกร์",
+        "ro": "sùk",
+        "en": "Venus"
+      }
+    ],
+    "situationPrompt": "Your friend says 'วันศุกร์เจอกันนะ' (wan sùk jəə gan ná). When are you meeting?",
+    "situationCorrect": "Friday (วันศุกร์ wan sùk)",
+    "situationDistractors": [
+      "Thursday (วันพฤหัส wan phá-rɯ́-hàt)",
+      "Saturday (วันเสาร์ wan sǎo)",
+      "Sunday (วันอาทิตย์ wan aa-thít)"
+    ],
+    "situationDialogue": {
+      "speaker": "Friend",
+      "thai": "วันศุกร์เจอกันนะ",
+      "spoken": "wan sùk jəə gan ná",
+      "meaning": "See you on Friday.",
+      "tts": "วันศุกร์เจอกันนะ"
+    },
+    "situationEverydayTip": "You now have the full week: จันทร์ อังคาร พุธ พฤหัส ศุกร์ เสาร์ อาทิตย์.",
+    "responseTts": "โอเค วันศุกร์เจอกัน"
+  },
+  {
+    "id": "ST_wan_arai",
+    "thai": "วันนี้วันอะไร",
+    "spoken": "wan-níi wan à-rai",
+    "roman": "wan-níi wan à-rai",
+    "meaning": "What day is it today?",
+    "streetShift": "อะไร (à-rai) = what. วันนี้วันอะไร = 'today, day what?'. Answer with วันนี้วัน + day: วันนี้วันศุกร์ = today is Friday.",
+    "unit": 4,
+    "theme": "Core: Days of the Week",
+    "category": "Days: What day?",
+    "tts": "วันนี้วันอะไร",
+    "words": [
+      {
+        "th": "วันนี้",
+        "ro": "wan-níi",
+        "en": "today"
+      },
+      {
+        "th": "วัน",
+        "ro": "wan",
+        "en": "day"
+      },
+      {
+        "th": "อะไร",
+        "ro": "à-rai",
+        "en": "what"
+      }
+    ],
+    "situationPrompt": "You’ve lost track of the days on holiday. How do you ask what day it is?",
+    "situationCorrect": "wan-níi wan à-rai khá? (วันนี้วันอะไรคะ?)",
+    "situationDistractors": [
+      "wan-níi bpə̀ət mǎi khá? (วันนี้เปิดไหมคะ?)",
+      "bpai mɯ̂a-lài khá? (ไปเมื่อไหร่คะ?)",
+      "bpìt gìi moong khá? (ปิดกี่โมงคะ?)"
+    ],
+    "situationDialogue": {
+      "speaker": "Traveller",
+      "thai": "วันนี้วันอะไรคะ?",
+      "spoken": "wan-níi wan à-rai khá?",
+      "meaning": "What day is it today?",
+      "tts": "วันนี้วันอะไรคะ"
+    },
+    "situationEverydayTip": "Same for tomorrow: พรุ่งนี้วันอะไร = what day is tomorrow?",
+    "responseTts": "วันนี้วันศุกร์ค่ะ"
+  },
+  {
+    "id": "ST_month_jan",
+    "thai": "มกรา",
+    "spoken": "má-gà-raa",
+    "roman": "má-gà-raa",
+    "meaning": "January",
+    "streetShift": "Full name มกราคม, but people just say มกรา. Month 1 — the list starts here.",
+    "unit": 5,
     "theme": "Core: Months",
-    "category": "Months: Jan–Apr",
-    "tts": "มกรา กุมภา มีนา เมษา",
+    "category": "Months: January",
+    "tts": "มกรา",
     "words": [
       {
         "th": "มกรา",
         "ro": "má-gà-raa",
         "en": "January"
-      },
+      }
+    ],
+    "situationPrompt": "Your friend says she’s going home 'เดือนมกรา' (dɯan má-gà-raa). When?",
+    "situationCorrect": "January (มกรา má-gà-raa)",
+    "situationDistractors": [
+      "This month (เดือนนี้ dɯan-níi)",
+      "Next month (เดือนหน้า dɯan-nâa)",
+      "Tomorrow (พรุ่งนี้ phrûng-níi)"
+    ],
+    "situationDialogue": {
+      "speaker": "Friend",
+      "thai": "กลับบ้านเดือนมกรา",
+      "spoken": "glàp bâan dɯan má-gà-raa",
+      "meaning": "I’m going home in January.",
+      "tts": "กลับบ้านเดือนมกรา"
+    },
+    "situationEverydayTip": "Say เดือน + month: เดือนมกรา = (the month of) January.",
+    "responseTts": "เดือนมกราเหรอคะ"
+  },
+  {
+    "id": "ST_month_feb",
+    "thai": "กุมภา",
+    "spoken": "gum-phaa",
+    "roman": "gum-phaa",
+    "meaning": "February",
+    "streetShift": "Full name กุมภาพันธ์ — the odd one out, the only month not ending in -คม or -ยน. Just like February is the odd month in English.",
+    "unit": 5,
+    "theme": "Core: Months",
+    "category": "Months: February",
+    "tts": "กุมภา",
+    "words": [
       {
         "th": "กุมภา",
         "ro": "gum-phaa",
         "en": "February"
-      },
+      }
+    ],
+    "situationPrompt": "Valentine’s Day is on the 14th of which Thai month?",
+    "situationCorrect": "กุมภา (gum-phaa) – February",
+    "situationDistractors": [
+      "มกรา (má-gà-raa) – January",
+      "เดือนหน้า (dɯan-nâa) – next month",
+      "เดือนนี้ (dɯan-níi) – this month"
+    ],
+    "situationDialogue": {
+      "speaker": "Friend",
+      "thai": "วาเลนไทน์เดือนกุมภา",
+      "spoken": "waa-len-thai dɯan gum-phaa",
+      "meaning": "Valentine’s is in February.",
+      "tts": "วาเลนไทน์เดือนกุมภา"
+    },
+    "situationEverydayTip": "Order so far: มกรา (1) → กุมภา (2).",
+    "responseTts": "ใช่ค่ะ เดือนกุมภา"
+  },
+  {
+    "id": "ST_month_mar",
+    "thai": "มีนา",
+    "spoken": "mii-naa",
+    "roman": "mii-naa",
+    "meaning": "March",
+    "streetShift": "Full name มีนาคม, spoken มีนา. March is when the hot season kicks in.",
+    "unit": 5,
+    "theme": "Core: Months",
+    "category": "Months: March",
+    "tts": "มีนา",
+    "words": [
       {
         "th": "มีนา",
         "ro": "mii-naa",
         "en": "March"
-      },
-      {
-        "th": "เมษา",
-        "ro": "mee-sǎa",
-        "en": "April"
       }
     ],
-    "situationPrompt": "A friend says 'เดือนมีนา' (dɯan mii-naa). Which month is that?",
+    "situationPrompt": "A friend says 'เดือนมีนาร้อนมาก' (dɯan mii-naa rɔ́ɔn mâak). Which month is very hot?",
     "situationCorrect": "March (มีนา mii-naa)",
     "situationDistractors": [
       "January (มกรา má-gà-raa)",
       "February (กุมภา gum-phaa)",
-      "April (เมษา mee-sǎa)"
+      "Next month (เดือนหน้า dɯan-nâa)"
     ],
     "situationDialogue": {
       "speaker": "Friend",
@@ -5541,48 +5826,173 @@
       "meaning": "March is very hot.",
       "tts": "เดือนมีนาร้อนมาก"
     },
-    "situationEverydayTip": "Songkran (Thai New Year) is in เมษา (April), the hottest, wettest-for-fun month.",
+    "situationEverydayTip": "มีนา (3) — heat starts.",
     "responseTts": "จริงค่ะ ร้อนมาก"
   },
   {
-    "id": "ST_months_2",
-    "thai": "พฤษภา มิถุนา กรกฎา สิงหา",
-    "spoken": "phrɯ́t-sà-phaa, mí-thù-naa, gà-rá-gà-daa, sǐng-hǎa",
-    "roman": "phrɯ́t-sà-phaa, mí-thù-naa, gà-rá-gà-daa, sǐng-hǎa",
-    "meaning": "May, June, July, August (short spoken forms)",
-    "streetShift": "Short forms: พฤษภาคม → พฤษภา, มิถุนายน → มิถุนา, กรกฎาคม → กรกฎา, สิงหาคม → สิงหา. The long names look scary, the short ones are what you hear.",
-    "unit": 2,
+    "id": "ST_month_apr",
+    "thai": "เมษา",
+    "spoken": "mee-sǎa",
+    "roman": "mee-sǎa",
+    "meaning": "April",
+    "streetShift": "Full name เมษายน, spoken เมษา. Songkran — the Thai New Year water fight — is on 13 เมษา. If you remember one month, make it this one.",
+    "unit": 5,
     "theme": "Core: Months",
-    "category": "Months: May–Aug",
-    "tts": "พฤษภา มิถุนา กรกฎา สิงหา",
+    "category": "Months: April",
+    "tts": "เมษา",
+    "words": [
+      {
+        "th": "เมษา",
+        "ro": "mee-sǎa",
+        "en": "April"
+      }
+    ],
+    "situationPrompt": "When is Songkran (สงกรานต์)?",
+    "situationCorrect": "เมษา (mee-sǎa) – April",
+    "situationDistractors": [
+      "มีนา (mii-naa) – March",
+      "มกรา (má-gà-raa) – January",
+      "กุมภา (gum-phaa) – February"
+    ],
+    "situationDialogue": {
+      "speaker": "Friend",
+      "thai": "สงกรานต์เดือนเมษา",
+      "spoken": "sǒng-graan dɯan mee-sǎa",
+      "meaning": "Songkran is in April.",
+      "tts": "สงกรานต์เดือนเมษา"
+    },
+    "situationEverydayTip": "เมษา (4) = Songkran month.",
+    "responseTts": "เมษาไปเล่นน้ำกัน"
+  },
+  {
+    "id": "ST_month_may",
+    "thai": "พฤษภา",
+    "spoken": "phrɯ́t-sà-phaa",
+    "roman": "phrɯ́t-sà-phaa",
+    "meaning": "May",
+    "streetShift": "Full name พฤษภาคม, spoken พฤษภา. Rainy season starts around here.",
+    "unit": 5,
+    "theme": "Core: Months",
+    "category": "Months: May",
+    "tts": "พฤษภา",
     "words": [
       {
         "th": "พฤษภา",
         "ro": "phrɯ́t-sà-phaa",
         "en": "May"
-      },
+      }
+    ],
+    "situationPrompt": "A friend says 'ฝนเริ่มตกเดือนพฤษภา' (fǒn rə̂əm dtòk dɯan phrɯ́t-sà-phaa). When does the rain start?",
+    "situationCorrect": "May (พฤษภา phrɯ́t-sà-phaa)",
+    "situationDistractors": [
+      "April (เมษา mee-sǎa)",
+      "March (มีนา mii-naa)",
+      "This month (เดือนนี้ dɯan-níi)"
+    ],
+    "situationDialogue": {
+      "speaker": "Friend",
+      "thai": "ฝนเริ่มตกเดือนพฤษภา",
+      "spoken": "fǒn rə̂əm dtòk dɯan phrɯ́t-sà-phaa",
+      "meaning": "The rain starts in May.",
+      "tts": "ฝนเริ่มตกเดือนพฤษภา"
+    },
+    "situationEverydayTip": "เมษา (4, Songkran) → พฤษภา (5, rain begins).",
+    "responseTts": "พฤษภาฝนตกเหรอ"
+  },
+  {
+    "id": "ST_month_jun",
+    "thai": "มิถุนา",
+    "spoken": "mí-thù-naa",
+    "roman": "mí-thù-naa",
+    "meaning": "June",
+    "streetShift": "Full name มิถุนายน (-ยน = 30 days, and June has 30). Spoken มิถุนา.",
+    "unit": 5,
+    "theme": "Core: Months",
+    "category": "Months: June",
+    "tts": "มิถุนา",
+    "words": [
       {
         "th": "มิถุนา",
         "ro": "mí-thù-naa",
         "en": "June"
-      },
+      }
+    ],
+    "situationPrompt": "Your friend says 'ไปเชียงใหม่เดือนมิถุนา' (bpai chiang-mài dɯan mí-thù-naa). When are they going?",
+    "situationCorrect": "June (มิถุนา mí-thù-naa)",
+    "situationDistractors": [
+      "May (พฤษภา phrɯ́t-sà-phaa)",
+      "April (เมษา mee-sǎa)",
+      "Next month (เดือนหน้า dɯan-nâa)"
+    ],
+    "situationDialogue": {
+      "speaker": "Friend",
+      "thai": "ไปเชียงใหม่เดือนมิถุนา",
+      "spoken": "bpai chiang-mài dɯan mí-thù-naa",
+      "meaning": "I’m going to Chiang Mai in June.",
+      "tts": "ไปเชียงใหม่เดือนมิถุนา"
+    },
+    "situationEverydayTip": "Endings help: -คม = 31 days, -ยน = 30 days.",
+    "responseTts": "มิถุนาฝนตกนะ"
+  },
+  {
+    "id": "ST_month_jul",
+    "thai": "กรกฎา",
+    "spoken": "gà-rá-gà-daa",
+    "roman": "gà-rá-gà-daa",
+    "meaning": "July",
+    "streetShift": "Full name กรกฎาคม, spoken กรกฎา. Long but rhythmic — say it like a drumroll: gà-rá-gà-daa.",
+    "unit": 6,
+    "theme": "Core: Months",
+    "category": "Months: July",
+    "tts": "กรกฎา",
+    "words": [
       {
         "th": "กรกฎา",
         "ro": "gà-rá-gà-daa",
         "en": "July"
-      },
+      }
+    ],
+    "situationPrompt": "Your friend says 'ไปเที่ยวเดือนกรกฎา' (bpai thîao dɯan gà-rá-gà-daa). When is the trip?",
+    "situationCorrect": "July (กรกฎา gà-rá-gà-daa)",
+    "situationDistractors": [
+      "June (มิถุนา mí-thù-naa)",
+      "May (พฤษภา phrɯ́t-sà-phaa)",
+      "This month (เดือนนี้ dɯan-níi)"
+    ],
+    "situationDialogue": {
+      "speaker": "Friend",
+      "thai": "ไปเที่ยวเดือนกรกฎา",
+      "spoken": "bpai thîao dɯan gà-rá-gà-daa",
+      "meaning": "I’m going on a trip in July.",
+      "tts": "ไปเที่ยวเดือนกรกฎา"
+    },
+    "situationEverydayTip": "มิถุนา (6) → กรกฎา (7).",
+    "responseTts": "กรกฎาเหรอ ดีจัง"
+  },
+  {
+    "id": "ST_month_aug",
+    "thai": "สิงหา",
+    "spoken": "sǐng-hǎa",
+    "roman": "sǐng-hǎa",
+    "meaning": "August",
+    "streetShift": "Full name สิงหาคม, spoken สิงหา. Memory hook: สิงห์ (sǐng) = lion, like Singha beer. สิงหา = Leo, the lion month.",
+    "unit": 6,
+    "theme": "Core: Months",
+    "category": "Months: August",
+    "tts": "สิงหา",
+    "words": [
       {
         "th": "สิงหา",
         "ro": "sǐng-hǎa",
         "en": "August"
       }
     ],
-    "situationPrompt": "A friend says 'เดือนสิงหา' (dɯan sǐng-hǎa). Which month is that?",
+    "situationPrompt": "A friend says 'เดือนสิงหาฝนตกบ่อย' (dɯan sǐng-hǎa fǒn dtòk bɔ̀i). Which month is that?",
     "situationCorrect": "August (สิงหา sǐng-hǎa)",
     "situationDistractors": [
-      "May (พฤษภา phrɯ́t-sà-phaa)",
+      "July (กรกฎา gà-rá-gà-daa)",
       "June (มิถุนา mí-thù-naa)",
-      "July (กรกฎา gà-rá-gà-daa)"
+      "May (พฤษภา phrɯ́t-sà-phaa)"
     ],
     "situationDialogue": {
       "speaker": "Friend",
@@ -5591,48 +6001,138 @@
       "meaning": "It rains often in August.",
       "tts": "เดือนสิงหาฝนตกบ่อย"
     },
-    "situationEverydayTip": "Rainy season runs roughly May–October (พฤษภา to ตุลา).",
+    "situationEverydayTip": "Mother’s Day in Thailand is 12 สิงหา.",
     "responseTts": "ใช่ค่ะ ฝนตกบ่อย"
   },
   {
-    "id": "ST_months_3",
-    "thai": "กันยา ตุลา พฤศจิกา ธันวา",
-    "spoken": "gan-yaa, dtù-laa, phrɯ́t-sà-jì-gaa, than-waa",
-    "roman": "gan-yaa, dtù-laa, phrɯ́t-sà-jì-gaa, than-waa",
-    "meaning": "September, October, November, December (short spoken forms)",
-    "streetShift": "Short forms: กันยายน → กันยา, ตุลาคม → ตุลา, พฤศจิกายน → พฤศจิกา, ธันวาคม → ธันวา. ธันวา (December) is peak cool season and tourist high season.",
-    "unit": 2,
+    "id": "ST_month_sep",
+    "thai": "กันยา",
+    "spoken": "gan-yaa",
+    "roman": "gan-yaa",
+    "meaning": "September",
+    "streetShift": "Full name กันยายน (-ยน = 30 days), spoken กันยา. Usually the wettest month in Bangkok.",
+    "unit": 6,
     "theme": "Core: Months",
-    "category": "Months: Sep–Dec",
-    "tts": "กันยา ตุลา พฤศจิกา ธันวา",
+    "category": "Months: September",
+    "tts": "กันยา",
     "words": [
       {
         "th": "กันยา",
         "ro": "gan-yaa",
         "en": "September"
-      },
+      }
+    ],
+    "situationPrompt": "A friend says 'เดือนกันยาฝนตกหนัก' (dɯan gan-yaa fǒn dtòk nàk). Which month has heavy rain?",
+    "situationCorrect": "September (กันยา gan-yaa)",
+    "situationDistractors": [
+      "August (สิงหา sǐng-hǎa)",
+      "July (กรกฎา gà-rá-gà-daa)",
+      "Next month (เดือนหน้า dɯan-nâa)"
+    ],
+    "situationDialogue": {
+      "speaker": "Friend",
+      "thai": "เดือนกันยาฝนตกหนัก",
+      "spoken": "dɯan gan-yaa fǒn dtòk nàk",
+      "meaning": "It rains heavily in September.",
+      "tts": "เดือนกันยาฝนตกหนัก"
+    },
+    "situationEverydayTip": "สิงหา (8) → กันยา (9).",
+    "responseTts": "จริงค่ะ ฝนตกหนัก"
+  },
+  {
+    "id": "ST_month_oct",
+    "thai": "ตุลา",
+    "spoken": "dtù-laa",
+    "roman": "dtù-laa",
+    "meaning": "October",
+    "streetShift": "Full name ตุลาคม, spoken ตุลา. Short and easy. The rains usually stop around ตุลา.",
+    "unit": 6,
+    "theme": "Core: Months",
+    "category": "Months: October",
+    "tts": "ตุลา",
+    "words": [
       {
         "th": "ตุลา",
         "ro": "dtù-laa",
         "en": "October"
-      },
+      }
+    ],
+    "situationPrompt": "A friend says 'ฝนหยุดเดือนตุลา' (fǒn yùt dɯan dtù-laa). When does the rain stop?",
+    "situationCorrect": "October (ตุลา dtù-laa)",
+    "situationDistractors": [
+      "September (กันยา gan-yaa)",
+      "August (สิงหา sǐng-hǎa)",
+      "Next month (เดือนหน้า dɯan-nâa)"
+    ],
+    "situationDialogue": {
+      "speaker": "Friend",
+      "thai": "ฝนหยุดเดือนตุลา",
+      "spoken": "fǒn yùt dɯan dtù-laa",
+      "meaning": "The rain stops in October.",
+      "tts": "ฝนหยุดเดือนตุลา"
+    },
+    "situationEverydayTip": "กันยา (9, wettest) → ตุลา (10, rain ends).",
+    "responseTts": "ตุลาไปเที่ยวกัน"
+  },
+  {
+    "id": "ST_month_nov",
+    "thai": "พฤศจิกา",
+    "spoken": "phrɯ́t-sà-jì-gaa",
+    "roman": "phrɯ́t-sà-jì-gaa",
+    "meaning": "November",
+    "streetShift": "Full name พฤศจิกายน, spoken พฤศจิกา. Careful: it starts like พฤษภา (May) — listen for the -jì-gaa ending. Loy Krathong is usually in พฤศจิกา.",
+    "unit": 6,
+    "theme": "Core: Months",
+    "category": "Months: November",
+    "tts": "พฤศจิกา",
+    "words": [
       {
         "th": "พฤศจิกา",
         "ro": "phrɯ́t-sà-jì-gaa",
         "en": "November"
-      },
+      }
+    ],
+    "situationPrompt": "When is Loy Krathong (ลอยกระทง) usually?",
+    "situationCorrect": "พฤศจิกา (phrɯ́t-sà-jì-gaa) – November",
+    "situationDistractors": [
+      "พฤษภา (phrɯ́t-sà-phaa) – May",
+      "ตุลา (dtù-laa) – October",
+      "กันยา (gan-yaa) – September"
+    ],
+    "situationDialogue": {
+      "speaker": "Friend",
+      "thai": "ลอยกระทงเดือนพฤศจิกา",
+      "spoken": "lɔɔi grà-thong dɯan phrɯ́t-sà-jì-gaa",
+      "meaning": "Loy Krathong is in November.",
+      "tts": "ลอยกระทงเดือนพฤศจิกา"
+    },
+    "situationEverydayTip": "พฤษภา = May (…phaa), พฤศจิกา = November (…jì-gaa).",
+    "responseTts": "ไปลอยกระทงกัน"
+  },
+  {
+    "id": "ST_month_dec",
+    "thai": "ธันวา",
+    "spoken": "than-waa",
+    "roman": "than-waa",
+    "meaning": "December",
+    "streetShift": "Full name ธันวาคม, spoken ธันวา. Peak cool season and tourist high season.",
+    "unit": 6,
+    "theme": "Core: Months",
+    "category": "Months: December",
+    "tts": "ธันวา",
+    "words": [
       {
         "th": "ธันวา",
         "ro": "than-waa",
         "en": "December"
       }
     ],
-    "situationPrompt": "A friend says 'เดือนธันวา' (dɯan than-waa). Which month is that?",
+    "situationPrompt": "A friend says 'เดือนธันวาอากาศเย็น' (dɯan than-waa aa-gàat yen). Which month is cool?",
     "situationCorrect": "December (ธันวา than-waa)",
     "situationDistractors": [
-      "September (กันยา gan-yaa)",
+      "November (พฤศจิกา phrɯ́t-sà-jì-gaa)",
       "October (ตุลา dtù-laa)",
-      "November (พฤศจิกา phrɯ́t-sà-jì-gaa)"
+      "September (กันยา gan-yaa)"
     ],
     "situationDialogue": {
       "speaker": "Friend",
@@ -5642,7 +6142,7 @@
       "tts": "เดือนธันวาอากาศเย็น"
     },
     "situationEverydayTip": "Ask the month: เดือนอะไร (dɯan à-rai) = which month?",
-    "responseTts": "เดือนธันวาค่ะ"
+    "responseTts": "ใช่ค่ะ ธันวาเย็นสบาย"
   },
   {
     "id": "ST_muea_rai",
@@ -6863,30 +7363,6 @@
                     ]
                   },
                   {
-                    "id": "s2_c5",
-                    "title": "Core: Days of the Week",
-                    "type": "street",
-                    "icon": "🗓️",
-                    "description": "Seven days in two chunks: wan + name. Mon–Wed, then Thu–Sun, and asking if a shop is open.",
-                    "itemIds": [
-                      "ST_day_names",
-                      "ST_day_names2"
-                    ]
-                  },
-                  {
-                    "id": "s2_c6",
-                    "title": "Core: Months",
-                    "type": "street",
-                    "icon": "📆",
-                    "description": "dɯan-níi / dɯan-nâa, then the 12 months in three chunks of four, in the short forms Thais actually say.",
-                    "itemIds": [
-                      "ST_month_intro",
-                      "ST_months_1",
-                      "ST_months_2",
-                      "ST_months_3"
-                    ]
-                  },
-                  {
                         "id": "s2_n1",
                         "title": "Sweetness & Ice Customization",
                         "type": "street",
@@ -6923,6 +7399,17 @@
                               "ST_mii_hlort",
                               "ST_wen_dai_mai"
                         ]
+                  },
+                  {
+                    "id": "s2_d1",
+                    "title": "Core: Days — The Weekend",
+                    "type": "street",
+                    "icon": "🗓️",
+                    "description": "Just two days to start: Saturday (Saturn-day) and Sunday (Sun-day) — named the same way as English.",
+                    "itemIds": [
+                      "ST_day_sat",
+                      "ST_day_sun"
+                    ]
                   }
             ]
       },
@@ -6978,6 +7465,17 @@
                               "ST_phii_driver",
                               "ST_poet_meter"
                         ]
+                  },
+                  {
+                    "id": "s3_d2",
+                    "title": "Core: Days — Monday & Tuesday",
+                    "type": "street",
+                    "icon": "🗓️",
+                    "description": "Monday = moon-day, just like English. Tuesday = Mars-day.",
+                    "itemIds": [
+                      "ST_day_mon",
+                      "ST_day_tue"
+                    ]
                   },
                   {
                         "id": "s3_n2",
@@ -7051,6 +7549,17 @@
                         ]
                   },
                   {
+                    "id": "s4_d3",
+                    "title": "Core: Days — Wednesday & Thursday",
+                    "type": "street",
+                    "icon": "🗓️",
+                    "description": "Wednesday (short: phút) and Thursday (long: phá-rɯ́-hàt).",
+                    "itemIds": [
+                      "ST_day_wed",
+                      "ST_day_thu"
+                    ]
+                  },
+                  {
                         "id": "s4_n2",
                         "title": "Rapid Street Contractions",
                         "type": "street",
@@ -7061,6 +7570,17 @@
                               "ST_yang_nii",
                               "ST_yang_nan"
                         ]
+                  },
+                  {
+                    "id": "s4_d4",
+                    "title": "Core: Days — Friday & What Day Is It?",
+                    "type": "street",
+                    "icon": "🗓️",
+                    "description": "Friday sounds like 'happy' (sùk), plus asking what day it is today.",
+                    "itemIds": [
+                      "ST_day_fri",
+                      "ST_wan_arai"
+                    ]
                   },
                   {
                         "id": "s4_n3",
@@ -7121,6 +7641,18 @@
                         ]
                   },
                   {
+                    "id": "s5_m1",
+                    "title": "Core: Months — This Month, Jan & Feb",
+                    "type": "street",
+                    "icon": "📆",
+                    "description": "dɯan-níi / dɯan-nâa, then January and February in the short forms Thais say.",
+                    "itemIds": [
+                      "ST_month_intro",
+                      "ST_month_jan",
+                      "ST_month_feb"
+                    ]
+                  },
+                  {
                         "id": "s5_n2",
                         "title": "Urgency, Imperatives & Reaction Tone",
                         "type": "street",
@@ -7133,6 +7665,17 @@
                         ]
                   },
                   {
+                    "id": "s5_m2",
+                    "title": "Core: Months — March & April",
+                    "type": "street",
+                    "icon": "📆",
+                    "description": "March (hot season starts) and April (Songkran).",
+                    "itemIds": [
+                      "ST_month_mar",
+                      "ST_month_apr"
+                    ]
+                  },
+                  {
                         "id": "s5_n3",
                         "title": "Sweet Softeners & Counter-Questions",
                         "type": "street",
@@ -7142,6 +7685,17 @@
                               "ST_na",
                               "ST_la"
                         ]
+                  },
+                  {
+                    "id": "s5_m3",
+                    "title": "Core: Months — May & June",
+                    "type": "street",
+                    "icon": "📆",
+                    "description": "May (rain starts) and June.",
+                    "itemIds": [
+                      "ST_month_may",
+                      "ST_month_jun"
+                    ]
                   }
             ]
       },
@@ -7176,6 +7730,17 @@
                         ]
                   },
                   {
+                    "id": "s6_m4",
+                    "title": "Core: Months — July & August",
+                    "type": "street",
+                    "icon": "📆",
+                    "description": "July (gà-rá-gà-daa) and August (sǐng-hǎa, the lion month).",
+                    "itemIds": [
+                      "ST_month_jul",
+                      "ST_month_aug"
+                    ]
+                  },
+                  {
                         "id": "s6_n2",
                         "title": "Everyday Thai Reactions",
                         "type": "street",
@@ -7186,6 +7751,17 @@
                               "ST_mai_pen_rai",
                               "ST_ao_di"
                         ]
+                  },
+                  {
+                    "id": "s6_m5",
+                    "title": "Core: Months — September & October",
+                    "type": "street",
+                    "icon": "📆",
+                    "description": "September (wettest) and October (rain ends).",
+                    "itemIds": [
+                      "ST_month_sep",
+                      "ST_month_oct"
+                    ]
                   },
                   {
                         "id": "s6_n3",
@@ -7200,6 +7776,17 @@
                               "ST_chill_chill",
                               "ST_ao_ngai_dii"
                         ]
+                  },
+                  {
+                    "id": "s6_m6",
+                    "title": "Core: Months — November & December",
+                    "type": "street",
+                    "icon": "📆",
+                    "description": "November (Loy Krathong) and December (cool season).",
+                    "itemIds": [
+                      "ST_month_nov",
+                      "ST_month_dec"
+                    ]
                   }
             ]
       }
@@ -8010,10 +8597,21 @@
     let scenarioAudioSeqCounter = 0;
     let currentScenarioAudioSeqId = 0;
 
+    // True while something the user asked to hear is still playing (scenario read-out,
+    // conversation playback, a tapped word...). Hover previews must never cut into it.
+    function isAudioBusy() {
+      if (currentScenarioAudioSeqId > 0) return true;
+      if (typeof convoPlayer !== 'undefined' && convoPlayer && convoPlayer.playing) return true;
+      if (currentAudio && !currentAudio.paused && !currentAudio.ended) return true;
+      try { if ('speechSynthesis' in window && (window.speechSynthesis.speaking || window.speechSynthesis.pending)) return true; } catch (e) {}
+      return false;
+    }
+
     function playHoverAudio(text) {
       if ('ontouchstart' in window || navigator.maxTouchPoints > 0) return; // Do not fire hover on touch/mobile
       clearTimeout(hoverAudioTimer);
       hoverAudioTimer = setTimeout(() => {
+        if (isAudioBusy()) return; // don't chop the clip that's currently playing
         playThaiAudio(text);
       }, 120);
     }
@@ -8059,6 +8657,56 @@
       utter.pitch = 1.0;
     }
 
+    // ---- Clip cache: every clip used to be re-downloaded from Google each time it played,
+    // so a slow/jittery connection produced gaps and stutters mid-sentence. Clips are now
+    // kept (fully buffered) in memory and the next clip of a sequence is fetched ahead.
+    const TTS_CACHE_MAX = 80;
+    const ttsClipCache = new Map(); // url -> HTMLAudioElement
+
+    function ttsUrl(lang, text) {
+      return `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=${lang}&q=${encodeURIComponent(text)}`;
+    }
+
+    function getTtsClip(url) {
+      let audio = ttsClipCache.get(url);
+      if (audio && audio.error) { ttsClipCache.delete(url); audio = null; }
+      if (audio) {
+        ttsClipCache.delete(url); ttsClipCache.set(url, audio); // LRU bump
+        return audio;
+      }
+      audio = new Audio();
+      audio.referrerPolicy = 'no-referrer';
+      audio.preload = 'auto';
+      audio.src = url;
+      ttsClipCache.set(url, audio);
+      while (ttsClipCache.size > TTS_CACHE_MAX) {
+        const oldestKey = ttsClipCache.keys().next().value;
+        const old = ttsClipCache.get(oldestKey);
+        if (old === currentAudio) break;
+        ttsClipCache.delete(oldestKey);
+      }
+      return audio;
+    }
+
+    // Start downloading a clip now so it is ready the moment it's needed
+    function prefetchTts(lang, text) {
+      if (!text || navigator.onLine === false || appState.muted) return;
+      try {
+        const url = ttsUrl(lang, text);
+        if (ttsClipCache.has(url)) return;
+        const a = getTtsClip(url);
+        a.load();
+      } catch (e) {}
+    }
+
+    function cleanThaiTtsText(text) {
+      return (text || '').replace(/\.\.\./g, '').trim();
+    }
+    function englishTtsSlice(text) {
+      const clean = (text || '').replace(/\.\.\./g, '').trim();
+      return clean.length > 180 ? clean.slice(0, 180).replace(/\s+\S*$/, '...') : clean;
+    }
+
     function playGoogleTts(lang, text, rate, onEnded, onFail, attempt = 0) {
       if (attempt === 0) ttsGeneration++;
       const gen = ttsGeneration;
@@ -8069,33 +8717,43 @@
         return null;
       }
 
-      const url = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=${lang}&q=${encodeURIComponent(text)}`;
-      const audio = new Audio();
-      audio.referrerPolicy = 'no-referrer';
-      audio.src = url;
+      const url = ttsUrl(lang, text);
+      if (attempt > 0) ttsClipCache.delete(url); // force a fresh download on retry
+      const audio = getTtsClip(url);
+      if (currentAudio && currentAudio !== audio) { try { currentAudio.pause(); } catch (e) {} }
+      try { audio.pause(); audio.currentTime = 0; } catch (e) {}
       audio.playbackRate = rate;
       audio.defaultPlaybackRate = rate;
       currentAudio = audio;
 
       let settled = false;
+      let startTimer = null;
       const isStale = () => currentAudio !== audio || gen !== ttsGeneration;
 
+      audio.onplaying = () => { clearTimeout(startTimer); };
       audio.onended = () => {
-        if (settled) return;
+        clearTimeout(startTimer);
+        if (settled || gen !== ttsGeneration) return;
         settled = true;
         if (currentAudio === audio) currentAudio = null;
         if (onEnded) onEnded();
       };
 
       const fail = (err) => {
+        clearTimeout(startTimer);
         if (settled) return;
         if (err && err.name === 'AbortError') return; // stopped/replaced on purpose
         if (isStale()) { settled = true; return; }    // a newer clip owns the speaker
         settled = true;
         audio.onended = null;
         audio.onerror = null;
+        const playedFor = audio.currentTime || 0;
         try { audio.pause(); } catch (e) {}
+        ttsClipCache.delete(url);
         currentAudio = null;
+        // Connection dropped mid-sentence: don't restart the clip from the top (that's what
+        // made phrases sound chopped/repeated) - just carry on with the sequence.
+        if (playedFor > 0.4) { if (onEnded) onEnded(); return; }
         const autoplayBlocked = err && err.name === 'NotAllowedError';
         if (!autoplayBlocked && attempt < 1) {
           // Transient network/rate-limit hiccup: retry once to keep the same Google voice
@@ -8109,6 +8767,10 @@
       };
 
       audio.onerror = () => fail(audio.error);
+      // Network hung: don't leave the sequence stuck on "Reading..." forever
+      startTimer = setTimeout(() => {
+        if (!settled && !isStale() && (audio.currentTime || 0) === 0) fail({ name: 'TimeoutError' });
+      }, 6000);
       const p = audio.play();
       if (p && typeof p.catch === 'function') p.catch(fail);
       return audio;
@@ -8452,6 +9114,9 @@
         }
 
         const seg = segments[currentIdx++];
+        // Fetch the following segment while this one plays -> no gap between Thai/English parts
+        const nextSeg = segments[currentIdx];
+        if (nextSeg) prefetchTts(nextSeg.lang === 'th' ? 'th' : 'en', nextSeg.lang === 'th' ? cleanThaiTtsText(nextSeg.text) : englishTtsSlice(nextSeg.text));
         if (seg.lang === 'th') {
           playThaiAudioDirect(seg.text, () => {
             if (currentScenarioAudioSeqId === seqId && !appState.muted) {
@@ -8498,10 +9163,10 @@
       playScenarioIntroAudio(promptRaw, item);
     }
 
-    function playThaiAudio(text, btnEl = null, customRate = null) {
-      if (appState.muted && !btnEl) return;
+    function playThaiAudio(text, btnEl = null, customRate = null, onDone = null) {
+      if (appState.muted && !btnEl) { if (onDone) setTimeout(onDone, 0); return; }
       const clean = (text || '').replace(/\.\.\./g, '').trim();
-      if (!clean) return;
+      if (!clean) { if (onDone) setTimeout(onDone, 0); return; }
       const rateToUse = customRate || appState.audioSpeed || 1.0;
 
       if (btnEl) {
@@ -8515,19 +9180,29 @@
       }
 
       // PRIMARY: Google neural Thai TTS (consistent female voice); system voice only as last resort
-      playGoogleTts('th', clean, rateToUse, null, () => speakWithWebSpeech(clean, rateToUse));
+      playGoogleTts('th', clean, rateToUse, onDone, () => speakWithWebSpeech(clean, rateToUse, onDone));
     }
 
-    function speakWithWebSpeech(clean, rate = 1.0) {
+    let lastWebSpeechUtterance = null; // strong ref: Chrome drops onend if the utterance is GC'd
+    function speakWithWebSpeech(clean, rate = 1.0, onDone = null) {
       if ('speechSynthesis' in window) {
         try {
           window.speechSynthesis.cancel();
           const utter = new SpeechSynthesisUtterance(clean);
           applyVoice(utter, thaiVoice || pickPreferredVoice(['th']), 'th-TH');
           utter.rate = rate || appState.audioSpeed || 1.0;
+          if (onDone) {
+            let called = false;
+            const done = () => { if (called) return; called = true; onDone(); };
+            utter.onend = done;
+            utter.onerror = done;
+          }
+          lastWebSpeechUtterance = utter;
           window.speechSynthesis.speak(utter);
+          return;
         } catch(e) {}
       }
+      if (onDone) setTimeout(onDone, 0);
     }
 
     function toggleAudioSpeed() {
@@ -13063,20 +13738,6 @@
         intentCue: "⏰ Acknowledge: you'll come before 8 pm",
         earDistractors: ["Is the shop open on Sundays?","Do you want your soup packed in a plastic bag?","Would you like a cup of crushed ice with that?"]
       },
-      ST_day_names: {
-        role: "🧑 Friend",
-        partner: {"script": "วันอังคารไปตลาดไหม?", "spoken": "wan ang-khaan bpai dtà-làat mǎi?", "meaning": "Shall we go to the market on Tuesday?", "tts": "วันอังคารไปตลาดไหม"},
-        user: {"script": "ไปสิ! วันอังคารว่าง", "spoken": "bpai sì! wan ang-khaan wâang", "meaning": "Sure! I’m free Tuesday.", "tts": "ไปสิ! วันอังคารว่าง"},
-        intentCue: "📅 Agree to go on Tuesday",
-        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
-      },
-      ST_day_names2: {
-        role: "🧑 Friend",
-        partner: {"script": "วันอาทิตย์ว่างไหม?", "spoken": "wan aa-thít wâang mǎi?", "meaning": "Are you free on Sunday?", "tts": "วันอาทิตย์ว่างไหม"},
-        user: {"script": "วันอาทิตย์ว่างค่ะ", "spoken": "wan aa-thít wâang khâ", "meaning": "I’m free on Sunday.", "tts": "วันอาทิตย์ว่างค่ะ"},
-        intentCue: "📅 Say you are free on Sunday",
-        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
-      },
       ST_time_after_midnight: {
         role: "🧑 Friend",
         partner: {"script": "รถออกตีห้านะ", "spoken": "rót àwk dtii hâa ná", "meaning": "The bus leaves at 5 am.", "tts": "รถออกตีห้านะ"},
@@ -13105,25 +13766,144 @@
         intentCue: "🗓️ Say you are going next month",
         earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
       },
-      ST_months_1: {
+      ST_day_sat: {
+        role: "👩‍🍳 Vendor",
+        partner: {"script": "ตลาดเปิดวันเสาร์ค่ะ", "spoken": "dtà-làat bpə̀ət wan sǎo khâ", "meaning": "The market is open on Saturday.", "tts": "ตลาดเปิดวันเสาร์ค่ะ"},
+        user: {"script": "วันเสาร์ไปค่ะ", "spoken": "wan sǎo bpai khâ", "meaning": "I’ll go on Saturday.", "tts": "วันเสาร์ไปค่ะ"},
+        intentCue: "📅 Say you’ll go on Saturday",
+        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
+      },
+      ST_day_sun: {
+        role: "🧑 Friend",
+        partner: {"script": "วันอาทิตย์ว่างไหม?", "spoken": "wan aa-thít wâang mǎi?", "meaning": "Are you free on Sunday?", "tts": "วันอาทิตย์ว่างไหม"},
+        user: {"script": "วันอาทิตย์ว่างค่ะ", "spoken": "wan aa-thít wâang khâ", "meaning": "I’m free on Sunday.", "tts": "วันอาทิตย์ว่างค่ะ"},
+        intentCue: "📅 Say you are free on Sunday",
+        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
+      },
+      ST_day_mon: {
+        role: "👩‍🍳 Vendor",
+        partner: {"script": "วันจันทร์ร้านปิดนะคะ", "spoken": "wan jan ráan bpìt ná khá", "meaning": "The shop is closed on Monday.", "tts": "วันจันทร์ร้านปิดนะคะ"},
+        user: {"script": "โอเคค่ะ วันเสาร์มาค่ะ", "spoken": "oo-khee khâ, wan sǎo maa khâ", "meaning": "Okay, I’ll come on Saturday.", "tts": "โอเคค่ะ วันเสาร์มาค่ะ"},
+        intentCue: "📅 Say you’ll come on Saturday instead",
+        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
+      },
+      ST_day_tue: {
+        role: "🧑 Friend",
+        partner: {"script": "วันอังคารไปตลาดไหม?", "spoken": "wan ang-khaan bpai dtà-làat mǎi?", "meaning": "Shall we go to the market on Tuesday?", "tts": "วันอังคารไปตลาดไหม"},
+        user: {"script": "ไปสิ! วันอังคารว่าง", "spoken": "bpai sì! wan ang-khaan wâang", "meaning": "Sure! I’m free Tuesday.", "tts": "ไปสิ วันอังคารว่าง"},
+        intentCue: "📅 Agree to go on Tuesday",
+        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
+      },
+      ST_day_wed: {
+        role: "🧑 Friend",
+        partner: {"script": "วันพุธว่างไหม?", "spoken": "wan phút wâang mǎi?", "meaning": "Are you free on Wednesday?", "tts": "วันพุธว่างไหม"},
+        user: {"script": "ว่างค่ะ วันพุธเจอกัน", "spoken": "wâang khâ, wan phút jəə gan", "meaning": "I’m free. See you Wednesday.", "tts": "ว่างค่ะ วันพุธเจอกัน"},
+        intentCue: "📅 Say you’re free — see you Wednesday",
+        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
+      },
+      ST_day_thu: {
+        role: "🧑 Guide",
+        partner: {"script": "ทัวร์ไปวันพฤหัสครับ", "spoken": "thua bpai wan phá-rɯ́-hàt khráp", "meaning": "The tour goes on Thursday.", "tts": "ทัวร์ไปวันพฤหัสครับ"},
+        user: {"script": "วันพฤหัสได้ค่ะ", "spoken": "wan phá-rɯ́-hàt dâi khâ", "meaning": "Thursday works.", "tts": "วันพฤหัสได้ค่ะ"},
+        intentCue: "📅 Say Thursday works",
+        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
+      },
+      ST_day_fri: {
+        role: "🧑 Friend",
+        partner: {"script": "วันศุกร์เจอกันนะ", "spoken": "wan sùk jəə gan ná", "meaning": "See you on Friday.", "tts": "วันศุกร์เจอกันนะ"},
+        user: {"script": "โอเค วันศุกร์เจอกัน", "spoken": "oo-khee, wan sùk jəə gan", "meaning": "OK, see you Friday.", "tts": "โอเค วันศุกร์เจอกัน"},
+        intentCue: "📅 Confirm: see you Friday",
+        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
+      },
+      ST_wan_arai: {
+        role: "🧑 Friend",
+        partner: {"script": "พรุ่งนี้ไปทะเลกัน!", "spoken": "phrûng-níi bpai thá-lee gan!", "meaning": "Let’s go to the beach tomorrow!", "tts": "พรุ่งนี้ไปทะเลกัน"},
+        user: {"script": "วันนี้วันอะไรคะ?", "spoken": "wan-níi wan à-rai khá?", "meaning": "What day is it today?", "tts": "วันนี้วันอะไรคะ"},
+        intentCue: "📅 Ask what day it is today",
+        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
+      },
+      ST_month_jan: {
+        role: "🧑 Friend",
+        partner: {"script": "กลับบ้านเดือนมกรา", "spoken": "glàp bâan dɯan má-gà-raa", "meaning": "I’m going home in January.", "tts": "กลับบ้านเดือนมกรา"},
+        user: {"script": "เดือนมกราเหรอคะ?", "spoken": "dɯan má-gà-raa rə̌ə khá?", "meaning": "In January?", "tts": "เดือนมกราเหรอคะ"},
+        intentCue: "🗓️ Check: in January?",
+        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
+      },
+      ST_month_feb: {
+        role: "🧑 Friend",
+        partner: {"script": "วาเลนไทน์เดือนกุมภา", "spoken": "waa-len-thai dɯan gum-phaa", "meaning": "Valentine’s is in February.", "tts": "วาเลนไทน์เดือนกุมภา"},
+        user: {"script": "ใช่ค่ะ เดือนกุมภา", "spoken": "châi khâ, dɯan gum-phaa", "meaning": "Yes, February.", "tts": "ใช่ค่ะ เดือนกุมภา"},
+        intentCue: "🗓️ Agree: February",
+        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
+      },
+      ST_month_mar: {
         role: "🧑 Friend",
         partner: {"script": "เดือนมีนาร้อนมาก", "spoken": "dɯan mii-naa rɔ́ɔn mâak", "meaning": "March is very hot.", "tts": "เดือนมีนาร้อนมาก"},
         user: {"script": "จริงค่ะ ร้อนมาก", "spoken": "jing khâ, rɔ́ɔn mâak", "meaning": "True, very hot.", "tts": "จริงค่ะ ร้อนมาก"},
-        intentCue: "☀️ Agree: it's hot",
+        intentCue: "☀️ Agree: it’s hot",
         earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
       },
-      ST_months_2: {
+      ST_month_apr: {
+        role: "🧑 Friend",
+        partner: {"script": "สงกรานต์เดือนเมษา", "spoken": "sǒng-graan dɯan mee-sǎa", "meaning": "Songkran is in April.", "tts": "สงกรานต์เดือนเมษา"},
+        user: {"script": "เมษาไปเล่นน้ำกัน!", "spoken": "mee-sǎa bpai lên náam gan!", "meaning": "Let’s go splash water in April!", "tts": "เมษาไปเล่นน้ำกัน"},
+        intentCue: "💦 Suggest splashing water in April",
+        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
+      },
+      ST_month_may: {
+        role: "🧑 Friend",
+        partner: {"script": "ฝนเริ่มตกเดือนพฤษภา", "spoken": "fǒn rə̂əm dtòk dɯan phrɯ́t-sà-phaa", "meaning": "The rain starts in May.", "tts": "ฝนเริ่มตกเดือนพฤษภา"},
+        user: {"script": "พฤษภาฝนตกเหรอ?", "spoken": "phrɯ́t-sà-phaa fǒn dtòk rə̌ə?", "meaning": "It rains in May?", "tts": "พฤษภาฝนตกเหรอ"},
+        intentCue: "🌧️ Check: rain in May?",
+        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
+      },
+      ST_month_jun: {
+        role: "🧑 Friend",
+        partner: {"script": "ไปเชียงใหม่เดือนมิถุนา", "spoken": "bpai chiang-mài dɯan mí-thù-naa", "meaning": "I’m going to Chiang Mai in June.", "tts": "ไปเชียงใหม่เดือนมิถุนา"},
+        user: {"script": "มิถุนาฝนตกนะ", "spoken": "mí-thù-naa fǒn dtòk ná", "meaning": "It rains in June, you know.", "tts": "มิถุนาฝนตกนะ"},
+        intentCue: "🌧️ Warn: June is rainy",
+        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
+      },
+      ST_month_jul: {
+        role: "🧑 Friend",
+        partner: {"script": "ไปเที่ยวเดือนกรกฎา", "spoken": "bpai thîao dɯan gà-rá-gà-daa", "meaning": "I’m going on a trip in July.", "tts": "ไปเที่ยวเดือนกรกฎา"},
+        user: {"script": "กรกฎาเหรอ? ดีจัง", "spoken": "gà-rá-gà-daa rə̌ə? dii jang", "meaning": "July? Nice!", "tts": "กรกฎาเหรอ ดีจัง"},
+        intentCue: "🗓️ React: July, nice!",
+        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
+      },
+      ST_month_aug: {
         role: "🧑 Friend",
         partner: {"script": "เดือนสิงหาฝนตกบ่อย", "spoken": "dɯan sǐng-hǎa fǒn dtòk bɔ̀i", "meaning": "It rains often in August.", "tts": "เดือนสิงหาฝนตกบ่อย"},
         user: {"script": "ใช่ค่ะ ฝนตกบ่อย", "spoken": "châi khâ, fǒn dtòk bɔ̀i", "meaning": "Yes, it rains a lot.", "tts": "ใช่ค่ะ ฝนตกบ่อย"},
         intentCue: "🌧️ Agree: it rains a lot",
         earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
       },
-      ST_months_3: {
+      ST_month_sep: {
+        role: "🧑 Friend",
+        partner: {"script": "เดือนกันยาฝนตกหนัก", "spoken": "dɯan gan-yaa fǒn dtòk nàk", "meaning": "It rains heavily in September.", "tts": "เดือนกันยาฝนตกหนัก"},
+        user: {"script": "จริงค่ะ ฝนตกหนัก", "spoken": "jing khâ, fǒn dtòk nàk", "meaning": "True, it pours.", "tts": "จริงค่ะ ฝนตกหนัก"},
+        intentCue: "🌧️ Agree: it pours",
+        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
+      },
+      ST_month_oct: {
+        role: "🧑 Friend",
+        partner: {"script": "ฝนหยุดเดือนตุลา", "spoken": "fǒn yùt dɯan dtù-laa", "meaning": "The rain stops in October.", "tts": "ฝนหยุดเดือนตุลา"},
+        user: {"script": "ตุลาไปเที่ยวกัน!", "spoken": "dtù-laa bpai thîao gan!", "meaning": "Let’s travel in October!", "tts": "ตุลาไปเที่ยวกัน"},
+        intentCue: "🧳 Suggest a trip in October",
+        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
+      },
+      ST_month_nov: {
+        role: "🧑 Friend",
+        partner: {"script": "ลอยกระทงเดือนพฤศจิกา", "spoken": "lɔɔi grà-thong dɯan phrɯ́t-sà-jì-gaa", "meaning": "Loy Krathong is in November.", "tts": "ลอยกระทงเดือนพฤศจิกา"},
+        user: {"script": "ไปลอยกระทงกัน!", "spoken": "bpai lɔɔi grà-thong gan!", "meaning": "Let’s go to Loy Krathong!", "tts": "ไปลอยกระทงกัน"},
+        intentCue: "🏮 Suggest going to Loy Krathong",
+        earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
+      },
+      ST_month_dec: {
         role: "🧑 Friend",
         partner: {"script": "เดือนธันวาอากาศเย็น", "spoken": "dɯan than-waa aa-gàat yen", "meaning": "December has cool weather.", "tts": "เดือนธันวาอากาศเย็น"},
-        user: {"script": "เดือนธันวาค่ะ", "spoken": "dɯan than-waa khâ", "meaning": "December.", "tts": "เดือนธันวาค่ะ"},
-        intentCue: "🗓️ Say: December",
+        user: {"script": "ใช่ค่ะ ธันวาเย็นสบาย", "spoken": "châi khâ, than-waa yen sà-baai", "meaning": "Yes, December is nice and cool.", "tts": "ใช่ค่ะ ธันวาเย็นสบาย"},
+        intentCue: "❄️ Agree: December is nice and cool",
         earDistractors: ["Do you want a receipt?", "Which bus goes to the market?", "Would you like a cup of crushed ice with that?"]
       },
       ST_muea_rai: {
@@ -15397,21 +16177,26 @@
     function playConvoAudioThen(text, rate, onDone) {
       clearTimeout(convoChainTimer);
       const token = ++convoAudioToken;
-      playThaiAudio(text, null, rate);
-      const audioObj = (typeof currentAudio !== 'undefined') ? currentAudio : null;
-      const started = Date.now();
       const est = Math.max(1500, Math.round(((text || '').length * 140) / (rate || 1)));
-      const poll = setInterval(() => {
-        if (token !== convoAudioToken) { clearInterval(poll); return; }
-        const elapsed = Date.now() - started;
-        if (elapsed < 700) return;
-        const audioBusy = !!(audioObj && !audioObj.paused && !audioObj.ended);
-        const speechBusy = 'speechSynthesis' in window && (window.speechSynthesis.speaking || window.speechSynthesis.pending);
-        if ((!audioBusy && !speechBusy) || elapsed > est * 3 + 4000) {
-          clearInterval(poll);
-          if (onDone) convoChainTimer = setTimeout(() => { if (token === convoAudioToken) onDone(); }, 450);
-        }
-      }, 150);
+      let finished = false;
+      let safety = null;
+      // Driven by the real "clip ended" event instead of polling. Polling misread the short
+      // pause during a retry/buffer as "finished" and jumped to the next line mid-sentence.
+      const finish = () => {
+        if (finished) return;
+        finished = true;
+        clearTimeout(safety);
+        if (token !== convoAudioToken) return;
+        if (onDone) convoChainTimer = setTimeout(() => { if (token === convoAudioToken) onDone(); }, 450);
+      };
+      safety = setTimeout(finish, est * 3 + 4000); // never get stuck if no end event arrives
+      if (appState.muted) { clearTimeout(safety); safety = setTimeout(finish, 700); return; }
+      playThaiAudio(text, null, rate, finish);
+    }
+
+    // Fetch upcoming conversation line while the current one plays
+    function prefetchConvoLine(text) {
+      if (typeof prefetchTts === 'function') prefetchTts('th', cleanThaiTtsText(text));
     }
 
     // Legacy names used elsewhere in the app
@@ -15445,6 +16230,7 @@
       step._listenEnded = false;
       convoPlayer.playing = !!continueAfter;
       rerenderLiveConvo(step);
+      if (lines[idx + 1]) prefetchConvoLine(lines[idx + 1].tts);
       playConvoAudioThen(lines[idx].tts, getConvoRate(step), () => {
         if (getActiveConvoStep() !== step || !convoPlayer.playing) return;
         if (step.repeatLine) return convoListenPlayLine(step, idx, true);
