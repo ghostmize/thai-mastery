@@ -38,6 +38,9 @@
       this.unsubscribeSnapshot = null;
       this.lastSyncError = null;
       this.lastSyncedAt = null;
+      this.serverMerged = false;   // true once a server-sourced copy has been merged this session
+      this.initInFlight = false;
+      this.uiMounted = false;
     }
 
     // Dynamic loader for Firebase SDK
@@ -56,7 +59,8 @@
             const s = document.createElement('script');
             s.src = src;
             s.onload = resolve;
-            s.onerror = () => resolve();
+            // Remove a failed tag so a later retry can load it again
+            s.onerror = () => { s.remove(); resolve(); };
             document.head.appendChild(s);
           });
         }
@@ -64,7 +68,12 @@
     }
 
     async init() {
-      this.mountGatekeeperUI();
+      if (this.isInitialized || this.initInFlight) return;
+      this.initInFlight = true;
+      if (!this.uiMounted) {
+        this.mountGatekeeperUI();
+        this.uiMounted = true;
+      }
       // Re-assert cloud modal handler after inline page scripts parse
       window.openCloudSyncModal = () => {
         if (this.currentUser) this.openUserModal();
@@ -73,6 +82,12 @@
       await this.loadFirebaseSDK();
 
       try {
+        if (!(window.firebase && window.firebase.auth && window.firebase.firestore)) {
+          // SDK did not load (offline start). retryInitIfNeeded() tries again on 'online' / when visible.
+          this.lastSyncError = 'Offline: cloud sync not connected yet';
+          this.updateHeaderDot();
+          return;
+        }
         if (!window.firebase.apps.length) {
           window.firebase.initializeApp(window.MASTER_FIREBASE_CONFIG);
         }
@@ -101,9 +116,19 @@
         });
 
         this.isInitialized = true;
+        if (this.lastSyncError && /^Offline/.test(this.lastSyncError)) this.lastSyncError = null;
+        this.updateHeaderDot();
       } catch (err) {
         console.error('[Auth Gatekeeper] Init Error:', err);
+        this.lastSyncError = err.message || String(err);
+        this.updateHeaderDot();
+      } finally {
+        this.initInFlight = false;
       }
+    }
+
+    retryInitIfNeeded() {
+      if (!this.isInitialized && !this.initInFlight && navigator.onLine !== false) this.init();
     }
 
     // Lock Screen Gatekeeper Management
@@ -242,7 +267,7 @@
       if (user) {
         const name = this.getUserDisplayName();
         btn.innerHTML = `
-          <span class="w-2 h-2 rounded-full bg-emerald-400 shadow-sm shadow-emerald-400"></span>
+          <span id="mastery-sync-dot" class="w-2 h-2 rounded-full bg-emerald-400 shadow-sm shadow-emerald-400"></span>
           <span class="w-4 h-4 rounded-full bg-sky-500 text-white text-[10px] font-bold flex items-center justify-center shrink-0">
             ${name.charAt(0).toUpperCase()}
           </span>
@@ -250,6 +275,7 @@
         `;
         btn.onclick = () => this.openUserModal();
         btn.title = `Logged in as ${name} (Click to manage account)`;
+        this.updateHeaderDot();
       } else {
         btn.innerHTML = `
           <span class="w-2 h-2 rounded-full bg-rose-500"></span>
@@ -276,13 +302,22 @@
       const pin = pinInput.value.trim();
 
       try {
+        if (!this.auth) {
+          // Login service never loaded (no connection at launch): try once more before giving up
+          await this.init();
+          if (!this.auth) { const e = new Error('offline'); e.code = 'auth/network-request-failed'; throw e; }
+        }
         // STRICT: Only signs in existing users pre-approved by admin in Firebase.
         // Self-registration is completely removed!
         await this.auth.signInWithEmailAndPassword(email, pin);
         this.notifyToast(`Welcome back, ${raw}! 🚀`);
       } catch (err) {
         console.warn('[Gatekeeper Error]', err.code);
-        errBox.innerHTML = `⛔ <strong>Access Denied:</strong> Invalid Username or PIN.<br><span class="text-[11px] text-slate-400">This app is invite-only. Please contact the owner if you need access.</span>`;
+        if (err && err.code === 'auth/network-request-failed') {
+          errBox.innerHTML = `📡 <strong>Can't reach the login service.</strong><br><span class="text-[11px] text-slate-400">Check your internet connection and try again.</span>`;
+        } else {
+          errBox.innerHTML = `⛔ <strong>Access Denied:</strong> Invalid Username or PIN.<br><span class="text-[11px] text-slate-400">This app is invite-only. Please contact the owner if you need access.</span>`;
+        }
         errBox.classList.remove('hidden');
       } finally {
         submitBtn.disabled = false;
@@ -299,6 +334,9 @@
         this.unsubscribeSnapshot = null;
       }
       this.closeUserModal();
+      clearTimeout(this.pushTimer);
+      this.pushTimer = null;
+      this.serverMerged = false;
       await this.auth.signOut();
       this.lockApp();
       this.notifyToast('Logged out');
@@ -319,7 +357,17 @@
       m.classList.add('flex');
     }
 
+    // Header dot: red = sync error, amber = not yet confirmed with the server, green = synced
+    updateHeaderDot() {
+      const dot = document.getElementById('mastery-sync-dot');
+      if (!dot) return;
+      const color = this.lastSyncError ? 'bg-rose-500' : (this.serverMerged ? 'bg-emerald-400 shadow-sm shadow-emerald-400' : 'bg-amber-400');
+      dot.className = `w-2 h-2 rounded-full ${color}`;
+      dot.title = this.lastSyncError ? `Sync problem: ${this.lastSyncError}` : (this.serverMerged ? 'Synced with cloud' : 'Waiting for cloud');
+    }
+
     updateModalSyncStatus() {
+      this.updateHeaderDot();
       const statusEl = document.getElementById('user-modal-status');
       const detailEl = document.getElementById('user-modal-sync-detail');
       if (statusEl) {
@@ -374,6 +422,8 @@
       if ((local.xp || 0) > (remoteData.xp || 0)) return true;
       const remoteNodes = Array.isArray(remoteData.completedNodes) ? remoteData.completedNodes : [];
       if ((local.completedNodes || []).some(n => !remoteNodes.includes(n))) return true;
+      const remoteWordIds = (Array.isArray(remoteData.customWords) ? remoteData.customWords : []).map(w => w && w.id);
+      if ((local.customWords || []).some(w => w && !remoteWordIds.includes(w.id))) return true;
       const remoteStats = remoteData.itemStats || {};
       const localStats = local.itemStats || {};
       for (const id of Object.keys(localStats)) {
@@ -391,20 +441,30 @@
 
       const docRef = this.db.collection('users').doc(uid).collection('progress').doc(this.appName);
 
-      this.unsubscribeSnapshot = docRef.onSnapshot((docSnap) => {
-        if (this.isPushing) return;
-        this.lastSyncError = null;
-        this.lastSyncedAt = Date.now();
-        this.updateModalSyncStatus();
+      this.serverMerged = false;
+      this.unsubscribeSnapshot = docRef.onSnapshot({ includeMetadataChanges: true }, (docSnap) => {
+        const meta = docSnap.metadata || {};
+        // Our own writes that the server has not confirmed yet: nothing new to merge
+        if (meta.hasPendingWrites) return;
+        const fromCache = !!meta.fromCache;
 
         if (docSnap.exists) {
           const remoteData = docSnap.data();
           this.applyRemoteData(remoteData, true);
-          if (this.localHasAheadProgress(remoteData)) {
-            this.pushToCloud(true);
-          }
-        } else {
-          // First time this user logs in: upload local progress to their cloud database
+        }
+        // A cached answer (including "no document") says nothing about what the cloud holds.
+        // Never upload on the strength of it: a new or reinstalled device would push a blank state.
+        if (fromCache) return;
+
+        this.serverMerged = true;
+        this.lastSyncError = null;
+        this.lastSyncedAt = Date.now();
+        this.updateModalSyncStatus();
+
+        if (!docSnap.exists) {
+          // Server confirmed there is no document: genuine first login, upload local progress
+          this.pushToCloud(true);
+        } else if (this.localHasAheadProgress(docSnap.data())) {
           this.pushToCloud(true);
         }
       }, (err) => {
@@ -414,20 +474,19 @@
       });
     }
 
-    async pullFromServer(showToastOnMerge = true) {
+    async pullFromServer(showToastOnMerge = true, pushIfAhead = true) {
       if (!this.isInitialized || !this.currentUser || !this.db) return false;
       try {
         const docRef = this.db.collection('users').doc(this.currentUser.uid).collection('progress').doc(this.appName);
         const docSnap = await docRef.get({ source: 'server' });
+        const remoteData = docSnap.exists ? docSnap.data() : null;
+        if (remoteData) this.applyRemoteData(remoteData, showToastOnMerge);
+        this.serverMerged = true;
         this.lastSyncError = null;
         this.lastSyncedAt = Date.now();
         this.updateModalSyncStatus();
-        if (docSnap.exists) {
-          const remoteData = docSnap.data();
-          this.applyRemoteData(remoteData, showToastOnMerge);
-          if (this.localHasAheadProgress(remoteData)) {
-            await this.pushToCloud(true);
-          }
+        if (remoteData && pushIfAhead && this.localHasAheadProgress(remoteData)) {
+          await this.pushToCloud(true);
         }
         return true;
       } catch (err) {
@@ -441,13 +500,29 @@
     schedulePush() {
       if (!this.isInitialized || !this.currentUser || !this.db) return;
       clearTimeout(this.pushTimer);
+      // One full-state write per ~15 s of activity instead of one per answer; flushPendingPush() covers app close
       this.pushTimer = setTimeout(() => {
+        this.pushTimer = null;
         this.pushToCloud(false);
-      }, 1500);
+      }, 15000);
+    }
+
+    flushPendingPush() {
+      if (!this.pushTimer) return;
+      clearTimeout(this.pushTimer);
+      this.pushTimer = null;
+      this.pushToCloud(true);
     }
 
     async pushToCloud(immediate = false) {
       if (!this.isInitialized || !this.currentUser || !this.db || !window.appState) return false;
+
+      // Never write before this session has merged the server's copy: a stale or blank device
+      // would otherwise overwrite newer progress from the other device.
+      if (!this.serverMerged) {
+        const merged = await this.pullFromServer(false, false);
+        if (!merged || !this.serverMerged) return false;
+      }
 
       this.isPushing = true;
       try {
@@ -456,7 +531,24 @@
         payload.updatedAt = Date.now();
         payload.username = this.getUserDisplayName();
 
-        await docRef.set(payload, { merge: true });
+        // Offline, set() only resolves once the server confirms. Do not hang "Sync Now" on it:
+        // the write stays queued by Firestore and is sent when the connection returns.
+        const write = docRef.set(payload, { merge: true });
+        write.catch(() => {});
+        const confirmed = await Promise.race([
+          write.then(() => true),
+          new Promise(resolve => setTimeout(() => resolve(false), 10000))
+        ]);
+        if (!confirmed) {
+          this.lastSyncError = 'No answer from the cloud yet: will sync when the connection returns';
+          this.updateModalSyncStatus();
+          write.then(() => {
+            this.lastSyncError = null;
+            this.lastSyncedAt = Date.now();
+            this.updateModalSyncStatus();
+          }, () => {});
+          return false;
+        }
         this.lastSyncError = null;
         this.lastSyncedAt = Date.now();
         this.updateModalSyncStatus();
@@ -476,7 +568,9 @@
         this.notifyToast('Please sign in first to sync');
         return;
       }
-      await this.pullFromServer(false);
+      clearTimeout(this.pushTimer);
+      this.pushTimer = null;
+      await this.pullFromServer(false, false);
       const ok = await this.pushToCloud(true);
       if (ok) {
         this.notifyToast('☁️ Progress synced with cloud!');
@@ -514,9 +608,22 @@
   });
 
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'visible' && window.masteryAuth && window.masteryAuth.currentUser) {
-      window.masteryAuth.pullFromServer(true);
+    const a = window.masteryAuth;
+    if (!a) return;
+    if (document.visibilityState === 'hidden') {
+      // App is being backgrounded or closed: send any progress still waiting on the debounce
+      a.flushPendingPush();
+      return;
     }
+    if (!a.isInitialized) { a.retryInitIfNeeded(); return; }
+    if (a.currentUser) a.pullFromServer(true);
+  });
+  window.addEventListener('pagehide', () => { if (window.masteryAuth) window.masteryAuth.flushPendingPush(); });
+  window.addEventListener('online', () => {
+    const a = window.masteryAuth;
+    if (!a) return;
+    if (!a.isInitialized) a.retryInitIfNeeded();
+    else if (a.currentUser) a.pullFromServer(false);
   });
 
   window.openCloudSyncModal = function () {
