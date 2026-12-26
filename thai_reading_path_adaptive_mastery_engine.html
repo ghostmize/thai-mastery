@@ -1791,6 +1791,39 @@
 
       // UNIT 6 LETTER (ร)
       {
+        id: 'L_v_ao', combo: true, inWord: 'เ[ก-ฮ]+[\\u0E48-\\u0E4B]?า',
+        char: 'เ-า', display: 'เ-า', tts: 'สระ เอา', soundTts: 'เอา', soundShort: 'ao', soundLike: '"ow" as in cow',
+        sound: 'ao', name: 'sàrà ao', category: 'Vowel Combination (Around)',
+        position: 'เ BEFORE and า AFTER the consonant: the consonant sits in the middle (e.g., เอา, เบา)',
+        clue: 'Two signs you know, one new sound: เ- + -า around a consonant is not "e" or "aa" but "ao". เ + บ + า = เบา (bao).',
+        mnemonic: 'Two arms hugging the letter: "ow!", that hug is tight.',
+        anchorWord: { thai: 'เอา', roman: 'ao', meaning: 'take / want', breakdown: 'อ (silent) inside เ-า (ao)' },
+        twins: [ { char: 'เ', sound: 'ee', diff: 'nothing after the consonant = plain "ee"' }, { char: 'า', sound: 'aa', diff: 'nothing in front = plain "aa"' } ],
+        unit: 5
+      },
+      {
+        id: 'L_v_ia', combo: true, inWord: 'เ[ก-ฮ]+ี[\\u0E48-\\u0E4B]?ย',
+        char: 'เ-ีย', display: 'เ-ีย', tts: 'สระ เอีย', soundTts: 'เอีย', soundShort: 'ia', soundLike: '"ee-a" as in Maria',
+        sound: 'ia', name: 'sàrà ia', category: 'Vowel Combination (Around)',
+        position: 'เ BEFORE, ี ABOVE and ย AFTER the consonant (e.g., เสีย, เตี๋ยว)',
+        clue: 'เ- + -ี + ย around one consonant = "ia". Add ว at the end and it is "iao": เ + ต + ี + ย + ว = เตียว (dtiao).',
+        mnemonic: 'Three signs around one letter: "Mar-I-A" takes up a lot of room.',
+        anchorWord: { thai: 'เสีย', roman: 'sǐa', meaning: 'broken / spoiled', breakdown: 'ส (s) inside เ-ีย (ia)' },
+        twins: [ { char: 'ี', sound: 'ii', diff: 'no เ in front and no ย after = plain "ii"' }, { char: 'ย', sound: 'y', diff: 'without เ-ี around the consonant it is just "y"' } ],
+        unit: 5
+      },
+      {
+        id: 'L_v_ua', combo: true, inWord: 'ั[\\u0E48-\\u0E4B]?ว|[ก-ฮ][\\u0E48-\\u0E4B]?ว[ก-ฮ]',
+        char: 'ัว', display: '-ัว', tts: 'สระ อัว', soundTts: 'อัว', soundShort: 'ua', soundLike: '"oo-a" as in Kahlua',
+        sound: 'ua', name: 'sàrà ua', category: 'Vowel Combination (Above + Right)',
+        position: '◌ั ABOVE and ว AFTER the consonant (e.g., ตัว). With another consonant after it, the ◌ั disappears: สวย',
+        clue: 'At the end of a word: ◌ัว (หัว = hǔa). In the middle, only ว is left: ส + ว + ย = สวย (sǔai), ก + ว + ย = กวย (guai).',
+        mnemonic: 'ว usually says "w". Between two consonants it stretches into "ua".',
+        anchorWord: { thai: 'หัว', roman: 'hǔa', meaning: 'head', breakdown: 'ห (h) + -ัว (ua)' },
+        twins: [ { char: 'ว', sound: 'w', diff: 'at the start of a word = "w"' }, { char: 'ั', sound: 'a', diff: 'followed by any other consonant = short "a"' } ],
+        unit: 5
+      },
+      {
         id: 'L_ro',
         char: 'ร',
         display: 'ร',
@@ -2255,6 +2288,331 @@
     ];
 
     const STREET_DB = [
+  {
+    "id": "ST_polite",
+    "thai": "ครับ / ค่ะ",
+    "spoken": "kháp / khâ",
+    "roman": "kháp / khâ",
+    "meaning": "Polite ending (a man says… / a woman says…)",
+    "streetShift": "Goes at the very end of a sentence. Men say ครับ (kháp). Women say ค่ะ (khâ), or คะ (khá) in a question. On its own it can also mean \"yes\".",
+    "unit": 1,
+    "theme": "Core: Basics",
+    "category": "Polite ending",
+    "tts": "ครับ ค่ะ",
+    "words": [
+      {
+        "th": "ครับ",
+        "ro": "kháp",
+        "en": "polite ending (men)"
+      },
+      {
+        "th": "ค่ะ",
+        "ro": "khâ",
+        "en": "polite ending (women)"
+      }
+    ],
+    "situationPrompt": "Thais end many sentences with kháp or khâ. What does it do?",
+    "situationCorrect": "It makes the sentence polite",
+    "situationDistractors": [
+      "It turns the sentence into a question",
+      "It means it already happened",
+      "It makes it stronger, like \"very\""
+    ],
+    "situationDialogue": {
+      "speaker": "Vendor",
+      "thai": "สวัสดีครับ",
+      "spoken": "sà-wàt-dii kháp",
+      "meaning": "Hello (polite, said by a man)",
+      "tts": "สวัสดีครับ"
+    },
+    "situationEverydayTip": "With strangers, vendors and drivers, add it to almost every sentence. Between friends it is often dropped.",
+    "responseTts": "ครับ"
+  },
+  {
+    "id": "ST_hello",
+    "thai": "สวัสดี",
+    "spoken": "sà-wàt-dii",
+    "roman": "sà-wàt-dii",
+    "meaning": "Hello",
+    "streetShift": "Works at any hour, for hello and for a polite goodbye. Often said fast, as \"wàt-dii\".",
+    "unit": 1,
+    "theme": "Core: Basics",
+    "category": "Greeting",
+    "tts": "สวัสดี",
+    "words": [
+      {
+        "th": "สวัสดี",
+        "ro": "sà-wàt-dii",
+        "en": "hello"
+      }
+    ],
+    "situationPrompt": "You walk up to a noodle stall. How do you greet the vendor?",
+    "situationCorrect": "sà-wàt-dii khâ (สวัสดีค่ะ)",
+    "situationDistractors": [
+      "khɔ̀ɔp-khun khâ (ขอบคุณค่ะ)",
+      "khɔ̌ɔ-thôot khâ (ขอโทษค่ะ)",
+      "mâi bpen rai khâ (ไม่เป็นไรค่ะ)"
+    ],
+    "situationDialogue": {
+      "speaker": "Vendor",
+      "thai": "สวัสดีครับ",
+      "spoken": "sà-wàt-dii kháp",
+      "meaning": "Hello!",
+      "tts": "สวัสดีครับ"
+    },
+    "situationEverydayTip": "Add the polite ending: with strangers a bare สวัสดี sounds short.",
+    "responseTts": "สวัสดีค่ะ"
+  },
+  {
+    "id": "ST_thanks",
+    "thai": "ขอบคุณ",
+    "spoken": "khɔ̀ɔp-khun",
+    "roman": "khɔ̀ɔp-khun",
+    "meaning": "Thank you",
+    "streetShift": "Add มาก (mâak) for \"thank you very much\": ขอบคุณมาก.",
+    "unit": 1,
+    "theme": "Core: Basics",
+    "category": "Thanks",
+    "tts": "ขอบคุณ",
+    "words": [
+      {
+        "th": "ขอบคุณ",
+        "ro": "khɔ̀ɔp-khun",
+        "en": "thank you"
+      }
+    ],
+    "situationPrompt": "The vendor hands you your bowl. What do you say?",
+    "situationCorrect": "khɔ̀ɔp-khun khâ (ขอบคุณค่ะ)",
+    "situationDistractors": [
+      "khɔ̌ɔ-thôot khâ (ขอโทษค่ะ)",
+      "mâi bpen rai khâ (ไม่เป็นไรค่ะ)",
+      "sà-wàt-dii khâ (สวัสดีค่ะ)"
+    ],
+    "situationDialogue": {
+      "speaker": "Vendor",
+      "thai": "นี่ครับ",
+      "spoken": "nîi kháp",
+      "meaning": "Here you go.",
+      "tts": "นี่ครับ"
+    },
+    "situationEverydayTip": "They start alike, so listen to the end: khɔ̀ɔp-khun = thank you, khɔ̌ɔ-thôot = sorry.",
+    "responseTts": "ขอบคุณค่ะ"
+  },
+  {
+    "id": "ST_sorry",
+    "thai": "ขอโทษ",
+    "spoken": "khɔ̌ɔ-thôot",
+    "roman": "khɔ̌ɔ-thôot",
+    "meaning": "Sorry / excuse me",
+    "streetShift": "For a small accident, and to get past someone or get a stranger’s attention.",
+    "unit": 1,
+    "theme": "Core: Basics",
+    "category": "Apology",
+    "tts": "ขอโทษ",
+    "words": [
+      {
+        "th": "ขอโทษ",
+        "ro": "khɔ̌ɔ-thôot",
+        "en": "sorry / excuse me"
+      }
+    ],
+    "situationPrompt": "You bump into someone on the train. What do you say?",
+    "situationCorrect": "khɔ̌ɔ-thôot khâ (ขอโทษค่ะ)",
+    "situationDistractors": [
+      "khɔ̀ɔp-khun khâ (ขอบคุณค่ะ)",
+      "mâi bpen rai khâ (ไม่เป็นไรค่ะ)",
+      "sà-wàt-dii khâ (สวัสดีค่ะ)"
+    ],
+    "situationDialogue": {
+      "speaker": "You",
+      "thai": "ขอโทษค่ะ",
+      "spoken": "khɔ̌ɔ-thôot khâ",
+      "meaning": "Sorry!",
+      "tts": "ขอโทษค่ะ"
+    },
+    "situationEverydayTip": "The usual answer you will hear is ไม่เป็นไร (mâi bpen rai): no worries.",
+    "responseTts": "ขอโทษค่ะ"
+  },
+  {
+    "id": "ST_arai_dii",
+    "thai": "เอาอะไรดี",
+    "spoken": "ao à-rai dii",
+    "roman": "ao à-rai dii",
+    "meaning": "What would you like?",
+    "streetShift": "Word for word: \"take what good?\" อะไร (à-rai) = what. You will also hear รับอะไรดี (ráp à-rai dii), the more polite version.",
+    "unit": 1,
+    "theme": "Core: Basics",
+    "category": "Vendor question",
+    "tts": "เอาอะไรดี",
+    "words": [
+      {
+        "th": "เอา",
+        "ro": "ao",
+        "en": "take / want"
+      },
+      {
+        "th": "อะไร",
+        "ro": "à-rai",
+        "en": "what"
+      },
+      {
+        "th": "ดี",
+        "ro": "dii",
+        "en": "good"
+      }
+    ],
+    "situationPrompt": "The vendor looks at you and asks 'เอาอะไรดีครับ?' (ao à-rai dii kháp?). What do they want to know?",
+    "situationCorrect": "What you would like to order",
+    "situationDistractors": [
+      "How many bowls you want",
+      "Whether you want chili",
+      "Whether you are eating here"
+    ],
+    "situationDialogue": {
+      "speaker": "Vendor",
+      "thai": "เอาอะไรดีครับ?",
+      "spoken": "ao à-rai dii kháp?",
+      "meaning": "What would you like?",
+      "tts": "เอาอะไรดีครับ"
+    },
+    "situationEverydayTip": "You can answer with just the dish, or เอา (ao) + the dish.",
+    "responseTts": "เอาอะไรดี"
+  },
+  {
+    "id": "ST_num_teens",
+    "thai": "สิบเอ็ด / สิบสอง / สิบห้า",
+    "spoken": "sìp-èt / sìp-sɔ̌ɔng / sìp-hâa",
+    "roman": "sìp-èt / sìp-sɔ̌ɔng / sìp-hâa",
+    "meaning": "11 / 12 / 15",
+    "streetShift": "10 + digit: สิบ + ห้า = 15. The odd one is 11: the \"one\" becomes เอ็ด (èt), and it stays èt in 21, 31, 91.",
+    "unit": 2,
+    "theme": "Core: Numbers",
+    "category": "11 to 19",
+    "tts": "สิบเอ็ด สิบสอง สิบห้า",
+    "words": [
+      {
+        "th": "สิบเอ็ด",
+        "ro": "sìp-èt",
+        "en": "eleven"
+      },
+      {
+        "th": "สิบสอง",
+        "ro": "sìp-sɔ̌ɔng",
+        "en": "twelve"
+      },
+      {
+        "th": "สิบห้า",
+        "ro": "sìp-hâa",
+        "en": "fifteen"
+      }
+    ],
+    "situationPrompt": "You ask the price of a bottle of water and hear 'สิบห้าบาทค่ะ' (sìp-hâa bàat khâ). How much is it?",
+    "situationCorrect": "15 baht",
+    "situationDistractors": [
+      "50 baht",
+      "5 baht",
+      "11 baht"
+    ],
+    "situationDialogue": {
+      "speaker": "Cashier",
+      "thai": "สิบห้าบาทค่ะ",
+      "spoken": "sìp-hâa bàat khâ",
+      "meaning": "Fifteen baht.",
+      "tts": "สิบห้าบาทค่ะ"
+    },
+    "situationEverydayTip": "สิบห้า (15) starts with \"ten\"; ห้าสิบ (50) ends with it.",
+    "responseTts": "สิบห้าบาท"
+  },
+  {
+    "id": "ST_num_mixed",
+    "thai": "สี่สิบ / สี่สิบห้า / เก้าสิบเอ็ด",
+    "spoken": "sìi-sìp / sìi-sìp-hâa / gâao-sìp-èt",
+    "roman": "sìi-sìp / sìi-sìp-hâa / gâao-sìp-èt",
+    "meaning": "40 / 45 / 91",
+    "streetShift": "Say it left to right: 4-10-5 = 45. Any number to 99 works this way, and a final 1 is always เอ็ด (èt).",
+    "unit": 2,
+    "theme": "Core: Numbers",
+    "category": "21 to 99",
+    "tts": "สี่สิบ สี่สิบห้า เก้าสิบเอ็ด",
+    "words": [
+      {
+        "th": "สี่สิบ",
+        "ro": "sìi-sìp",
+        "en": "forty"
+      },
+      {
+        "th": "สี่สิบห้า",
+        "ro": "sìi-sìp-hâa",
+        "en": "forty-five"
+      },
+      {
+        "th": "เก้าสิบเอ็ด",
+        "ro": "gâao-sìp-èt",
+        "en": "ninety-one"
+      }
+    ],
+    "situationPrompt": "The barista says 'สี่สิบห้าบาทค่ะ' (sìi-sìp-hâa bàat khâ). How much do you pay?",
+    "situationCorrect": "45 baht",
+    "situationDistractors": [
+      "54 baht",
+      "415 baht",
+      "40 baht"
+    ],
+    "situationDialogue": {
+      "speaker": "Barista",
+      "thai": "สี่สิบห้าบาทค่ะ",
+      "spoken": "sìi-sìp-hâa bàat khâ",
+      "meaning": "Forty-five baht.",
+      "tts": "สี่สิบห้าบาทค่ะ"
+    },
+    "situationEverydayTip": "Repeat the price back to check it: สี่สิบห้าใช่ไหม? (forty-five, right?)",
+    "responseTts": "สี่สิบห้าบาท"
+  },
+  {
+    "id": "ST_num_hundreds",
+    "thai": "ร้อยยี่สิบ / สองร้อย / พัน",
+    "spoken": "rɔ́ɔi-yîi-sìp / sɔ̌ɔng-rɔ́ɔi / phan",
+    "roman": "rɔ́ɔi-yîi-sìp / sɔ̌ɔng-rɔ́ɔi / phan",
+    "meaning": "120 / 200 / 1,000",
+    "streetShift": "ร้อย = hundred, พัน = thousand. For 100 and 1,000 people usually drop the \"one\": ร้อยยี่สิบ = 120.",
+    "unit": 2,
+    "theme": "Core: Numbers",
+    "category": "Hundreds & a thousand",
+    "tts": "ร้อยยี่สิบ สองร้อย พัน",
+    "words": [
+      {
+        "th": "ร้อยยี่สิบ",
+        "ro": "rɔ́ɔi-yîi-sìp",
+        "en": "one hundred and twenty"
+      },
+      {
+        "th": "สองร้อย",
+        "ro": "sɔ̌ɔng-rɔ́ɔi",
+        "en": "two hundred"
+      },
+      {
+        "th": "พัน",
+        "ro": "phan",
+        "en": "thousand"
+      }
+    ],
+    "situationPrompt": "The total is 'ร้อยยี่สิบบาทค่ะ' (rɔ́ɔi-yîi-sìp bàat khâ). How much is that?",
+    "situationCorrect": "120 baht",
+    "situationDistractors": [
+      "102 baht",
+      "200 baht",
+      "20 baht"
+    ],
+    "situationDialogue": {
+      "speaker": "Cashier",
+      "thai": "ทั้งหมดร้อยยี่สิบบาทค่ะ",
+      "spoken": "tháng-mòt rɔ́ɔi-yîi-sìp bàat khâ",
+      "meaning": "That’s 120 baht in total.",
+      "tts": "ทั้งหมดร้อยยี่สิบบาทค่ะ"
+    },
+    "situationEverydayTip": "A digit BEFORE ร้อย counts hundreds (สองร้อย = 200). What comes AFTER is added (ร้อยยี่สิบ = 120).",
+    "responseTts": "ร้อยยี่สิบบาท"
+  },
   {
     "id": "ST_lek",
     "thai": "เล็ก",
@@ -4315,9 +4673,9 @@
     "thai": "ไม่เป็นไร",
     "spoken": "mâi bpen rai",
     "roman": "mâi bpen rai",
-    "meaning": "'No worries! / It is all good! / You are welcome!'",
+    "meaning": "No worries / you're welcome",
     "streetShift": "Thailand's cultural mantra: cushions minor inconveniences, accepts apologies, and gracefully says 'You're welcome'.",
-    "unit": 6,
+    "unit": 1,
     "theme": "Pronouns & Slang",
     "category": "Everyday Philosophy",
     "tts": "ไม่เป็นไร",
@@ -7530,12 +7888,27 @@
             "color": "amber",
             "nodes": [
                   {
+                    "id": "s1_c0",
+                    "title": "Core: Hello, Thanks & Sorry",
+                    "type": "street",
+                    "icon": "🙏",
+                    "description": "sà-wàt-dii (hello) → khɔ̀ɔp-khun (thank you) → khɔ̌ɔ-thôot (sorry) → mâi bpen rai (no worries), each with the polite ending kháp / khâ.",
+                    "itemIds": [
+                      "ST_polite",
+                      "ST_hello",
+                      "ST_thanks",
+                      "ST_sorry",
+                      "ST_mai_pen_rai"
+                    ]
+                  },
+                  {
                     "id": "s1_c1",
                     "title": "Core: Yes, No & Not",
                     "type": "street",
                     "icon": "✅",
-                    "description": "Core grammar: châi (right) → mâi châi (not so) → mâi + verb (don’t) → mii / mâi mii (have). The four words behind every yes/no answer.",
+                    "description": "ao à-rai dii (what would you like?) → châi (right) → mâi châi (not so) → mâi + verb (don’t) → mii / mâi mii (have). The words behind every yes/no answer.",
                     "itemIds": [
+                      "ST_arai_dii",
                       "ST_chai",
                       "ST_mai_chai",
                       "ST_mai_ao",
@@ -7560,7 +7933,7 @@
                         "title": "Noodle Kitchen Shorthand",
                         "type": "street",
                         "icon": "🍜",
-                        "description": "Gradual buildup: lék (thin noodles) → yɛ̂ɛk nám (broth separate) → mìi hɛ̂ɛng (dry egg noodles) → mâi chín mâi ngôok (no meatballs/sprouts) → full compound order",
+                        "description": "lék (thin noodles) → yɛ̂ɛk nám (broth on the side) → bà-mìi hɛ̂ɛng (dry egg noodles) → mâi chín mâi ngɔ̂ɔk (no meatballs, no sprouts) → the full order",
                         "itemIds": [
                               "ST_lek",
                               "ST_yaak_nam",
@@ -7587,7 +7960,7 @@
                         "title": "Vendor Exchanges & Takeaway",
                         "type": "street",
                         "icon": "🥡",
-                        "description": "Vendor questions & takeout: gin nîi rə̌ə sài hɔ̀ɔ (eat here or wrap to-go?) → sài hɔ̀ɔ (takeaway) → phí-sèet (extra portion)",
+                        "description": "gin nîi rɯ̌ɯ sài hɔ̀ɔ (eat here or to go?) → sài hɔ̀ɔ (to go) → phí-sèet (extra portion)",
                         "itemIds": [
                               "ST_kin_nii_hor",
                               "ST_sai_hor",
@@ -7604,15 +7977,28 @@
             "nodes": [
                   {
                     "id": "s2_c1",
-                    "title": "Core: Numbers & Prices",
+                    "title": "Core: Numbers 1–10 & Tens",
                     "type": "street",
                     "icon": "🔢",
-                    "description": "Numbers 1–10, tens and hundreds, the way vendors actually say prices.",
+                    "description": "1 to 10, then 20, 30, 50 and 100.",
                     "itemIds": [
                       "ST_num_1_3",
                       "ST_num_4_6",
                       "ST_num_7_10",
                       "ST_num_tens"
+                    ]
+                  },
+                  {
+                    "id": "s2_c1b",
+                    "title": "Core: Bigger Numbers & How Much",
+                    "type": "street",
+                    "icon": "💰",
+                    "description": "11 to 99 (sìp-èt, sìi-sìp-hâa), hundreds and a thousand, and thâo-rài (how much?), so you catch any price.",
+                    "itemIds": [
+                      "ST_num_teens",
+                      "ST_num_mixed",
+                      "ST_num_hundreds",
+                      "ST_thao_rai"
                     ]
                   },
                   {
@@ -7633,7 +8019,7 @@
                     "title": "Core: Days & Parts of the Day",
                     "type": "street",
                     "icon": "📅",
-                    "description": "Today / tomorrow / yesterday, morning / afternoon / evening, and when (mɯ̂a-lài).",
+                    "description": "Today / tomorrow / yesterday, morning / afternoon / evening, and when (mɯ̂a-rài).",
                     "itemIds": [
                       "ST_wan_nii_phrung",
                       "ST_chao_baai_yen",
@@ -7658,7 +8044,7 @@
                         "title": "Sweetness & Ice Customization",
                         "type": "street",
                         "icon": "🧋",
-                        "description": "Cafe sweetness & ice: wǎan nɔ́ɔi (50% sweet) → mâi wǎan (0% sugar) → nám-khɛ̌ng bplào (cup of crushed ice) → wǎan bpòk-gà-dtì (normal)",
+                        "description": "wǎan nɔ́ɔi (less sweet) → mâi wǎan (not sweet) → nám-khɛ̌ng bplàao (just a cup of ice) → wǎan bpòk-gà-dtì (normal)",
                         "itemIds": [
                               "ST_waan_noi",
                               "ST_mai_waan",
@@ -7667,17 +8053,29 @@
                         ]
                   },
                   {
+                    "id": "s6_c1",
+                    "title": "Core: Very, Too, A Bit & Tasty",
+                    "type": "street",
+                    "icon": "📏",
+                    "description": "mâak (very) → nít-nɔ̀i (a little) → gəən bpai (too much) → mâi khɔ̂i (not very) → à-rɔ̀i (delicious).",
+                    "itemIds": [
+                      "ST_mak_nit_noi",
+                      "ST_gaen_bpai",
+                      "ST_mai_khoi",
+                      "ST_aroi_aloi"
+                    ]
+                  },
+                  {
                         "id": "s2_n2",
                         "title": "Calling Staff & Paying the Bill",
                         "type": "street",
                         "icon": "💸",
-                        "description": "Calling staff & paying: nɔ́ɔng kháp/khá (younger server) → gèp dtang (check please) → thâo-rài (how much) → sà-gɛɛn dâi mǎi (can I scan PromptPay QR?)",
+                        "description": "nɔ́ɔng kháp/khá (calling a younger server) → gèp dtang (the bill, please) → sà-gɛɛn dâi mǎi (can I pay by scanning?)",
                         "itemIds": [
-                              "ST_nong_staff",
-                              "ST_gep_dtang",
-                              "ST_thao_rai",
-                              "ST_scan_dai_mai"
-                        ]
+                      "ST_nong_staff",
+                      "ST_gep_dtang",
+                      "ST_scan_dai_mai"
+                    ]
                   },
                   {
                         "id": "s2_n3",
@@ -7689,6 +8087,17 @@
                               "ST_mai_ao_thung",
                               "ST_mii_hlort",
                               "ST_wen_dai_mai"
+                        ]
+                  },
+                  {
+                        "id": "s5_n3",
+                        "title": "Sweet Softeners & Counter-Questions",
+                        "type": "street",
+                        "icon": "🌸",
+                        "description": "Everyday warmth: ná (gentle reminder / softener) → lâ (what about...?)",
+                        "itemIds": [
+                              "ST_na",
+                              "ST_la"
                         ]
                   },
                   {
@@ -7747,6 +8156,20 @@
                     ]
                   },
                   {
+                    "id": "s5_c1",
+                    "title": "Core: Already, Yet, Now & Will",
+                    "type": "street",
+                    "icon": "⏱️",
+                    "description": "Thai tense without conjugation: …lɛ́ɛo (already) → …rɯ̌ɯ-yang (yet?) → yang mâi (not yet) → gam-lang (now) → jà (will).",
+                    "itemIds": [
+                      "ST_laeo_done",
+                      "ST_rue_yang",
+                      "ST_yang_mai",
+                      "ST_gam_lang",
+                      "ST_ja_future"
+                    ]
+                  },
+                  {
                         "id": "s3_n1",
                         "title": "Hailing Drivers & Setting the Meter",
                         "type": "street",
@@ -7773,7 +8196,7 @@
                         "title": "Turn-by-Turn Navigation",
                         "type": "street",
                         "icon": "🧭",
-                        "description": "Turn-by-turn navigation: drong bpai (straight) → líaw sáai (turn left) → líaw kwǎa (turn right)",
+                        "description": "dtrong bpai (go straight) → líao sáai (turn left) → líao khwǎa (turn right)",
                         "itemIds": [
                               "ST_trong_bpai",
                               "ST_liao_sai",
@@ -7785,7 +8208,7 @@
                         "title": "Pulling Over & Exact Stops",
                         "type": "street",
                         "icon": "🛑",
-                        "description": "Pulling over & stops: jɔ̀ɔt drong níi (pull over right here) → khâang nâa (up ahead) → sɔɔi níi (this alley) → sòng thîi nîi (drop me here)",
+                        "description": "jɔ̀ɔt dtrong níi (stop right here) → khâang nâa (up ahead) → sɔɔi níi (this side street) → long dtrong níi (I’ll get off here)",
                         "itemIds": [
                               "ST_yut_trong_nii",
                               "ST_khaang_naa",
@@ -7832,12 +8255,11 @@
                         "title": "Everyday ร → ล Sound Shifts",
                         "type": "street",
                         "icon": "🗣️",
-                        "description": "Everyday spoken shifts: à-lai (what? ร→ล shift) → kháp (dropped r-cluster) → à-lòi (delicious! ร→ล shift)",
+                        "description": "How it really sounds: à-rai (what?) often comes out as à-lai, and khráp as kháp.",
                         "itemIds": [
-                              "ST_arai",
-                              "ST_khrap",
-                              "ST_aroi_aloi"
-                        ]
+                      "ST_arai",
+                      "ST_khrap"
+                    ]
                   },
                   {
                     "id": "s4_d3",
@@ -7894,20 +8316,6 @@
             "color": "indigo",
             "nodes": [
                   {
-                    "id": "s5_c1",
-                    "title": "Core: Already, Yet, Now & Will",
-                    "type": "street",
-                    "icon": "⏱️",
-                    "description": "Thai tense without conjugation: …lɛ́ɛo (already) → …rɯ̌ɯ-yang (yet?) → yang mâi (not yet) → gam-lang (now) → jà (will).",
-                    "itemIds": [
-                      "ST_laeo_done",
-                      "ST_rue_yang",
-                      "ST_yang_mai",
-                      "ST_gam_lang",
-                      "ST_ja_future"
-                    ]
-                  },
-                  {
                     "id": "s5_c2",
                     "title": "Core: How & What Is It",
                     "type": "street",
@@ -7924,7 +8332,7 @@
                         "title": "Focus & Social Agreement Particles",
                         "type": "street",
                         "icon": "🎭",
-                        "description": "Focus & consensus particles: nîa (right here! / emphasis) → nór (bonding agreement: right?!) → à (conversational softener)",
+                        "description": "nîa (this right here!) → nɔ́ (right?) → à (conversational softener)",
                         "itemIds": [
                               "ST_nia",
                               "ST_nor",
@@ -7967,17 +8375,6 @@
                     ]
                   },
                   {
-                        "id": "s5_n3",
-                        "title": "Sweet Softeners & Counter-Questions",
-                        "type": "street",
-                        "icon": "🌸",
-                        "description": "Everyday warmth: ná (gentle reminder / softener) → lâ (what about...?)",
-                        "itemIds": [
-                              "ST_na",
-                              "ST_la"
-                        ]
-                  },
-                  {
                     "id": "s5_m3",
                     "title": "Core: Months — May & June",
                     "type": "street",
@@ -7996,18 +8393,6 @@
             "subtitle": "Natural friend talk, playful reactions & street lingo",
             "color": "violet",
             "nodes": [
-                  {
-                    "id": "s6_c1",
-                    "title": "Core: Very, Too & A Bit",
-                    "type": "street",
-                    "icon": "📏",
-                    "description": "mâak (very) → nít-nɔ̀i (a little) → gəən bpai (too much) → mâi khɔ̂i (not very).",
-                    "itemIds": [
-                      "ST_mak_nit_noi",
-                      "ST_gaen_bpai",
-                      "ST_mai_khoi"
-                    ]
-                  },
                   {
                         "id": "s6_n1",
                         "title": "Real-Life Casual Pronouns",
@@ -8036,12 +8421,11 @@
                         "title": "Everyday Thai Reactions",
                         "type": "street",
                         "icon": "🤝",
-                        "description": "Essential Thai reactions: jing rə̌ə (for real?!) → mâi bpen rai (no worries!) → ao dì (I'm down!)",
+                        "description": "jing rə̌ə (really?) → ao dì (sure, let’s do it!)",
                         "itemIds": [
-                              "ST_jing_roe",
-                              "ST_mai_pen_rai",
-                              "ST_ao_di"
-                        ]
+                      "ST_jing_roe",
+                      "ST_ao_di"
+                    ]
                   },
                   {
                     "id": "s6_m5",
@@ -8059,7 +8443,7 @@
                         "title": "Modern Bangkok Slang & Group Moves",
                         "type": "street",
                         "icon": "🔥",
-                        "description": "Youth slang & moves: ngong mâak (baffled) → khôot dii (crazy good) → sùt yɔ̂ɔt (awesome) → chil-chil (relaxed) → ao ngai dii (what's the plan?)",
+                        "description": "ngong mâak (so confused) → khôot dii (insanely good) → sùt yɔ̂ɔt (awesome) → chiu-chiu (relaxed) → ao ngai dii (what should we do?)",
                         "itemIds": [
                               "ST_ngong_maak",
                               "ST_khoot_dii",
@@ -8291,8 +8675,17 @@
             title: 'ต + Marks ◌ั ◌็ ◌๋',
             type: 'letters',
             icon: 'ต',
-            description: 'Dented-roof ต, short "a" ◌ั, the shortener ◌็ and the rising mark ◌๋ — the last pieces of ก๋วยเตี๋ยว',
+            description: 'Dented-roof ต, short "a" ◌ั, the shortener ◌็ and the rising mark ◌๋',
             letterIds: ['L_to', 'L_mai_han_akat', 'L_mai_taikhu', 'L_mai_chattawa'],
+            wordIds: []
+          },
+          {
+            id: 'u5_n2c',
+            title: 'Vowel Teams เ-า, เ-ีย, -ัว',
+            type: 'letters',
+            icon: 'เ-า',
+            description: 'Signs you already know that make one new sound together: ao, ia, ua. The last pieces of เอา and ก๋วยเตี๋ยว',
+            letterIds: ['L_v_ao', 'L_v_ia', 'L_v_ua'],
             wordIds: []
           },
           {
@@ -8387,7 +8780,7 @@
     function applySpeakerGender() {
       if (appState.speakAs !== 'male' || window.__genderApplied) return;
       window.__genderApplied = true;
-      const keepAsIs = new Set(['ST_phom_chan', 'ST_khrap']); // cards that teach these very words
+      const keepAsIs = new Set(['ST_phom_chan', 'ST_khrap', 'ST_polite']); // cards that teach these very words
       const fixObj = (o, keys) => { if (o) keys.forEach(k => { if (typeof o[k] === 'string') o[k] = genderizeLine(o[k]); }); };
       try {
         if (typeof STREET_DB !== 'undefined') STREET_DB.forEach(it => {
@@ -10939,6 +11332,14 @@
     // one-line translation: it is only asked through its situation card.
     // -----------------------------------------------------------------------
     const STREET_PLAIN = {
+      ST_polite: "",
+      ST_hello: "Hello",
+      ST_thanks: "Thank you",
+      ST_sorry: "Sorry / excuse me",
+      ST_arai_dii: "What would you like?",
+      ST_num_teens: "11, 12, 15",
+      ST_num_mixed: "40, 45, 91",
+      ST_num_hundreds: "120, 200, 1,000",
       ST_lek: "Thin rice noodles",
       ST_yaak_nam: "Broth on the side",
       ST_mhii_haeng: "Dry egg noodles, extra portion",
@@ -11050,6 +11451,10 @@
       'มกรา กุมภา มีนา เมษา พฤษภา มิถุนา กรกฎา สิงหา กันยา ตุลา พฤศจิกา ธันวา',
       'หนึ่ง สอง สาม สี่ ห้า หก เจ็ด แปด เก้า สิบ',
       'ยี่สิบ สามสิบ ห้าสิบ ร้อย',
+      'สิบเอ็ด สิบสอง สิบห้า ห้าสิบ',
+      'สี่สิบ สี่สิบห้า เก้าสิบเอ็ด',
+      'ร้อยยี่สิบ สองร้อย พัน',
+      'สวัสดี ขอบคุณ ขอโทษ ไม่เป็นไร',
       'โมง ทุ่ม ตี',
       'เช้า บ่าย เย็น',
       'วันนี้ พรุ่งนี้ เมื่อวาน เดือนนี้ เดือนหน้า',
@@ -12100,7 +12505,7 @@
     // Sounds a learner really mixes up; used (with shape twins) to pick distractors that train a real contrast
     const THAI_SOUND_ALIKE_GROUPS = [
       ['g', 'kh'], ['d', 'dt', 'th'], ['b', 'bp', 'ph'], ['s', 'ch'], ['n', 'ng', 'm'], ['l', 'r'], ['y', 'w'],
-      ['a', 'aa', 'am'], ['i', 'ii'], ['u', 'uu'], ['ee', 'ɛɛ'], ['mai ek', 'mai tho', 'mai chattawa']
+      ['a', 'aa', 'am', 'ao'], ['i', 'ii', 'ia'], ['u', 'uu', 'ua'], ['ee', 'ɛɛ'], ['mai ek', 'mai tho', 'mai chattawa']
     ];
     function getLetterKind(letter) {
       const cat = (letter && letter.category) || '';
@@ -12253,7 +12658,7 @@
           }));
       const allowedPool = knownChars && knownChars.size > 0
         ? Array.from(knownChars)
-        : LETTERS_DB.filter(l => (l.unit || 1) <= (targetWord.unit || 1)).map(l => l.char);
+        : LETTERS_DB.filter(l => !l.combo && (l.unit || 1) <= (targetWord.unit || 1)).map(l => l.char);
       const extraChars = shuffleReadingArr(allowedPool.filter(c => !wordChars.some(wc => wc.char === c)))
         .slice(0, 2)
         .map((c, i) => ({ uid: `d_${i}_${c}`, char: c, role: 'Distractor' }));
@@ -12501,6 +12906,13 @@
       { id: 'RW_gee_chic', thai: 'เก๋', roman: 'gěe', meaning: 'Chic / stylish', unit: 5, nodeIds: ['u5_n2b'] },
       { id: 'RW_dtua', thai: 'ตัว', roman: 'dtua', meaning: 'Body / classifier for animals', unit: 5, nodeIds: ['u5_n2b'], readingHint: '◌ั with ว right after it reads "ua": ต + ua' },
 
+      { id: 'RW_gao_old', thai: 'เก่า', roman: 'gào', meaning: 'Old (things)', unit: 5, nodeIds: ['u5_n2c'], readingHint: 'เ- and -า wrap around ก: "ao", with a low tone from ◌่' },
+      { id: 'RW_mao', thai: 'เมา', roman: 'mao', meaning: 'Drunk', unit: 5, nodeIds: ['u5_n2c'], readingHint: 'เ- and -า wrap around ม: "ao"' },
+      { id: 'RW_sia', thai: 'เสีย', roman: 'sǐa', meaning: 'Broken / spoiled', unit: 5, nodeIds: ['u5_n2c'], readingHint: 'เ- + -ี + ย around ส: "ia"' },
+      { id: 'RW_diao', thai: 'เดียว', roman: 'diao', meaning: 'Single / only one', unit: 5, nodeIds: ['u5_n2c', 'u5_n3'], readingHint: '"ia" around ด, then ว closes it: "iao", like the end of ก๋วยเตี๋ยว' },
+      { id: 'RW_hua', thai: 'หัว', roman: 'hǔa', meaning: 'Head', unit: 5, nodeIds: ['u5_n2c'], readingHint: '◌ั with ว right after it reads "ua"' },
+      { id: 'RW_suai', thai: 'สวย', roman: 'sǔai', meaning: 'Beautiful', unit: 5, nodeIds: ['u5_n2c', 'u5_n3'], readingHint: 'ว between two consonants reads "ua", then ย: "uai", like the start of ก๋วยเตี๋ยว' },
+
       // Unit 6 shorthand single words
       { id: 'RW_lek', thai: 'เล็ก', roman: 'lék', meaning: 'Thin noodles (short)', unit: 6, nodeIds: ['u6_n1', 'u6_n2'] },
       { id: 'RW_chin', thai: 'ชิ้น', roman: 'chín', meaning: 'Meatballs (shorthand)', unit: 6, nodeIds: ['u6_n2'] },
@@ -12534,18 +12946,18 @@
         for (const n of (unit.nodes || [])) {
           (n.letterIds || []).forEach(lid => {
             const l = LETTERS_DB.find(x => x.id === lid);
-            if (l && l.char) known.add(l.char);
+            if (l && l.char && !l.combo) known.add(l.char);
           });
           if (n.id === nodeId) {
             // Also include any letters the learner already mastered individually
             LETTERS_DB.forEach(l => {
-              if (appState?.itemStats?.[l.id]?.status === 'mastered') known.add(l.char);
+              if (!l.combo && appState?.itemStats?.[l.id]?.status === 'mastered') known.add(l.char);
             });
             return known;
           }
         }
       }
-      LETTERS_DB.forEach(l => known.add(l.char));
+      LETTERS_DB.forEach(l => { if (!l.combo) known.add(l.char); });
       return known;
     }
 
@@ -13059,7 +13471,8 @@
         const nodeSlots = extras.length > 0 ? Math.ceil(targetCount / 2) : targetCount;
         candidates = [...nodeFirst.slice(0, nodeSlots), ...extras, ...nodeFirst.slice(nodeSlots)];
       } else {
-        const nodeChars = (node.letterIds || []).map(lid => LETTERS_DB.find(l => l.id === lid)?.char).filter(Boolean);
+        const nodeLetterObjs = (node.letterIds || []).map(lid => LETTERS_DB.find(l => l.id === lid)).filter(Boolean);
+        const wordHas = (thai, l) => l.combo ? new RegExp(l.inWord).test(thai) : Array.from(thai).includes(l.char);
         const unitObj = UNITS_CURRICULUM.find(u => u.nodes.some(n => n.id === node.id));
         const unitWords = (unitObj ? unitObj.nodes.flatMap(n => n.wordIds || []).map(id => allWords.find(w => w.id === id)).filter(Boolean) : []);
         const practice = leastPractisedFirst(nodeMatchedExtra);
@@ -13071,13 +13484,13 @@
 
         // 1. Cover every letter taught in this node first (least-practised word containing each letter not yet covered)
         const cover = [];
-        const uncovered = new Set(nodeChars);
-        nodeChars.forEach(ch => {
+        const uncovered = new Set(nodeLetterObjs);
+        nodeLetterObjs.forEach(ch => {
           if (!uncovered.has(ch)) return;
-          const w = pool.find(x => !cover.includes(x) && Array.from(x.thai).includes(ch));
+          const w = pool.find(x => !cover.includes(x) && wordHas(x.thai, ch));
           if (!w) return;
           cover.push(w);
-          Array.from(w.thai).forEach(c2 => uncovered.delete(c2));
+          nodeLetterObjs.forEach(l => { if (wordHas(w.thai, l)) uncovered.delete(l); });
         });
 
         // 2. One review word from earlier lessons, weighted to weak / overdue (rotates; not always the first word ever learned)
@@ -14560,6 +14973,7 @@
       'เหมา': ['mǎo', 'flat rate (no meter)'], 'ครู่': ['khrûu', 'a moment'], 'สักครู่': ['sàk khrûu', 'one moment'], 'ข้น': ['khôn', 'thick / creamy'],
       'ครก': ['khrók', 'mortar'], 'ขนมครก': ['khà-nǒm khrók', 'coconut pancakes'], 'ทางเชื่อม': ['thaang chɯ̂am', 'connecting walkway'], 'เปียก': ['bpìak', 'wet'],
       'ลิฟต์': ['líp', 'lift'], 'กลมกล่อม': ['glom-glɔ̀m', 'well balanced (taste)'], 'นอก': ['nɔ̂ɔk', 'outside'], 'ข้างนอก': ['khâang-nɔ̂ɔk', 'outside'],
+      'ลด': ['lót', 'reduce / discount'], 'ลดราคา': ['lót raa-khaa', 'on sale'],
       'แถม': ['thɛ̌ɛm', 'free extra'], 'ตั้ง': ['dtâng', 'as much as / a whole'], 'ระหว่าง': ['rá-wàang', 'while / between'], 'เหลือ': ['lɯ̌a', 'left over'],
       'ประมาณ': ['bprà-maan', 'about / roughly'], 'เตรียม': ['dtriam', 'prepare'], 'ตู้': ['dtûu', 'machine / cabinet'], 'เอทีเอ็ม': ['ee-thii-em', 'ATM'],
       'ซ่อม': ['sɔ̂m', 'repair'], 'รอบ': ['rɔ̂ɔp', 'round / lap'], 'ฝั่ง': ['fàng', 'side (of a road or river)'], 'โน้น': ['nóon', 'over there'],
@@ -14765,6 +15179,14 @@
     };
 
     const THAI_CONVO_TURNS_MAP = {
+      ST_polite: { role: "👨‍🍳 Vendor", partner: {"script": "สวัสดีครับ", "spoken": "sà-wàt-dii kháp", "meaning": "Hello!", "tts": "สวัสดีครับ"}, user: {"script": "สวัสดีค่ะ", "spoken": "sà-wàt-dii khâ", "meaning": "Hello.", "tts": "สวัสดีค่ะ"}, intentCue: "🙏 Greet back with the polite ending", earDistractors: ["Should I turn left at the next corner?", "Do you want this warmed up?", "What time does the shop close?"] },
+      ST_hello: { role: "👨‍🍳 Vendor", partner: {"script": "สวัสดีครับ", "spoken": "sà-wàt-dii kháp", "meaning": "Hello!", "tts": "สวัสดีครับ"}, user: {"script": "สวัสดีค่ะ", "spoken": "sà-wàt-dii khâ", "meaning": "Hello.", "tts": "สวัสดีค่ะ"}, intentCue: "👋 Say hello back", earDistractors: ["Should I turn left at the next corner?", "Do you want this warmed up?", "What time does the shop close?"] },
+      ST_thanks: { role: "👨‍🍳 Vendor", partner: {"script": "นี่ครับ", "spoken": "nîi kháp", "meaning": "Here you go.", "tts": "นี่ครับ"}, user: {"script": "ขอบคุณค่ะ", "spoken": "khɔ̀ɔp-khun khâ", "meaning": "Thank you.", "tts": "ขอบคุณค่ะ"}, intentCue: "🙏 Say thank you", earDistractors: ["Should I turn left at the next corner?", "Do you want this warmed up?", "What time does the shop close?"] },
+      ST_sorry: { role: "👨‍🍳 Vendor", partner: {"script": "แก้วนี้ไม่ใช่ของคุณนะครับ", "spoken": "gɛ̂ɛo níi mâi châi khɔ̌ɔng khun ná kháp", "meaning": "This glass isn’t yours.", "tts": "แก้วนี้ไม่ใช่ของคุณนะครับ"}, user: {"script": "ขอโทษค่ะ", "spoken": "khɔ̌ɔ-thôot khâ", "meaning": "Sorry.", "tts": "ขอโทษค่ะ"}, intentCue: "🙇 Say sorry", earDistractors: ["Should I turn left at the next corner?", "Do you want this warmed up?", "What time does the shop close?"] },
+      ST_arai_dii: { role: "👨‍🍳 Vendor", partner: {"script": "เอาอะไรดีครับ?", "spoken": "ao à-rai dii kháp?", "meaning": "What would you like?", "tts": "เอาอะไรดีครับ"}, user: {"script": "เอาก๋วยเตี๋ยวค่ะ", "spoken": "ao gǔai-dtǐao khâ", "meaning": "Noodle soup, please.", "tts": "เอาก๋วยเตี๋ยวค่ะ"}, intentCue: "🍜 Say what you want", earDistractors: ["Should I turn left at the next corner?", "Do you want this warmed up?", "What time does the shop close?"] },
+      ST_num_teens: { role: "👩‍🍳 Vendor", partner: {"script": "น้ำสิบห้าบาทค่ะ", "spoken": "nám sìp-hâa bàat khâ", "meaning": "Water is 15 baht.", "tts": "น้ำสิบห้าบาทค่ะ"}, user: {"script": "สิบห้าบาทใช่ไหมคะ?", "spoken": "sìp-hâa bàat châi mǎi khá?", "meaning": "Fifteen baht, right?", "tts": "สิบห้าบาทใช่ไหมคะ"}, intentCue: "💰 Repeat the price to check", earDistractors: ["Should I turn left at the next corner?", "Do you want this warmed up?", "What time does the shop close?"] },
+      ST_num_mixed: { role: "👩‍🍳 Vendor", partner: {"script": "สี่สิบห้าบาทค่ะ", "spoken": "sìi-sìp-hâa bàat khâ", "meaning": "Forty-five baht.", "tts": "สี่สิบห้าบาทค่ะ"}, user: {"script": "สี่สิบห้าบาทใช่ไหมคะ?", "spoken": "sìi-sìp-hâa bàat châi mǎi khá?", "meaning": "Forty-five baht, right?", "tts": "สี่สิบห้าบาทใช่ไหมคะ"}, intentCue: "💰 Repeat the price to check", earDistractors: ["Should I turn left at the next corner?", "Do you want this warmed up?", "What time does the shop close?"] },
+      ST_num_hundreds: { role: "👩‍🍳 Vendor", partner: {"script": "ทั้งหมดร้อยยี่สิบบาทค่ะ", "spoken": "tháng-mòt rɔ́ɔi-yîi-sìp bàat khâ", "meaning": "That’s 120 baht in total.", "tts": "ทั้งหมดร้อยยี่สิบบาทค่ะ"}, user: {"script": "นี่ค่ะ สองร้อยบาทค่ะ", "spoken": "nîi khâ, sɔ̌ɔng-rɔ́ɔi bàat khâ", "meaning": "Here you go, 200 baht.", "tts": "นี่ค่ะ สองร้อยบาทค่ะ"}, intentCue: "💵 Hand over 200 baht", earDistractors: ["Should I turn left at the next corner?", "Do you want this warmed up?", "What time does the shop close?"] },
       // UNIT 1: NOODLE STALL
       ST_lek: {
         role: '👨‍🍳 Noodle Cart Cook',
@@ -16487,6 +16909,58 @@
 
     // Coherent, scene-ordered 2-person conversation scripts per Street node & difficulty tier
     const THAI_CONVO_SCRIPTS_MAP = {
+      // Scene: a drinks-and-noodle stall. Partner = male vendor (ครับ). Hello, a short wait, a mix-up, thank you.
+      s1_c0: {
+        easier: [
+          { itemId: 'ST_hello', partner: {"script": "สวัสดีครับ เอาอะไรดีครับ?", "spoken": "sà-wàt-dii kháp, ao à-rai dii kháp?", "meaning": "Hello! What would you like?"}, user: {"script": "สวัสดีค่ะ เอาน้ำค่ะ", "spoken": "sà-wàt-dii khâ, ao nám khâ", "meaning": "Hello. Water, please."} },
+          { itemId: 'ST_mai_pen_rai', partner: {"script": "ขอโทษครับ รอหน่อยครับ", "spoken": "khɔ̌ɔ-thôot kháp, rɔɔ nɔ̀i kháp", "meaning": "Sorry, just a moment."}, user: {"script": "ไม่เป็นไรค่ะ", "spoken": "mâi bpen rai khâ", "meaning": "No worries."} },
+          { itemId: 'ST_thanks', partner: {"script": "นี่ครับ", "spoken": "nîi kháp", "meaning": "Here you go."}, user: {"script": "ขอบคุณค่ะ", "spoken": "khɔ̀ɔp-khun khâ", "meaning": "Thank you."} },
+        ],
+        standard: [
+          { itemId: 'ST_hello', partner: {"script": "สวัสดีครับ เอาอะไรดีครับ?", "spoken": "sà-wàt-dii kháp, ao à-rai dii kháp?", "meaning": "Hello! What would you like?"}, user: {"script": "สวัสดีค่ะ เอาชาเย็นค่ะ", "spoken": "sà-wàt-dii khâ, ao chaa-yen khâ", "meaning": "Hello. An iced tea, please."} },
+          { itemId: 'ST_mai_pen_rai', partner: {"script": "ขอโทษครับ รอหน่อยนะครับ", "spoken": "khɔ̌ɔ-thôot kháp, rɔɔ nɔ̀i ná kháp", "meaning": "Sorry, just a moment, okay?"}, user: {"script": "ไม่เป็นไรค่ะ", "spoken": "mâi bpen rai khâ", "meaning": "No worries."} },
+          { itemId: 'ST_sorry', partner: {"script": "แก้วนี้ไม่ใช่ของคุณนะครับ", "spoken": "gɛ̂ɛo níi mâi châi khɔ̌ɔng khun ná kháp", "meaning": "This glass isn’t yours."}, user: {"script": "ขอโทษค่ะ", "spoken": "khɔ̌ɔ-thôot khâ", "meaning": "Sorry."} },
+          { itemId: 'ST_thanks', partner: {"script": "ไม่เป็นไรครับ แก้วนี้ของคุณครับ", "spoken": "mâi bpen rai kháp, gɛ̂ɛo níi khɔ̌ɔng khun kháp", "meaning": "No worries. This one is yours."}, user: {"script": "ขอบคุณค่ะ", "spoken": "khɔ̀ɔp-khun khâ", "meaning": "Thank you."} },
+        ],
+        harder: [
+          { itemId: 'ST_hello', partner: {"script": "สวัสดีครับ วันนี้เอาอะไรดีครับ?", "spoken": "sà-wàt-dii kháp, wan-níi ao à-rai dii kháp?", "meaning": "Hello! What would you like today?"}, user: {"script": "สวัสดีค่ะ เอาก๋วยเตี๋ยวหมูค่ะ", "spoken": "sà-wàt-dii khâ, ao gǔai-dtǐao mǔu khâ", "meaning": "Hello. Pork noodle soup, please."} },
+          { itemId: 'ST_mai_pen_rai', partner: {"script": "ขอโทษครับ หมูหมดแล้ว เอาไก่ไหมครับ?", "spoken": "khɔ̌ɔ-thôot kháp, mǔu mòt lɛ́ɛo, ao gài mǎi kháp?", "meaning": "Sorry, the pork is finished. Want chicken?"}, user: {"script": "ไม่เป็นไรค่ะ เอาไก่ค่ะ", "spoken": "mâi bpen rai khâ, ao gài khâ", "meaning": "No worries, I’ll have chicken."} },
+          { itemId: 'ST_sorry', partner: {"script": "ตรงนี้มีคนนั่งแล้วนะครับ", "spoken": "dtrong níi mii khon nâng lɛ́ɛo ná kháp", "meaning": "Someone is already sitting here."}, user: {"script": "ขอโทษค่ะ นั่งตรงนั้นได้ไหมคะ?", "spoken": "khɔ̌ɔ-thôot khâ, nâng dtrong nán dâi mǎi khá?", "meaning": "Sorry. Can I sit over there?"} },
+          { itemId: 'ST_thanks', partner: {"script": "ได้ครับ นี่ก๋วยเตี๋ยวไก่ครับ", "spoken": "dâi kháp, nîi gǔai-dtǐao gài kháp", "meaning": "Sure. Here’s your chicken noodle soup."}, user: {"script": "ขอบคุณค่ะ", "spoken": "khɔ̀ɔp-khun khâ", "meaning": "Thank you."} },
+        ],
+        overdrive: [
+          { itemId: 'ST_hello', partner: {"script": "สวัสดีครับ เชิญครับ กี่คนครับ?", "spoken": "sà-wàt-dii kháp, chəən kháp, gìi khon kháp?", "meaning": "Hello, come on in! How many people?"}, user: {"script": "สวัสดีค่ะ คนเดียวค่ะ", "spoken": "sà-wàt-dii khâ, khon diao khâ", "meaning": "Hello. Just one."} },
+          { itemId: 'ST_mai_pen_rai', partner: {"script": "ขอโทษครับ โต๊ะเต็ม รอสักครู่ได้ไหมครับ?", "spoken": "khɔ̌ɔ-thôot kháp, dtó dtem, rɔɔ sàk khrûu dâi mǎi kháp?", "meaning": "Sorry, the tables are full. Can you wait a moment?"}, user: {"script": "ไม่เป็นไรค่ะ รอได้ค่ะ", "spoken": "mâi bpen rai khâ, rɔɔ dâi khâ", "meaning": "No worries, I can wait."} },
+          { itemId: 'ST_sorry', partner: {"script": "คุณครับ โต๊ะนี้มีคนจองแล้วครับ", "spoken": "khun kháp, dtó níi mii khon jɔɔng lɛ́ɛo kháp", "meaning": "Excuse me, this table is already booked."}, user: {"script": "ขอโทษค่ะ ไม่รู้ค่ะ นั่งตรงไหนได้คะ?", "spoken": "khɔ̌ɔ-thôot khâ, mâi rúu khâ, nâng dtrong nǎi dâi khá?", "meaning": "Sorry, I didn’t know. Where can I sit?"} },
+          { itemId: 'ST_thanks', partner: {"script": "นั่งตรงนี้ได้เลยครับ นี่เมนูครับ", "spoken": "nâng dtrong níi dâi ləəi kháp, nîi mee-nuu kháp", "meaning": "You can sit right here. Here’s the menu."}, user: {"script": "ขอบคุณมากค่ะ", "spoken": "khɔ̀ɔp-khun mâak khâ", "meaning": "Thank you very much."} },
+        ],
+      },
+      // Scene: cafe counter. Partner = female barista (ค่ะ). Ask prices, repeat them back, pay. The sums add up in every tier.
+      s2_c1b: {
+        easier: [
+          { itemId: 'ST_thao_rai', partner: {"script": "สวัสดีค่ะ เอาอะไรดีคะ?", "spoken": "sà-wàt-dii khâ, ao à-rai dii khá?", "meaning": "Hello! What would you like?"}, user: {"script": "ชาเย็นเท่าไหร่คะ?", "spoken": "chaa-yen thâo-rài khá?", "meaning": "How much is an iced tea?"} },
+          { itemId: 'ST_num_mixed', partner: {"script": "สี่สิบห้าบาทค่ะ", "spoken": "sìi-sìp-hâa bàat khâ", "meaning": "Forty-five baht."}, user: {"script": "สี่สิบห้าบาทใช่ไหมคะ?", "spoken": "sìi-sìp-hâa bàat châi mǎi khá?", "meaning": "Forty-five baht, right?"} },
+          { itemId: 'ST_num_teens', partner: {"script": "ใช่ค่ะ น้ำสิบห้าบาท เอาไหมคะ?", "spoken": "châi khâ, nám sìp-hâa bàat, ao mǎi khá?", "meaning": "Yes. Water is 15 baht. Want one?"}, user: {"script": "สิบห้าบาท เอาค่ะ", "spoken": "sìp-hâa bàat, ao khâ", "meaning": "Fifteen baht, yes please."} },
+        ],
+        standard: [
+          { itemId: 'ST_thao_rai', partner: {"script": "สวัสดีค่ะ รับอะไรดีคะ?", "spoken": "sà-wàt-dii khâ, ráp à-rai dii khá?", "meaning": "Hello! What would you like?"}, user: {"script": "สวัสดีค่ะ กาแฟเย็นเท่าไหร่คะ?", "spoken": "sà-wàt-dii khâ, gaa-fɛɛ yen thâo-rài khá?", "meaning": "Hello. How much is an iced coffee?"} },
+          { itemId: 'ST_num_mixed', partner: {"script": "แก้วละสี่สิบห้าบาทค่ะ", "spoken": "gɛ̂ɛo lá sìi-sìp-hâa bàat khâ", "meaning": "Forty-five baht a glass."}, user: {"script": "สี่สิบห้าบาท เอาสองแก้วค่ะ", "spoken": "sìi-sìp-hâa bàat, ao sɔ̌ɔng gɛ̂ɛo khâ", "meaning": "Forty-five baht, I’ll take two glasses."} },
+          { itemId: 'ST_num_teens', partner: {"script": "รับน้ำด้วยไหมคะ ขวดละสิบห้าบาทค่ะ", "spoken": "ráp nám dûai mǎi khá, khùat lá sìp-hâa bàat khâ", "meaning": "Water too? Fifteen baht a bottle."}, user: {"script": "สิบห้าบาท เอาสองขวดค่ะ", "spoken": "sìp-hâa bàat, ao sɔ̌ɔng khùat khâ", "meaning": "Fifteen baht, I’ll take two bottles."} },
+          { itemId: 'ST_num_hundreds', partner: {"script": "ทั้งหมดร้อยยี่สิบบาทค่ะ", "spoken": "tháng-mòt rɔ́ɔi-yîi-sìp bàat khâ", "meaning": "That’s 120 baht in total."}, user: {"script": "นี่ค่ะ สองร้อยบาทค่ะ", "spoken": "nîi khâ, sɔ̌ɔng-rɔ́ɔi bàat khâ", "meaning": "Here you go, 200 baht."} },
+        ],
+        harder: [
+          { itemId: 'ST_thao_rai', partner: {"script": "สวัสดีค่ะ วันนี้รับอะไรดีคะ?", "spoken": "sà-wàt-dii khâ, wan-níi ráp à-rai dii khá?", "meaning": "Hello! What can I get you today?"}, user: {"script": "สวัสดีค่ะ เค้กชิ้นนี้เท่าไหร่คะ?", "spoken": "sà-wàt-dii khâ, khéek chín níi thâo-rài khá?", "meaning": "Hello. How much is this piece of cake?"} },
+          { itemId: 'ST_num_mixed', partner: {"script": "แปดสิบห้าบาทค่ะ เอากาแฟด้วยไหมคะ สี่สิบบาทค่ะ", "spoken": "bpɛ̀ɛt-sìp-hâa bàat khâ, ao gaa-fɛɛ dûai mǎi khá, sìi-sìp bàat khâ", "meaning": "Eighty-five baht. Coffee too? It’s forty."}, user: {"script": "กาแฟสี่สิบบาทใช่ไหมคะ เอาหนึ่งแก้วค่ะ", "spoken": "gaa-fɛɛ sìi-sìp bàat châi mǎi khá, ao nɯ̀ng gɛ̂ɛo khâ", "meaning": "Coffee is forty, right? One, please."} },
+          { itemId: 'ST_num_teens', partner: {"script": "ได้ค่ะ ใส่นมเพิ่มสิบห้าบาทนะคะ ใส่ไหมคะ?", "spoken": "dâi khâ, sài nom phə̂əm sìp-hâa bàat ná khá, sài mǎi khá?", "meaning": "Sure. Extra milk is 15 baht. Would you like it?"}, user: {"script": "สิบห้าบาท ใส่ค่ะ", "spoken": "sìp-hâa bàat, sài khâ", "meaning": "Fifteen baht, yes, add it."} },
+          { itemId: 'ST_num_hundreds', partner: {"script": "ทั้งหมดร้อยสี่สิบบาทค่ะ", "spoken": "tháng-mòt rɔ́ɔi-sìi-sìp bàat khâ", "meaning": "That’s 140 baht in total."}, user: {"script": "ร้อยสี่สิบใช่ไหมคะ นี่ค่ะ สองร้อยบาท", "spoken": "rɔ́ɔi-sìi-sìp châi mǎi khá, nîi khâ, sɔ̌ɔng-rɔ́ɔi bàat", "meaning": "A hundred and forty, right? Here’s 200 baht."} },
+        ],
+        overdrive: [
+          { itemId: 'ST_thao_rai', partner: {"script": "สวัสดีค่ะ วันนี้เค้กมะพร้าวลดราคานะคะ", "spoken": "sà-wàt-dii khâ, wan-níi khéek má-phráao lót raa-khaa ná khá", "meaning": "Hello! The coconut cake is on sale today."}, user: {"script": "ลดแล้วเท่าไหร่คะ?", "spoken": "lót lɛ́ɛo thâo-rài khá?", "meaning": "How much is it on sale?"} },
+          { itemId: 'ST_num_mixed', partner: {"script": "จากเก้าสิบห้า เหลือเจ็ดสิบห้าบาทค่ะ", "spoken": "jàak gâao-sìp-hâa, lɯ̌a jèt-sìp-hâa bàat khâ", "meaning": "Down from 95 to 75 baht."}, user: {"script": "เจ็ดสิบห้าบาท เอาสองชิ้นค่ะ", "spoken": "jèt-sìp-hâa bàat, ao sɔ̌ɔng chín khâ", "meaning": "Seventy-five baht, I’ll take two pieces."} },
+          { itemId: 'ST_num_teens', partner: {"script": "รับกาแฟด้วยไหมคะ แก้วละหกสิบห้า ซื้อกับเค้กลดสิบห้าบาทค่ะ", "spoken": "ráp gaa-fɛɛ dûai mǎi khá, gɛ̂ɛo lá hòk-sìp-hâa, sɯ́ɯ gàp khéek lót sìp-hâa bàat khâ", "meaning": "Coffee too? It’s 65 a glass, and 15 off with cake."}, user: {"script": "ลดสิบห้าบาทใช่ไหมคะ งั้นเอาแก้วนึงค่ะ", "spoken": "lót sìp-hâa bàat châi mǎi khá, ngán ao gɛ̂ɛo nɯng khâ", "meaning": "Fifteen baht off, right? Then one glass, please."} },
+          { itemId: 'ST_num_hundreds', partner: {"script": "ทั้งหมดสองร้อยบาทค่ะ", "spoken": "tháng-mòt sɔ̌ɔng-rɔ́ɔi bàat khâ", "meaning": "That’s 200 baht in total."}, user: {"script": "มีแต่แบงค์พันค่ะ มีทอนไหมคะ?", "spoken": "mii dtɛ̀ɛ bɛ́ng phan khâ, mii thɔɔn mǎi khá?", "meaning": "I only have a 1,000 note. Do you have change?"} },
+        ],
+      },
       // Scene: noodle stall. Partner = male vendor (ครับ). Learner orders one bowl; yes / no / not / have.
       s1_c1: {
         easier: [
@@ -18022,6 +18496,10 @@
     // Reasonable alternative replies for each Speaker A prompt in "Your turn — what do you say?"
     // Maps a prompt's itemId -> other itemIds whose reply is also a natural, valid answer to that prompt.
     const THAI_COMPATIBLE_REPLIES = {
+      ST_polite: ['ST_hello'],
+      ST_hello: ['ST_polite'],
+      ST_num_teens: ['ST_thao_rai'],
+      ST_num_mixed: ['ST_thao_rai'],
       // Unit 1: Noodle Stalls & Spice/Customizing
       ST_lek: ['ST_mhii_haeng', 'ST_noodle_shorthand', 'W_yai', 'W_bami', 'W_sen_lek', 'W_order_1', 'W_order_2', 'W_shorthand'],
       ST_mhii_haeng: ['ST_lek', 'ST_noodle_shorthand', 'W_nam', 'W_haeng', 'W_bami', 'W_sen_lek', 'W_order_1', 'W_order_2', 'W_shorthand'],

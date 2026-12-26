@@ -45,9 +45,10 @@ const add = (voice, tts) => {
 };
 const RUNS = +(process.argv[3] || 25); // the wrong answers are shuffled: repeat to collect them all
 env.STREET_CURRICULUM.forEach(unit => unit.nodes.forEach(node => ['easier', 'standard', 'harder', 'overdrive'].forEach(diff => {
-  appState.courseLevel = diff === 'easier' ? 1 : diff === 'standard' ? 2 : 3;
-  appState.levelOverdrive = diff === 'overdrive';
-  for (let r = 0; r < RUNS; r++) {
+  // the conversation difficulty can differ from the course level, so cover every pairing
+  for (let r = 0; r < RUNS * 4; r++) {
+    appState.courseLevel = Math.min(3, (r % 4) + 1);
+    appState.levelOverdrive = r % 4 === 3;
     const step = env.createLiveConversationStep(node, diff, r);
     step.dialogueLines.forEach(l => add(env.convoVoice(step, l.speaker), l.tts));
     step.questions.forEach(q => { add(env.convoVoice(step, 'B'), q.targetTts); q.options.forEach(o => add(env.convoVoice(step, 'B'), o.tts || o.script)); });

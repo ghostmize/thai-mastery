@@ -24,7 +24,7 @@ HTML_FILE = ROOT_DIR / "thai_reading_path_adaptive_mastery_engine.html"
 THAI = re.compile(r'[\u0e00-\u0e7f]')
 
 # Items whose subject is the male form itself (they may show ครับ / ผม / khráp).
-MALE_FORM_ITEMS = {'ST_khrap', 'ST_phom_chan'}
+MALE_FORM_ITEMS = {'ST_khrap', 'ST_phom_chan', 'ST_polite'}
 
 # Spellings that must not appear anywhere in a STREET_DB item.
 BANNED_ANYWHERE = [
