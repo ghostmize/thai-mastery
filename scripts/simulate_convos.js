@@ -8,7 +8,7 @@ const CONSTS = ['STREET_DB', 'STREET_CURRICULUM', 'THAI_CONVO_TURNS_MAP', 'THAI_
 const FUNCS = ['shuffleArr', 'getTieredDialoguePair', 'canShareCurveballChoice', 'canCombineCompoundTurns', 'getConvoTurnDataForItem',
   'isItemDomainCompatibleWithNode', 'getKnownPoolForConversation', 'createCompoundOldNewTurn', 'isCompatibleTurnReply',
   'isReasonableConvoOption', 'getThaiTwoPersonCast', 'buildScriptedConvoExchange', 'createLiveConversationStep', 'getPastLearnedStreetItems',
-  'getBonusThemeItemsForNode', 'buildConvoExchangePlan', 'getConvoScenePlan'];
+  'getBonusThemeItemsForNode', 'buildConvoExchangePlan', 'getConvoScenePlan', 'rankCloseStreetItems'];
 
 const d = loadThaiData([]);
 const src = d.src;
@@ -43,7 +43,7 @@ const appState = { courseLevel: 2, itemStats: {}, levelOverdrive: false, convoDi
 // eslint-disable-next-line no-new-func
 const env = new Function('appState', 'getAllWords', 'getEffectiveCourseLevel', 'UNITS_CURRICULUM',
   code.replace('return { createLiveConversationStep, STREET_CURRICULUM, STREET_DB, appState };',
-    'return { createLiveConversationStep, STREET_CURRICULUM, STREET_DB };'))(
+    'return { createLiveConversationStep, STREET_CURRICULUM, STREET_DB, THAI_CONVO_SCRIPTS_MAP };'))(
   appState, () => [], () => (appState.levelOverdrive || appState.courseLevel === 3 ? 3 : appState.courseLevel), []);
 
 const args = process.argv.slice(2);
@@ -68,6 +68,8 @@ env.STREET_CURRICULUM.forEach(unit => unit.nodes.forEach(node => {
     total++;
     const L = step.dialogueLines;
     const probs = [];
+    const written = (env.THAI_CONVO_SCRIPTS_MAP[node.id] || {})[diff];
+    if (!Array.isArray(written) || !written.length) probs.push('no written scene: the app stitches one from unrelated lines');
     const seenA = {}, seenB = {};
     L.forEach((l, i) => {
       const k = norm(l.script);

@@ -18,6 +18,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
   <script src="./firebase_sync.js"></script>
+  <script src="./audio/manifest.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Kanit:wght@400;500;600;700&family=Noto+Sans+Thai+Looped:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -2275,9 +2276,9 @@
     "situationPrompt": "The noodle cart vendor looks at you with tongs in hand and asks 'เอาเส้นอะไร?' (ao sên à-rai?). You want the standard thin chewy rice noodles. How do you respond in natural everyday Thai?",
     "situationCorrect": "ao lék khâ (เอาเล็กค่ะ)",
     "situationDistractors": [
-      "yɛ̂ɛk nám khâ (แยกน้ำค่ะ)",
-      "phèt nɔ́ɔi khâ (เผ็ดน้อยค่ะ)",
-      "gèp dtang dûai khâ (เก็บตังค์ด้วยค่ะ)"
+      "ao bà-mìi khâ (เอาบะหมี่ค่ะ)",
+      "ao sên-yài khâ (เอาเส้นใหญ่ค่ะ)",
+      "ao wún-sên khâ (เอาวุ้นเส้นค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Noodle Cart Vendor",
@@ -2315,9 +2316,9 @@
     "situationPrompt": "The noodle cart vendor is packing your order to go and asks 'แยกน้ำไหม?' (yɛ̂ɛk nám mǎi?). You want the soup packed separately so noodles stay bouncy. How do you reply in natural everyday Thai?",
     "situationCorrect": "yɛ̂ɛk nám khâ (แยกน้ำค่ะ)",
     "situationDistractors": [
-      "gèp dtang dûai khâ (เก็บตังค์ด้วยค่ะ)",
-      "wǎan nɔ́ɔi khâ (หวานน้อยค่ะ)",
-      "dtrong bpai khâ (ตรงไปค่ะ)"
+      "mâi yɛ̂ɛk khâ (ไม่แยกค่ะ)",
+      "mâi ao nám khâ (ไม่เอาน้ำค่ะ)",
+      "gin nîi khâ (กินนี่ค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Noodle Cart Vendor",
@@ -2360,9 +2361,9 @@
     "situationPrompt": "You want yellow egg noodles with NO soup, and an extra-large portion with extra toppings. How do you order politely in everyday Thai?",
     "situationCorrect": "ao bà-mìi hɛ̂ɛng phí-sèet khâ (เอาบะหมี่แห้งพิเศษค่ะ)",
     "situationDistractors": [
-      "lék nám mâi chín khâ (เล็กน้ำไม่ชิ้นค่ะ)",
-      "khɔ̌ɔ nám-khɛ̌ng bplàao khâ (ขอน้ำแข็งเปล่าค่ะ)",
-      "mâi ao thǔng khâ (ไม่เอาถุงค่ะ)"
+      "ao bà-mìi nám phí-sèet khâ (เอาบะหมี่น้ำพิเศษค่ะ)",
+      "ao bà-mìi hɛ̂ɛng tham-má-daa khâ (เอาบะหมี่แห้งธรรมดาค่ะ)",
+      "ao lék hɛ̂ɛng phí-sèet khâ (เอาเล็กแห้งพิเศษค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Customer (Ordering)",
@@ -2400,9 +2401,9 @@
     "situationPrompt": "You dislike meatballs and raw bean sprouts in your soup noodles. What rapid exclusion do you say politely to the cook?",
     "situationCorrect": "mâi chín mâi ngɔ̂ɔk khâ (ไม่ชิ้น ไม่งอกค่ะ)",
     "situationDistractors": [
-      "sài hɔ̀ɔ khâ (ใส่ห่อค่ะ)",
-      "phèt nɔ́ɔi khâ (เผ็ดน้อยค่ะ)",
-      "gin nîi khâ (กินนี่ค่ะ)"
+      "mâi chín khâ (ไม่ชิ้นค่ะ)",
+      "mâi ngɔ̂ɔk khâ (ไม่งอกค่ะ)",
+      "mâi sài phàk-chii khâ (ไม่ใส่ผักชีค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Customer (Exclusion)",
@@ -2491,8 +2492,8 @@
     "situationCorrect": "ao phèt nɔ́ɔi khâ (เอาเผ็ดน้อยค่ะ)",
     "situationDistractors": [
       "ao phèt mâak khâ (เอาเผ็ดมากค่ะ)",
-      "ao wǎan nɔ́ɔi khâ (เอาหวานน้อยค่ะ)",
-      "mâi ao thǔng khâ (ไม่เอาถุงค่ะ)"
+      "ao phèt bpòk-gà-dtì khâ (เอาเผ็ดปกติค่ะ)",
+      "mâi phèt khâ (ไม่เผ็ดค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Customer (Customization)",
@@ -2531,8 +2532,8 @@
     "situationCorrect": "mâi sài phrík khâ (ไม่ใส่พริกค่ะ)",
     "situationDistractors": [
       "phèt nɔ́ɔi khâ (เผ็ดน้อยค่ะ)",
-      "phí-sèet khâ (พิเศษค่ะ)",
-      "ao ìik khâ (เอาอีกค่ะ)"
+      "sài phrík nít-nɔ̀i khâ (ใส่พริกนิดหน่อยค่ะ)",
+      "mâi sài phàk-chii khâ (ไม่ใส่ผักชีค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Customer (Exclusion)",
@@ -2571,8 +2572,8 @@
     "situationCorrect": "mâi sài phàk-chii khâ (ไม่ใส่ผักชีค่ะ)",
     "situationDistractors": [
       "mâi sài phrík khâ (ไม่ใส่พริกค่ะ)",
-      "mâi chín khâ (ไม่ชิ้นค่ะ)",
-      "wǎan nɔ́ɔi khâ (หวานน้อยค่ะ)"
+      "mâi sài phàk khâ (ไม่ใส่ผักค่ะ)",
+      "sài phàk-chii khâ (ใส่ผักชีค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Customer (Exclusion)",
@@ -2612,7 +2613,7 @@
     "situationDistractors": [
       "mâi sài nám-dtaan khâ (ไม่ใส่น้ำตาลค่ะ)",
       "mâi sài phrík khâ (ไม่ใส่พริกค่ะ)",
-      "mâi ao nám-khɛ̌ng khâ (ไม่เอาน้ำแข็งค่ะ)"
+      "sài phǒng-chuu-rót khâ (ใส่ผงชูรสค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Customer (Exclusion)",
@@ -2672,7 +2673,7 @@
   {
     "id": "ST_sai_hor",
     "thai": "ใส่ห่อ",
-    "spoken": "sài hɔ̀ɔ / glàp bâan",
+    "spoken": "sài hɔ̀ɔ",
     "roman": "sài hɔ̀ɔ",
     "meaning": "Wrap it to-go / Takeaway",
     "streetShift": "Your answer to 'กินนี่หรือใส่ห่อ?'. You can say 'ใส่ห่อ' (wrap it) or 'กลับบ้าน' (glàp bâan - take home).",
@@ -2696,8 +2697,8 @@
     "situationCorrect": "sài hɔ̀ɔ khâ (ใส่ห่อค่ะ)",
     "situationDistractors": [
       "gin nîi khâ (กินนี่ค่ะ)",
-      "mâi ao khâ (ไม่เอาค่ะ)",
-      "thâo-rài khá? (เท่าไหร่คะ?)"
+      "mâi sài hɔ̀ɔ khâ (ไม่ใส่ห่อค่ะ)",
+      "sài jaan khâ (ใส่จานค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Food Stall Cook",
@@ -2730,9 +2731,9 @@
     "situationPrompt": "You are hungry and the standard dish is too small. What do you say politely to upgrade your dish to extra-large?",
     "situationCorrect": "ao phí-sèet khâ (เอาพิเศษค่ะ)",
     "situationDistractors": [
-      "tham-má-daa khâ (ธรรมดาค่ะ)",
-      "yɛ̂ɛk nám khâ (แยกน้ำค่ะ)",
-      "phèt nɔ́ɔi khâ (เผ็ดน้อยค่ะ)"
+      "ao tham-má-daa khâ (เอาธรรมดาค่ะ)",
+      "ao nɔ́ɔi khâ (เอาน้อยค่ะ)",
+      "mâi ao phí-sèet khâ (ไม่เอาพิเศษค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Customer (Upsize)",
@@ -2770,9 +2771,9 @@
     "situationPrompt": "You are ordering Cha Yen (Thai Iced Tea) at a cafe or street cart and want only half the usual sugar. What do you say politely in everyday Thai?",
     "situationCorrect": "ao wǎan nɔ́ɔi khâ (เอาหวานน้อยค่ะ)",
     "situationDistractors": [
-      "wǎan bpòk-gà-dtì khâ (หวานปกติค่ะ)",
-      "mâi wǎan khâ (ไม่หวานค่ะ)",
-      "yɛ̂ɛk nám khâ (แยกน้ำค่ะ)"
+      "ao wǎan bpòk-gà-dtì khâ (เอาหวานปกติค่ะ)",
+      "ao wǎan mâak khâ (เอาหวานมากค่ะ)",
+      "mâi wǎan khâ (ไม่หวานค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Customer (Sweetness)",
@@ -2812,7 +2813,7 @@
     "situationDistractors": [
       "wǎan nɔ́ɔi khâ (หวานน้อยค่ะ)",
       "wǎan bpòk-gà-dtì khâ (หวานปกติค่ะ)",
-      "phèt nɔ́ɔi khâ (เผ็ดน้อยค่ะ)"
+      "wǎan mâak khâ (หวานมากค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Customer (Sweetness)",
@@ -2847,12 +2848,12 @@
         "en": "plain / empty"
       }
     ],
-    "situationPrompt": "You bought a cold drink at 7-Eleven and sit down at a food stall. You want an empty cup with crushed ice. What do you ask for politely?",
+    "situationPrompt": "You bought a cold drink at 7-Eleven and sit down at a food stall. You want a cup of plain ice to pour it into. What do you ask for politely?",
     "situationCorrect": "khɔ̌ɔ nám-khɛ̌ng bplàao khâ (ขอน้ำแข็งเปล่าค่ะ)",
     "situationDistractors": [
-      "mâi wǎan khâ (ไม่หวานค่ะ)",
-      "mâi ao thǔng khâ (ไม่เอาถุงค่ะ)",
-      "sài hɔ̀ɔ khâ (ใส่ห่อค่ะ)"
+      "khɔ̌ɔ nám bplàao khâ (ขอน้ำเปล่าค่ะ)",
+      "khɔ̌ɔ gɛ̂ɛo bplàao khâ (ขอแก้วเปล่าค่ะ)",
+      "mâi sài nám-khɛ̌ng khâ (ไม่ใส่น้ำแข็งค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Customer (Drink)",
@@ -2892,7 +2893,7 @@
     "situationDistractors": [
       "wǎan nɔ́ɔi khâ (หวานน้อยค่ะ)",
       "mâi wǎan khâ (ไม่หวานค่ะ)",
-      "phí-sèet khâ (พิเศษค่ะ)"
+      "wǎan mâak khâ (หวานมากค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Barista",
@@ -2930,9 +2931,9 @@
     "situationPrompt": "You finish your noodles at a night market stall and raise your hand to ask for the bill. What is the most natural everyday phrase to call out?",
     "situationCorrect": "gèp dtang dûai khâ! (เก็บตังค์ด้วยค่ะ!)",
     "situationDistractors": [
-      "ao phí-sèet khâ (เอาพิเศษค่ะ)",
-      "sà-gɛɛn dâi mǎi khá? (สแกนได้ไหมคะ?)",
-      "mâi ao thǔng khâ (ไม่เอาถุงค่ะ)"
+      "sàng nɔ̀i khâ! (สั่งหน่อยค่ะ!)",
+      "khɔ̌ɔ ìik nɯ̀ng khâ! (ขออีกหนึ่งค่ะ!)",
+      "sài hɔ̀ɔ dûai khâ! (ใส่ห่อด้วยค่ะ!)"
     ],
     "situationDialogue": {
       "speaker": "Customer (Check)",
@@ -2970,9 +2971,9 @@
     "situationPrompt": "You pick up a fresh coconut at a market and want to ask the price in everyday casual Thai. What do you ask politely?",
     "situationCorrect": "thâo-rài khá? (เท่าไหร่คะ?)",
     "situationDistractors": [
-      "gèp dtang dûai khâ (เก็บตังค์ด้วยค่ะ)",
-      "mii lɔ̀ɔt mǎi khá? (มีหลอดไหมคะ?)",
-      "dtrong bpai khâ (ตรงไปค่ะ)"
+      "gìi an khá? (กี่อันคะ?)",
+      "an nǎi khá? (อันไหนคะ?)",
+      "mii mǎi khá? (มีไหมคะ?)"
     ],
     "situationDialogue": {
       "speaker": "Customer (Price)",
@@ -3011,8 +3012,8 @@
     "situationCorrect": "sà-gɛɛn dâi mǎi khá? (สแกนได้ไหมคะ?)",
     "situationDistractors": [
       "thâo-rài khá? (เท่าไหร่คะ?)",
-      "gèp dtang dûai khâ (เก็บตังค์ด้วยค่ะ)",
-      "wéep dâi mǎi khá? (เวฟได้ไหมคะ?)"
+      "jàai ngən-sòt dâi mǎi khá? (จ่ายเงินสดได้ไหมคะ?)",
+      "mâi sà-gɛɛn khâ (ไม่สแกนค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Customer (Payment)",
@@ -3050,9 +3051,9 @@
     "situationPrompt": "You're at 7-Eleven buying a water bottle and already have a backpack. The cashier asks 'รับถุงไหมคะ?' (ráp thǔng mǎi khá?). How do you reply naturally in everyday Thai?",
     "situationCorrect": "mâi ao thǔng khâ (ไม่เอาถุงค่ะ)",
     "situationDistractors": [
-      "wéep dâi mǎi khá? (เวฟได้ไหมคะ?)",
-      "mii lɔ̀ɔt mǎi khá? (มีหลอดไหมคะ?)",
-      "sài hɔ̀ɔ khâ (ใส่ห่อค่ะ)"
+      "ao thǔng khâ (เอาถุงค่ะ)",
+      "mâi ao lɔ̀ɔt khâ (ไม่เอาหลอดค่ะ)",
+      "mii thǔng mǎi khá? (มีถุงไหมคะ?)"
     ],
     "situationDialogue": {
       "speaker": "7-Eleven Cashier",
@@ -3095,9 +3096,9 @@
     "situationPrompt": "You bought an iced drink at a small shop but don't see any straws. How do you ask if they have one?",
     "situationCorrect": "mii lɔ̀ɔt mǎi khá? (มีหลอดไหมคะ?)",
     "situationDistractors": [
-      "mâi ao thǔng khâ (ไม่เอาถุงค่ะ)",
-      "khɔ̌ɔ nám-khɛ̌ng bplàao khâ (ขอน้ำแข็งเปล่าค่ะ)",
-      "thâo-rài khá? (เท่าไหร่คะ?)"
+      "mâi ao lɔ̀ɔt khâ (ไม่เอาหลอดค่ะ)",
+      "mii thǔng mǎi khá? (มีถุงไหมคะ?)",
+      "lɔ̀ɔt thâo-rài khá? (หลอดเท่าไหร่คะ?)"
     ],
     "situationDialogue": {
       "speaker": "Customer (Straw)",
@@ -3137,12 +3138,12 @@
         "en": "can you?"
       }
     ],
-    "situationPrompt": "You bought a ham & cheese toastie at 7-Eleven and want them to warm it up in the toaster. What do you ask politely?",
+    "situationPrompt": "You bought a ham & cheese toastie at 7-Eleven and want them to heat it up for you. What do you ask politely?",
     "situationCorrect": "wéep dâi mǎi khá? (เวฟได้ไหมคะ?)",
     "situationDistractors": [
-      "mâi ao thǔng khâ (ไม่เอาถุงค่ะ)",
+      "gin nîi dâi mǎi khá? (กินนี่ได้ไหมคะ?)",
       "sà-gɛɛn dâi mǎi khá? (สแกนได้ไหมคะ?)",
-      "yɛ̂ɛk nám khâ (แยกน้ำค่ะ)"
+      "mâi wéep khâ (ไม่เวฟค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Customer (Microwave)",
@@ -3220,9 +3221,9 @@
     "situationPrompt": "You hop into a Bangkok taxi and want to ensure the trip is charged on the meter. What do you politely tell the driver?",
     "situationCorrect": "bpə̀ət mí-dtə̂ə dûai ná khá (เปิดมิเตอร์ด้วยนะคะ)",
     "situationDistractors": [
-      "gèp dtang dûai khâ (เก็บตังค์ด้วยค่ะ)",
-      "mâi ao thǔng khâ (ไม่เอาถุงค่ะ)",
-      "yɛ̂ɛk nám khâ (แยกน้ำค่ะ)"
+      "bpìt mí-dtə̂ə dûai ná khá (ปิดมิเตอร์ด้วยนะคะ)",
+      "bpə̀ət ɛɛ dûai ná khá (เปิดแอร์ด้วยนะคะ)",
+      "bpə̀ət phleeng dûai ná khá (เปิดเพลงด้วยนะคะ)"
     ],
     "situationDialogue": {
       "speaker": "Passenger",
@@ -3297,7 +3298,7 @@
         "en": "go"
       }
     ],
-    "situationPrompt": "Your taxi driver comes to an intersection and asks which way to go. You want him to proceed straight ahead. What do you say politely?",
+    "situationPrompt": "Your taxi driver comes to an intersection and asks which way to go. You want to keep going straight. What do you say politely?",
     "situationCorrect": "dtrong bpai khâ (ตรงไปค่ะ)",
     "situationDistractors": [
       "líao sáai khâ (เลี้ยวซ้ายค่ะ)",
@@ -3457,7 +3458,7 @@
         "en": "front / ahead"
       }
     ],
-    "situationPrompt": "You want the taxi to stop near the 7-Eleven just a little further ahead. What location phrase do you use politely?",
+    "situationPrompt": "The driver asks where to stop. The place is a little further on, up ahead. What do you say politely?",
     "situationCorrect": "khâang-nâa khâ (ข้างหน้าค่ะ)",
     "situationDistractors": [
       "dtrong níi khâ (ตรงนี้ค่ะ)",
@@ -3479,7 +3480,7 @@
     "thai": "ซอยนี้",
     "spoken": "sɔɔi níi",
     "roman": "sɔɔi níi",
-    "meaning": "Into this alley / side-street (soi)",
+    "meaning": "Into this side street (small road off the main one)",
     "streetShift": "Bangkok geography runs on sois! Point to the alley entrance and tell your driver 'เข้าซอยนี้' (turn into this soi).",
     "unit": 3,
     "theme": "Taxis & Directions",
@@ -3497,12 +3498,12 @@
         "en": "this"
       }
     ],
-    "situationPrompt": "Your hotel is located down a small side street you are passing right now. What do you point to and say politely?",
+    "situationPrompt": "Your hotel is down a small side street you are just reaching. How do you tell the driver to turn into it?",
     "situationCorrect": "khâo sɔɔi níi khâ (เข้าซอยนี้ค่ะ)",
     "situationDistractors": [
-      "dtrong bpai khâ (ตรงไปค่ะ)",
-      "khâang-nâa khâ (ข้างหน้าค่ะ)",
-      "jɔ̀ɔt dtrong níi khâ (จอดตรงนี้ค่ะ)"
+      "khâo sɔɔi nâa khâ (เข้าซอยหน้าค่ะ)",
+      "jɔ̀ɔt dtrong níi khâ (จอดตรงนี้ค่ะ)",
+      "dtrong bpai khâ (ตรงไปค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Passenger",
@@ -3540,9 +3541,9 @@
     "situationPrompt": "You are at your stop and want to say 'I'll get off right here, please'. What phrase expresses this politely in everyday Thai?",
     "situationCorrect": "long dtrong níi khâ (ลงตรงนี้ค่ะ)",
     "situationDistractors": [
-      "dtrong bpai khâ (ตรงไปค่ะ)",
-      "líao khwǎa khâ (เลี้ยวขวาค่ะ)",
-      "rɔɔ bpɛ́p-nɯng khâ (รอแป๊บนึงค่ะ)"
+      "long khâang-nâa khâ (ลงข้างหน้าค่ะ)",
+      "rɔɔ dtrong níi khâ (รอตรงนี้ค่ะ)",
+      "dtrong bpai khâ (ตรงไปค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Passenger",
@@ -3645,9 +3646,9 @@
     "situationPrompt": "A vendor serves you mango sticky rice and asks 'อร่อยไหมคะ?' (à-rɔ̀i mǎi khá?). It is very good. What do you say?",
     "situationCorrect": "à-rɔ̀i mâak khâ (อร่อยมากค่ะ)",
     "situationDistractors": [
+      "mâi à-rɔ̀i khâ (ไม่อร่อยค่ะ)",
       "phèt mâak khâ (เผ็ดมากค่ะ)",
-      "wǎan nɔ́ɔi khâ (หวานน้อยค่ะ)",
-      "mâi ao khâ (ไม่เอาค่ะ)"
+      "à-rɔ̀i mǎi khá? (อร่อยไหมคะ?)"
     ],
     "situationDialogue": {
       "speaker": "Vendor",
@@ -4295,9 +4296,9 @@
     "situationPrompt": "Someone tells you they saw a famous actor at 7-Eleven. What is the most natural reflex exclamation in Thai?",
     "situationCorrect": "jing rə̌ə?! (จริงเหรอ?!)",
     "situationDistractors": [
-      "khɔ̀ɔp-khun khâ (ขอบคุณค่ะ)",
+      "mâi rúu (ไม่รู้)",
       "mâi bpen rai khâ (ไม่เป็นไรค่ะ)",
-      "bpɛ́p-nɯng ná (แป๊บนึงนะ)"
+      "tham-mai? (ทำไม?)"
     ],
     "situationDialogue": {
       "speaker": "You",
@@ -4330,9 +4331,9 @@
     "situationPrompt": "Someone accidentally bumps into you at a crowded BTS station and immediately apologizes. What is the classic Thai response?",
     "situationCorrect": "mâi bpen rai khâ (ไม่เป็นไรค่ะ)",
     "situationDistractors": [
-      "gèp dtang dûai khâ (เก็บตังค์ด้วยค่ะ)",
-      "thâo-rài khá? (เท่าไหร่คะ?)",
-      "jing rə̌ə (จริงเหรอ)"
+      "khɔ̀ɔp-khun khâ (ขอบคุณค่ะ)",
+      "mâi châi khâ (ไม่ใช่ค่ะ)",
+      "mâi rúu khâ (ไม่รู้ค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "You",
@@ -4370,9 +4371,9 @@
     "situationPrompt": "Your friends propose going to an outdoor night market right now. You are 100% on board. What quick casual slang do you say?",
     "situationCorrect": "ao dì! (เอาดิ!)",
     "situationDistractors": [
-      "mâi ao khâ (ไม่เอาค่ะ)",
-      "ngong mâak (งงมาก)",
-      "mâi bpen rai khâ (ไม่เป็นไรค่ะ)"
+      "mâi bpai (ไม่ไป)",
+      "ao ngai dii? (เอาไงดี?)",
+      "mâi khɔ̂i yàak bpai (ไม่ค่อยอยากไป)"
     ],
     "situationDialogue": {
       "speaker": "You",
@@ -4450,9 +4451,9 @@
     "situationPrompt": "You try a legendary mango sticky rice and want to tell your buddy it's 'insanely good' using real street slang. What do you say?",
     "situationCorrect": "khôot dii! (โคตรดี!)",
     "situationDistractors": [
-      "ngong mâak (งงมาก)",
-      "mâi wǎan (ไม่หวาน)",
-      "mâi bpen rai (ไม่เป็นไร)"
+      "mâi khɔ̂i dii (ไม่ค่อยดี)",
+      "ngán-ngán (งั้นๆ)",
+      "mâi à-rɔ̀i (ไม่อร่อย)"
     ],
     "situationDialogue": {
       "speaker": "You",
@@ -4490,9 +4491,9 @@
     "situationPrompt": "A street cook performs a spectacular flaming wok show and serves you a masterpiece. What exclamation of praise do you give?",
     "situationCorrect": "sùt yɔ̂ɔt! (สุดยอด!)",
     "situationDistractors": [
-      "mâi ao thǔng (ไม่เอาถุง)",
-      "ngong mâak (งงมาก)",
-      "gèp dtang (เก็บตังค์)"
+      "mâi khɔ̂i dii (ไม่ค่อยดี)",
+      "ngán-ngán (งั้นๆ)",
+      "ngong mâak (งงมาก)"
     ],
     "situationDialogue": {
       "speaker": "You",
@@ -4802,7 +4803,7 @@
         "en": "a little (softener)"
       }
     ],
-    "situationPrompt": "You are thirsty at a stall and want to ask for some water politely.",
+    "situationPrompt": "You are thirsty at a stall and want some water. How do you ask for it politely?",
     "situationCorrect": "khɔ̌ɔ nám nɔ̀i khâ (ขอน้ำหน่อยค่ะ)",
     "situationDistractors": [
       "mâi ao nám khâ (ไม่เอาน้ำค่ะ)",
@@ -4891,7 +4892,7 @@
     "situationCorrect": "dtɔ̂ng rɔɔ mǎi khá? (ต้องรอไหมคะ?)",
     "situationDistractors": [
       "mâi dtɔ̂ng rɔɔ khâ (ไม่ต้องรอค่ะ)",
-      "rɔɔ gìi khon khá? (รอกี่คนคะ?)",
+      "rɔɔ gìi naa-thii khá? (รอกี่นาทีคะ?)",
       "rɔɔ thîi-nǎi khá? (รอที่ไหนคะ?)"
     ],
     "situationDialogue": {
@@ -5117,7 +5118,7 @@
         "en": "person / people"
       }
     ],
-    "situationPrompt": "You walk into a restaurant with two friends. The host asks 'กี่คนคะ?' (gìi khon khá?). How do you answer?",
+    "situationPrompt": "You walk into a restaurant with two friends. The host asks 'กี่คนคะ?' (gìi khon khá?). How do you answer for the three of you?",
     "situationCorrect": "sǎam khon khâ (สามคนค่ะ)",
     "situationDistractors": [
       "sǎam an khâ (สามอันค่ะ)",
@@ -5290,8 +5291,8 @@
     "situationPrompt": "The 7-Eleven worker says it will close early today. How do you ask what time it closes?",
     "situationCorrect": "bpìt gìi moong khá? (ปิดกี่โมงคะ?)",
     "situationDistractors": [
-      "bpìt thîi-nǎi khá? (ปิดที่ไหนคะ?)",
-      "bpìt gìi khon khá? (ปิดกี่คนคะ?)",
+      "bpə̀ət gìi moong khá? (เปิดกี่โมงคะ?)",
+      "bpìt wan nǎi khá? (ปิดวันไหนคะ?)",
       "bpìt lɛ́ɛo khâ (ปิดแล้วค่ะ)"
     ],
     "situationDialogue": {
@@ -5596,8 +5597,8 @@
     "situationCorrect": "bpai dtɔɔn-níi dâi mǎi khá? (ไปตอนนี้ได้ไหมคะ?)",
     "situationDistractors": [
       "bpai phrûng-níi dâi mǎi khá? (ไปพรุ่งนี้ได้ไหมคะ?)",
-      "bpai mɯ̂a-waan dâi mǎi khá? (ไปเมื่อวานได้ไหมคะ?)",
-      "bpai dtii sɔ̌ɔng dâi mǎi khá? (ไปตีสองได้ไหมคะ?)"
+      "bpai bàai sɔ̌ɔng moong dâi mǎi khá? (ไปบ่ายสองโมงได้ไหมคะ?)",
+      "bpai yen-níi dâi mǎi khá? (ไปเย็นนี้ได้ไหมคะ?)"
     ],
     "situationDialogue": {
       "speaker": "Driver",
@@ -5641,7 +5642,7 @@
     "situationCorrect": "bpai dɯan-nâa (ไปเดือนหน้า)",
     "situationDistractors": [
       "bpai dɯan-níi (ไปเดือนนี้)",
-      "bpai mɯ̂a-waan (ไปเมื่อวาน)",
+      "bpai wan-níi (ไปวันนี้)",
       "bpai phrûng-níi (ไปพรุ่งนี้)"
     ],
     "situationDialogue": {
@@ -5680,9 +5681,9 @@
     "situationPrompt": "The market vendor says 'ตลาดเปิดวันเสาร์ค่ะ' (dtà-làat bpə̀ət wan sǎo khâ). When is the market open?",
     "situationCorrect": "Saturday",
     "situationDistractors": [
-      "Today",
-      "Tomorrow",
-      "Yesterday"
+      "Sunday",
+      "Monday",
+      "Friday"
     ],
     "situationDialogue": {
       "speaker": "Vendor",
@@ -5721,8 +5722,8 @@
     "situationCorrect": "wan aa-thít bpə̀ət mǎi khá? (วันอาทิตย์เปิดไหมคะ?)",
     "situationDistractors": [
       "wan sǎo bpə̀ət mǎi khá? (วันเสาร์เปิดไหมคะ?)",
-      "wan-níi bpə̀ət mǎi khá? (วันนี้เปิดไหมคะ?)",
-      "bpə̀ət gìi moong khá? (เปิดกี่โมงคะ?)"
+      "wan jan bpə̀ət mǎi khá? (วันจันทร์เปิดไหมคะ?)",
+      "wan aa-thít bpìt gìi moong khá? (วันอาทิตย์ปิดกี่โมงคะ?)"
     ],
     "situationDialogue": {
       "speaker": "You",
@@ -5767,7 +5768,7 @@
     "situationDistractors": [
       "Saturday",
       "Sunday",
-      "Today"
+      "Tuesday"
     ],
     "situationDialogue": {
       "speaker": "Vendor",
@@ -5806,8 +5807,8 @@
     "situationCorrect": "Tuesday",
     "situationDistractors": [
       "Monday",
-      "Sunday",
-      "Tomorrow"
+      "Wednesday",
+      "Thursday"
     ],
     "situationDialogue": {
       "speaker": "Vendor",
@@ -5847,7 +5848,7 @@
     "situationDistractors": [
       "Monday",
       "Tuesday",
-      "Sunday"
+      "Thursday"
     ],
     "situationDialogue": {
       "speaker": "Friend",
@@ -5887,7 +5888,7 @@
     "situationDistractors": [
       "Wednesday",
       "Tuesday",
-      "Saturday"
+      "Friday"
     ],
     "situationDialogue": {
       "speaker": "Guide",
@@ -6010,9 +6011,9 @@
     "situationPrompt": "Your friend says she’s going home 'เดือนมกรา' (dɯan má-gà-raa). When?",
     "situationCorrect": "January",
     "situationDistractors": [
-      "This month",
-      "Next month",
-      "Tomorrow"
+      "February",
+      "March",
+      "December"
     ],
     "situationDialogue": {
       "speaker": "Friend",
@@ -6046,8 +6047,8 @@
     "situationCorrect": "February",
     "situationDistractors": [
       "January",
-      "This month",
-      "Next month"
+      "March",
+      "April"
     ],
     "situationDialogue": {
       "speaker": "Friend",
@@ -6082,7 +6083,7 @@
     "situationDistractors": [
       "January",
       "February",
-      "Next month"
+      "April"
     ],
     "situationDialogue": {
       "speaker": "Friend",
@@ -6116,7 +6117,7 @@
     "situationCorrect": "April",
     "situationDistractors": [
       "March",
-      "January",
+      "May",
       "February"
     ],
     "situationDialogue": {
@@ -6152,7 +6153,7 @@
     "situationDistractors": [
       "April",
       "March",
-      "This month"
+      "June"
     ],
     "situationDialogue": {
       "speaker": "Friend",
@@ -6187,7 +6188,7 @@
     "situationDistractors": [
       "May",
       "April",
-      "Next month"
+      "July"
     ],
     "situationDialogue": {
       "speaker": "Friend",
@@ -6222,7 +6223,7 @@
     "situationDistractors": [
       "June",
       "May",
-      "This month"
+      "August"
     ],
     "situationDialogue": {
       "speaker": "Friend",
@@ -6257,7 +6258,7 @@
     "situationDistractors": [
       "July",
       "June",
-      "May"
+      "September"
     ],
     "situationDialogue": {
       "speaker": "Friend",
@@ -6292,7 +6293,7 @@
     "situationDistractors": [
       "August",
       "July",
-      "Next month"
+      "October"
     ],
     "situationDialogue": {
       "speaker": "Friend",
@@ -6327,7 +6328,7 @@
     "situationDistractors": [
       "September",
       "August",
-      "Next month"
+      "November"
     ],
     "situationDialogue": {
       "speaker": "Friend",
@@ -6360,7 +6361,7 @@
     "situationPrompt": "A friend says 'เดือนพฤศจิกาอากาศดี' (dɯan phrɯ́t-sà-jì-gaa aa-gàat dii). Which month has nice weather?",
     "situationCorrect": "November",
     "situationDistractors": [
-      "May",
+      "December",
       "October",
       "September"
     ],
@@ -6432,7 +6433,7 @@
         "en": "when"
       }
     ],
-    "situationPrompt": "You want to ask a friend when they are coming over.",
+    "situationPrompt": "Your friend says they are coming over, but not when. How do you ask when they are coming?",
     "situationCorrect": "maa mɯ̂a-rài? (มาเมื่อไหร่?)",
     "situationDistractors": [
       "maa thîi-nǎi? (มาที่ไหน?)",
@@ -6475,9 +6476,9 @@
     "situationPrompt": "You look around for a 7-Eleven. How do you ask where it is?",
     "situationCorrect": "see-wên yùu thîi-nǎi khá? (เซเว่นอยู่ที่ไหนคะ?)",
     "situationDistractors": [
-      "see-wên thâo-rài khá? (เซเว่นเท่าไหร่คะ?)",
-      "see-wên mii mǎi khá? (เซเว่นมีไหมคะ?)",
-      "bpai see-wên gìi moong khá? (ไปเซเว่นกี่โมงคะ?)"
+      "see-wên glai mǎi khá? (เซเว่นไกลไหมคะ?)",
+      "see-wên bpə̀ət mǎi khá? (เซเว่นเปิดไหมคะ?)",
+      "see-wên bpìt gìi moong khá? (เซเว่นปิดกี่โมงคะ?)"
     ],
     "situationDialogue": {
       "speaker": "You",
@@ -6515,9 +6516,9 @@
     "situationPrompt": "A neighbor waves and asks 'ไปไหนคะ?' (bpai nǎi khá?). You are heading to the market. What do you say?",
     "situationCorrect": "bpai dtà-làat khâ (ไปตลาดค่ะ)",
     "situationDistractors": [
-      "bpai gìi khon khâ (ไปกี่คนค่ะ)",
-      "bpai mâi dâi khâ (ไปไม่ได้ค่ะ)",
-      "châi khâ (ใช่ค่ะ)"
+      "bpai phrûng-níi khâ (ไปพรุ่งนี้ค่ะ)",
+      "mâi bpai khâ (ไม่ไปค่ะ)",
+      "yùu dtà-làat khâ (อยู่ตลาดค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "Neighbor",
@@ -6592,12 +6593,12 @@
         "en": "question word"
       }
     ],
-    "situationPrompt": "You ask a local how to get to the temple and want to know if it's far.",
+    "situationPrompt": "A local tells you how to get to the temple. How do you ask if it is far?",
     "situationCorrect": "glai mǎi khá? (ไกลไหมคะ?)",
     "situationDistractors": [
-      "glai thâo-rài khá? (ไกลเท่าไหร่คะ?)",
+      "bpai yang-ngai khá? (ไปยังไงคะ?)",
       "glâi mâak khâ (ใกล้มากค่ะ)",
-      "mii mǎi khá? (มีไหมคะ?)"
+      "bpə̀ət mǎi khá? (เปิดไหมคะ?)"
     ],
     "situationDialogue": {
       "speaker": "You",
@@ -6640,9 +6641,9 @@
     "situationPrompt": "You need the toilet in a cafe. How do you ask where it is?",
     "situationCorrect": "hɔ̂ng-nám yùu thîi-nǎi khá? (ห้องน้ำอยู่ที่ไหนคะ?)",
     "situationDistractors": [
+      "hɔ̂ng-nám glai mǎi khá? (ห้องน้ำไกลไหมคะ?)",
       "hɔ̂ng-nám thâo-rài khá? (ห้องน้ำเท่าไหร่คะ?)",
-      "hɔ̂ng-nám bpìt lɛ́ɛo khâ (ห้องน้ำปิดแล้วค่ะ)",
-      "hɔ̂ng-nám gìi hɔ̂ng khá? (ห้องน้ำกี่ห้องคะ?)"
+      "hɔ̂ng-nám bpìt lɛ́ɛo khâ (ห้องน้ำปิดแล้วค่ะ)"
     ],
     "situationDialogue": {
       "speaker": "You",
@@ -6725,8 +6726,8 @@
     "situationPrompt": "You want to know if the market is close enough to walk. How do you ask?",
     "situationCorrect": "dəən bpai dâi mǎi khá? (เดินไปได้ไหมคะ?)",
     "situationDistractors": [
-      "dəən bpai gìi khon khá? (เดินไปกี่คนคะ?)",
-      "dəən bpai thîi-nǎi khá? (เดินไปที่ไหนคะ?)",
+      "dəən bpai gìi naa-thii khá? (เดินไปกี่นาทีคะ?)",
+      "nâng rót bpai dâi mǎi khá? (นั่งรถไปได้ไหมคะ?)",
       "mâi dəən khâ (ไม่เดินค่ะ)"
     ],
     "situationDialogue": {
@@ -6842,7 +6843,7 @@
         "en": "who"
       }
     ],
-    "situationPrompt": "Someone knocks on your door. You want to ask who it is.",
+    "situationPrompt": "Someone knocks on your door. How do you ask who it is?",
     "situationCorrect": "khrai khá? (ใครคะ?)",
     "situationDistractors": [
       "à-rai khá? (อะไรคะ?)",
@@ -6882,7 +6883,7 @@
         "en": "who"
       }
     ],
-    "situationPrompt": "You find a phone left on a table and want to ask whose it is.",
+    "situationPrompt": "You find a phone left on a table. How do you ask whose it is?",
     "situationCorrect": "an níi khɔ̌ɔng khrai khá? (อันนี้ของใครคะ?)",
     "situationDistractors": [
       "an níi khrai khá? (อันนี้ใครคะ?)",
@@ -6927,12 +6928,12 @@
         "en": "what"
       }
     ],
-    "situationPrompt": "You want to ask a friend what they are doing right now.",
+    "situationPrompt": "You call a friend. How do you ask what they are doing right now?",
     "situationCorrect": "tham à-rai yùu? (ทำอะไรอยู่?)",
     "situationDistractors": [
-      "tham tham-mai yùu? (ทำทำไมอยู่?)",
-      "bpai thîi-nǎi yùu? (ไปที่ไหนอยู่?)",
-      "khrai tham yùu? (ใครทำอยู่?)"
+      "gin à-rai yùu? (กินอะไรอยู่?)",
+      "bpai nǎi? (ไปไหน?)",
+      "yùu thîi-nǎi? (อยู่ที่ไหน?)"
     ],
     "situationDialogue": {
       "speaker": "You",
@@ -7012,11 +7013,11 @@
         "en": "question word"
       }
     ],
-    "situationPrompt": "You want to ask a friend if they like spicy food.",
+    "situationPrompt": "You are choosing food with a friend. How do you ask if they like spicy food?",
     "situationCorrect": "chɔ̂ɔp phèt mǎi? (ชอบเผ็ดไหม?)",
     "situationDistractors": [
-      "chɔ̂ɔp phèt thîi-nǎi? (ชอบเผ็ดที่ไหน?)",
-      "chɔ̂ɔp phèt gìi khon? (ชอบเผ็ดกี่คน?)",
+      "chɔ̂ɔp gin à-rai? (ชอบกินอะไร?)",
+      "an níi phèt mǎi? (อันนี้เผ็ดไหม?)",
       "mâi chɔ̂ɔp phèt (ไม่ชอบเผ็ด)"
     ],
     "situationDialogue": {
@@ -7060,9 +7061,9 @@
     "situationPrompt": "A friend texts 'อยู่ไหน?' (yùu nǎi?) and you are at home. What do you answer?",
     "situationCorrect": "yùu bâan (อยู่บ้าน)",
     "situationDistractors": [
-      "bpai bâan (ไปบ้าน)",
-      "mâi yùu (ไม่อยู่)",
-      "bâan thâo-rài (บ้านเท่าไหร่)"
+      "glàp bâan (กลับบ้าน)",
+      "mâi yùu bâan (ไม่อยู่บ้าน)",
+      "bpai bâan phɯ̂an (ไปบ้านเพื่อน)"
     ],
     "situationDialogue": {
       "speaker": "Friend",
@@ -7137,7 +7138,7 @@
         "en": "finished"
       }
     ],
-    "situationPrompt": "You want to ask a friend whether they have finished (เสร็จ, sèt) yet.",
+    "situationPrompt": "You are waiting for a friend to finish (เสร็จ, sèt). How do you ask if they are done yet?",
     "situationCorrect": "sèt rɯ̌ɯ-yang? (เสร็จหรือยัง?)",
     "situationDistractors": [
       "sèt mǎi? (เสร็จไหม?)",
@@ -7342,12 +7343,12 @@
         "en": "(softener)"
       }
     ],
-    "situationPrompt": "Your friend comes back from a trip and you want to ask how it was.",
+    "situationPrompt": "Your friend comes back from a trip. How do you ask how it was?",
     "situationCorrect": "bpen yang-ngai bâang? (เป็นยังไงบ้าง?)",
     "situationDistractors": [
-      "bpen khrai bâang? (เป็นใครบ้าง?)",
-      "bpai thîi-nǎi bâang? (ไปที่ไหนบ้าง?)",
-      "gìi khon bâang? (กี่คนบ้าง?)"
+      "bpai gàp khrai? (ไปกับใคร?)",
+      "bpai mɯ̂a-rài? (ไปเมื่อไหร่?)",
+      "glàp mɯ̂a-rài? (กลับเมื่อไหร่?)"
     ],
     "situationDialogue": {
       "speaker": "You",
@@ -7387,7 +7388,7 @@
         "en": "what"
       }
     ],
-    "situationPrompt": "You point at a street snack you don't recognise and want to ask what it is.",
+    "situationPrompt": "You point at a street snack you don't recognise. How do you ask what it is?",
     "situationCorrect": "nîi khɯɯ à-rai khá? (นี่คืออะไรคะ?)",
     "situationDistractors": [
       "nîi khɯɯ khrai khá? (นี่คือใครคะ?)",
@@ -9190,7 +9191,7 @@
     // 'm' / 'f' / null. Only used when a speaker is given (conversations): from the speaker
     // label first, then from the line's own polite particle (khrap = male, kha = female).
     function thaiSpeakerGender(speaker, text) {
-      if (speaker === 'm' || speaker === 'f') return speaker;
+      if (/^(m|f|m2|f2)$/.test(speaker)) return speaker; // m2 / f2 = you, so you never sound like the other person
       if (speaker == null) return null;
       const s = String(speaker);
       if (/\u2642|👨|🧔|👴|ลุง|พ่อ|ผู้ชาย|ต้น|\b(uncle|man|guy|mr|boy|father|dad)\b/i.test(s)) return 'm';
@@ -9201,8 +9202,15 @@
       return null;
     }
 
+    // Who is talking in a conversation: 'A' = the other person, 'B' = you
+    function convoVoice(step, who) {
+      if (who === 'B') return appState.speakAs === 'female' ? 'f2' : 'm2';
+      const label = (step && step.cast && step.cast.speakerA) || '';
+      return /barista|cashier/i.test(label) ? 'f' : (thaiSpeakerGender(label, '') || 'm');
+    }
+
     // Where a clip comes from: a local recorded file when window.AUDIO_MANIFEST lists it
-    // ({ th: { '<hash>': 1 }, 'th-m': {...}, 'th-f': {...}, en: {...} } -> audio/<key>/<hash>.mp3),
+    // ({ 'th-m': { '<hash>': 1 }, 'th-m2': {...}, 'th-f': {...} } -> audio/<key>/<hash>.mp3; see scripts/build_voice_pack.py),
     // otherwise the online voice.
     function resolveClipUrl(lang, text, speaker = null) {
       try {
@@ -9234,10 +9242,10 @@
     }
 
     // Start downloading a clip now so it is ready the moment it's needed
-    function prefetchTts(lang, text) {
+    function prefetchTts(lang, text, speaker = null) {
       if (!text || navigator.onLine === false || appState.muted || Date.now() < remoteVoiceDownUntil) return;
       try {
-        const url = resolveClipUrl(lang, splitTtsText(text)[0]);
+        const url = resolveClipUrl(lang, splitTtsText(text)[0], speaker);
         if (ttsClipCache.has(url)) return;
         ttsClipCache.set(url, true);
         while (ttsClipCache.size > TTS_CACHE_MAX) ttsClipCache.delete(ttsClipCache.keys().next().value);
@@ -9365,7 +9373,7 @@
     function pickThaiVoiceFor(gender) {
       const base = thaiVoice || pickPreferredVoice(['th']);
       if (!gender || !('speechSynthesis' in window)) return base;
-      const re = gender === 'm' ? MALE_VOICE_RE : FEMALE_VOICE_RE;
+      const re = gender[0] === 'm' ? MALE_VOICE_RE : FEMALE_VOICE_RE;
       const th = (window.speechSynthesis.getVoices() || []).filter(v => (v.lang || '').toLowerCase().startsWith('th'));
       return th.find(v => re.test(v.name)) || base;
     }
@@ -9880,7 +9888,9 @@
         try {
           window.speechSynthesis.cancel();
           const utter = new SpeechSynthesisUtterance(clean);
-          applyVoice(utter, pickThaiVoiceFor(thaiSpeakerGender(speaker, clean)), 'th-TH');
+          const who = thaiSpeakerGender(speaker, clean);
+          applyVoice(utter, pickThaiVoiceFor(who), 'th-TH');
+          utter.pitch = { m: 0.7, m2: 0.95, f: 1.15, f2: 1 }[who] || 1; // most phones have one Thai voice: pitch tells people apart
           utter.rate = rate || appState.audioSpeed || 1.0;
           let called = false;
           const done = () => { if (called) return; called = true; if (onDone) onDone(); };
@@ -10673,7 +10683,7 @@
      * so Smart Practice doesn't repeat the exact same static scenario card every time.
      */
     function createStreetVariedDrillStep(targetItem, pastItems = [], mode = 'situation') {
-      if (mode === 'situation' || !targetItem) {
+      if (mode === 'situation' || !targetItem || !streetPlainMeaning(targetItem)) {
         return createStreetListeningDrillStep(targetItem, pastItems);
       }
 
@@ -10685,10 +10695,7 @@
         ...(pastItems || []).filter(p => p.id !== targetItem.id && p.meaning !== targetItem.meaning),
         ...allDb.filter(s => s.id !== targetItem.id && s.meaning !== targetItem.meaning && !(pastItems || []).some(p => p.id === s.id))
       ];
-      // Prefer same-theme distractors first, then shuffle for variety
-      const sameTheme = shuffleArr(candidatePool.filter(c => c.theme === targetItem.theme || c.unit === targetItem.unit));
-      const otherTheme = shuffleArr(candidatePool.filter(c => c.theme !== targetItem.theme && c.unit !== targetItem.unit));
-      const distractors = [...sameTheme, ...otherTheme].slice(0, distractorCount);
+      const distractors = rankCloseStreetItems(targetItem, candidatePool.filter(c => streetPlainMeaning(c) && streetPlainMeaning(c) !== streetPlainMeaning(targetItem))).slice(0, distractorCount);
 
       if (distractors.length < distractorCount) {
         return createStreetListeningDrillStep(targetItem, pastItems);
@@ -10707,8 +10714,8 @@
           }
         };
         const options = shuffleArr([
-          { id: targetItem.id, text: targetItem.meaning, isCorrect: true },
-          ...distractors.map((d, idx) => ({ id: `dist_${targetItem.id}_${idx}`, text: d.meaning, isCorrect: false }))
+          { id: targetItem.id, text: streetPlainMeaning(targetItem), isCorrect: true },
+          ...distractors.map((d, idx) => ({ id: `dist_${targetItem.id}_${idx}`, text: streetPlainMeaning(d), isCorrect: false }))
         ]);
 
         return {
@@ -10721,7 +10728,7 @@
         };
       }
 
-      if (mode === 'meaning_to_thai' || (mode === 'street_shift' && targetItem.streetShift)) {
+      if (mode === 'meaning_to_thai') {
         const correctLabel = `${targetItem.spoken || targetItem.roman} (${targetItem.thai})`;
         const options = shuffleArr([
           { id: targetItem.id, text: correctLabel, isCorrect: true },
@@ -10732,9 +10739,7 @@
           }))
         ]);
 
-        const promptText = mode === 'street_shift'
-          ? `Street Clue: ${targetItem.streetShift} Which phrase matches this?`
-          : `How do you naturally say "${targetItem.meaning}" in everyday Street Thai?`;
+        const promptText = `How do you say "${streetPlainMeaning(targetItem)}" in everyday Thai?`;
 
         // Strip incoming dialogue so the audio/hint box doesn't spoil the target Thai phrase
         const clonedTarget = { ...targetItem, situationDialogue: null };
@@ -10802,7 +10807,7 @@
         const pastLearned = [...recentPool, ...earlierPool].map(p => p.item);
 
         // Rotate across varied question angles so sessions aren't identical scenario cards
-        const baseModes = ['listen_to_meaning', 'meaning_to_thai', 'street_shift', 'situation'];
+        const baseModes = ['listen_to_meaning', 'meaning_to_thai', 'situation']; // (the "Street Clue" card quoted its own answer)
         const rawDrills = picked.map(({ item, node }, idx) => {
           const mode = baseModes[(idx + Math.floor(Math.random() * baseModes.length)) % baseModes.length];
           const drill = (isStreetBuildable(item) && idx % 2 === 0)
@@ -10929,13 +10934,206 @@
     }
 
     // -----------------------------------------------------------------------
+    // Plain-English prompts: what a question shows. No Thai, no grammar notes, no half-Thai words,
+    // so the question never gives the answer away. An empty value = a particle that has no
+    // one-line translation: it is only asked through its situation card.
+    // -----------------------------------------------------------------------
+    const STREET_PLAIN = {
+      ST_lek: "Thin rice noodles",
+      ST_yaak_nam: "Broth on the side",
+      ST_mhii_haeng: "Dry egg noodles, extra portion",
+      ST_mai_chin_mai_ngok: "No meatballs, no bean sprouts",
+      ST_noodle_shorthand: "Thin noodles in soup, no meatballs, no bean sprouts",
+      ST_phet_noi: "A little spicy (mild)",
+      ST_mai_sai_phrik: "Don't put chili in",
+      ST_mai_sai_phakchii: "Don't put coriander in",
+      ST_mai_sai_phongchurot: "Don't put MSG in",
+      ST_kin_nii_hor: "Eat here or wrap it to go?",
+      ST_sai_hor: "Wrap it to go",
+      ST_phiseet: "Extra portion (bigger)",
+      ST_waan_noi: "Less sweet",
+      ST_mai_waan: "Not sweet",
+      ST_nam_kheng_plao: "Plain ice (just a cup of ice)",
+      ST_waan_pokati: "Normal sweetness",
+      ST_gep_dtang: "The bill, please",
+      ST_thao_rai: "How much is it?",
+      ST_scan_dai_mai: "Can I pay by scanning?",
+      ST_mai_ao_thung: "I don't want a bag",
+      ST_mii_hlort: "Do you have a straw?",
+      ST_wen_dai_mai: "Can you microwave it?",
+      ST_phii_driver: "Excuse me (to someone older than you)",
+      ST_poet_meter: "Turn on the meter",
+      ST_nong_staff: "Excuse me (to someone younger, like a waiter)",
+      ST_trong_bpai: "Go straight",
+      ST_liao_sai: "Turn left",
+      ST_liao_kwaa: "Turn right",
+      ST_yut_trong_nii: "Stop the car right here",
+      ST_khaang_naa: "Up ahead",
+      ST_soi_nii: "This side street",
+      ST_song_thii_nii: "I'll get off here",
+      ST_arai: "What?",
+      ST_khrap: "",
+      ST_aroi_aloi: "Delicious",
+      ST_reu_plao: "…or not? (casual)",
+      ST_yang_nii: "Like this (casual)",
+      ST_yang_nan: "In that case… (casual)",
+      ST_baep_nueng: "One second!",
+      ST_tham_mai: "Why?",
+      ST_chai_pa: "…right? (casual)",
+      ST_nia: "",
+      ST_nor: "",
+      ST_a: "",
+      ST_loei: "",
+      ST_roe: "",
+      ST_si: "",
+      ST_na: "",
+      ST_la: "",
+      ST_rao: "I / me (casual, between friends)",
+      ST_khao: "He / she (casual)",
+      ST_dtua_eeng: "Yourself / myself (also \"babe\")",
+      ST_jing_roe: "Really?",
+      ST_mai_pen_rai: "No worries",
+      ST_ao_di: "Sure, let's do it! (slang)",
+      ST_ngong_maak: "So confused",
+      ST_khoot_dii: "Insanely good (slang)",
+      ST_sut_yoot: "Awesome!",
+      ST_chill_chill: "Relaxed, no stress (slang)",
+      ST_ao_ngai_dii: "What should we do?",
+      ST_chai: "Yes, that's right",
+      ST_mai_chai: "No, that's not it",
+      ST_mai_ao: "I don't want it",
+      ST_mii_mai_mii: "Have / don't have",
+      ST_yaak_gin: "I want to eat",
+      ST_khoo_noi: "Could I have some…, please?",
+      ST_dai_mai_pattern: "Can I…?",
+      ST_dtong_roo: "Do I have to wait?",
+      ST_song_gaeo: "Two iced teas",
+      ST_jaan_chaam: "Plate / bowl",
+      ST_an_nii_nan: "This one / that one",
+      ST_gii_moong: "What time does it close?",
+      ST_time_day: "2 pm",
+      ST_time_night: "8 pm",
+      ST_time_after_midnight: "2 am",
+      ST_book_tomorrow: "Tomorrow morning at 6",
+      ST_muea_rai: "When are you coming?",
+      ST_yuu_thii_nai: "Where is it?",
+      ST_bpai_nai: "Where are you going?",
+      ST_klai_mai: "Is it far?",
+      ST_khaang_dtrong_khaam: "Next to / opposite",
+      ST_phom_chan: "I (a man says… / a woman says…)",
+      ST_khun_khao: "You (polite) / he, she",
+      ST_khong_khrai: "Whose is it?",
+      ST_tham_arai: "What are you doing?",
+      ST_yuu: "I'm at home",
+      ST_laeo_done: "I already ate",
+      ST_rue_yang: "…yet?",
+      ST_yang_mai: "Not yet",
+      ST_gam_lang: "I'm on my way",
+      ST_ja_future: "I will go",
+      ST_yang_ngai_how: "How do you eat it?",
+      ST_bpen_yang_ngai: "How is it? / How was it?",
+      ST_khue_arai: "What is this?",
+      ST_mak_nit_noi: "Very / a little",
+      ST_gaen_bpai: "Too expensive",
+      ST_mai_khoi: "Not very…"
+    };
+    function streetPlainMeaning(item) {
+      if (!item) return '';
+      if (!item.isSwap && Object.prototype.hasOwnProperty.call(STREET_PLAIN, item.id)) return STREET_PLAIN[item.id];
+      return String(item.meaning || '');
+    }
+
+    // Wrong answers that make you think: words of the same kind (another day, another number, another
+    // question word), not a random word from a different topic.
+    const STREET_WORD_FAMILIES = [
+      'เสาร์ อาทิตย์ จันทร์ อังคาร พุธ พฤหัส ศุกร์',
+      'มกรา กุมภา มีนา เมษา พฤษภา มิถุนา กรกฎา สิงหา กันยา ตุลา พฤศจิกา ธันวา',
+      'หนึ่ง สอง สาม สี่ ห้า หก เจ็ด แปด เก้า สิบ',
+      'ยี่สิบ สามสิบ ห้าสิบ ร้อย',
+      'โมง ทุ่ม ตี',
+      'เช้า บ่าย เย็น',
+      'วันนี้ พรุ่งนี้ เมื่อวาน เดือนนี้ เดือนหน้า',
+      'แก้ว ชาม จาน คน อัน วัน',
+      'พริก ผักชี ผงชูรส น้ำแข็ง',
+      'ถุง หลอด น้ำแข็ง แก้ว ห้องน้ำ',
+      'เผ็ด หวาน อร่อย แพง ไกล',
+      'น้อย มาก ปกติ พิเศษ เกินไป',
+      'ไม่ ไม่ใส่ ไม่เอา ไม่มี ไม่ค่อย ยัง',
+      'ไม่ชิ้น ไม่งอก ไม่ใส่',
+      'อะไร ใคร ที่ไหน เมื่อไหร่ ทำไม เท่าไหร่ ยังไง',
+      'กี่โมง เมื่อไหร่ เท่าไหร่ ที่ไหน',
+      'ไหม ได้ไหม หรือยัง',
+      'กิน ไป มา ทำ รอ เดิน รู้ ชอบ',
+      'อยาก ต้อง จะ กำลัง ขอ',
+      'จอด ลง เลี้ยว เดิน เปิด',
+      'ซ้าย ขวา ตรง หน้า',
+      'ตรงนี้ บ้าน ซอย ห้องน้ำ',
+      'ข้าง ซอย ตรง',
+      'นี้ นั้น ไหน',
+      'เปิด ปิด เสร็จ มา ไป',
+      'คุณ เขา ผม ใคร',
+      'พี่ น้อง คุณ',
+      'น้ำ ชาเย็น น้ำแข็ง',
+      'เล็ก บะหมี่ ชาเย็น',
+      'แห้ง น้ำ พิเศษ',
+      'ใส่ห่อ กินนี่',
+      'เก็บ สแกน เวฟ จอด',
+      'มิเตอร์ ตังค์ ถุง',
+      'แล้ว ยัง หรือยัง',
+      'อยู่ มี คือ ไป',
+      'ใส่ เอา มี ขอ',
+      'ดี จริง งง อร่อย',
+      'เลย เหรอ เนาะ ล่ะ',
+      'ของ อยู่ คือ',
+      'เท่า กี่ แพง',
+      'ไหร่ ไหม ไหน'
+    ].map(l => l.split(' '));
+    // Words that would also be right in each other's place: never offered against each other
+    const STREET_WORD_CLASHES = [
+      'ที่ไหน ไหน อยู่ที่ไหน',
+      'เขา เค้า',
+      'ผม ฉัน เรา',
+      'ดิ สิ',
+      'มาก โคตร',
+      'ตอนนี้ เดี๋ยวนี้',
+      'ยังไง ไง เป็นยังไง',
+      'คะ ครับ',
+      'หนึ่ง นึง',
+      'นี้ นี่',
+      'อะ ป่ะ',
+      'ไหม ป่าว ป่ะ',
+      'เมื่อไหร่ กี่โมง',
+      'น้อย นิดหน่อย',
+      'เท่า ไหร่ เท่าไหร่',
+      'ข้าง หน้า ตรงนี้',
+      'ใส่ ห่อ ใส่ห่อ',
+      'กิน กินนี่',
+      'ไม่ ยัง',
+      'ไม่ใส่ ไม่เอา ไม่มี',
+      'ทำ อยู่',
+      'เอา ขอ',
+      'คุณ พี่',
+      'คุณ น้อง',
+      'ต้อง ไม่เอา ไม่ใส่',
+      'เปล่า แก้ว'
+    ].map(l => l.split(' '));
+    // Closest first: same kind (Days, Months...), same theme, same unit, then the rest; shuffled inside each group
+    function rankCloseStreetItems(target, list) {
+      const kind = it => String((it && it.category) || '').split(':')[0].trim();
+      const score = it => (kind(it) && kind(it) === kind(target) ? 0 : it.theme && it.theme === target.theme ? 1 : it.unit === target.unit ? 2 : 3);
+      const groups = [[], [], [], []];
+      (list || []).forEach(it => { if (it) groups[score(it)].push(it); });
+      return groups.flatMap(g => shuffleArr(g));
+    }
+
+    // -----------------------------------------------------------------------
     // PRODUCTION: "Build it" cards. You see the meaning, and assemble the Thai phrase
     // from word tiles (no Thai shown, no audio until you answer).
     // -----------------------------------------------------------------------
     function streetBuildWords(item) {
       if (!item || !Array.isArray(item.words)) return null;
       const ws = item.words.filter(w => w && w.th);
-      if (ws.length < 2) return null;
+      if (ws.length < 2 || /[\/…]/.test(item.thai || '')) return null; // pairs and open patterns are not one phrase
       const squash = t => String(t || '').replace(/[\s\/!?.,…]/g, '');
       if (squash(ws.map(w => w.th).join('')) !== squash(item.thai)) return null; // lists / paraphrases are not buildable
       return ws;
@@ -10958,22 +11156,56 @@
       }
       return a;
     }
+    // Other word orders that are just as right, so they are never marked wrong
+    function streetWordOrderVariants(words) {
+      const out = [];
+      const dayWords = ['วันนี้', 'พรุ่งนี้', 'เดือนนี้', 'เดือนหน้า'];
+      const n = words.length;
+      if (words.join(' ') === 'ไม่ชิ้น ไม่งอก') out.push(['ไม่งอก', 'ไม่ชิ้น']);
+      // พรุ่งนี้จะไป = จะไปพรุ่งนี้, วันนี้สองทุ่ม = สองทุ่มวันนี้
+      if (n >= 3 && dayWords.includes(words[0]) && words.some(w => ['ไป', 'โมง', 'ทุ่ม'].includes(w))) out.push([...words.slice(1), words[0]]);
+      if (n >= 3 && dayWords.includes(words[n - 1])) out.push([words[n - 1], ...words.slice(0, -1)]);
+      // เช้าหกโมง = หกโมงเช้า
+      const m = words.indexOf('เช้า');
+      if (m >= 0 && words[m + 2] === 'โมง') out.push([...words.slice(0, m), words[m + 1], 'โมง', 'เช้า', ...words.slice(m + 3)]);
+      // เลี้ยวซ้ายข้างหน้า = ข้างหน้าเลี้ยวซ้าย
+      if (n >= 3 && words[n - 2] === 'ข้าง' && words[n - 1] === 'หน้า' && ['เลี้ยว', 'จอด', 'ลง'].includes(words[0])) out.push(['ข้าง', 'หน้า', ...words.slice(0, -2)]);
+      return out.map(w => w.join(''));
+    }
     function createStreetBuildStep(item, pastItems = []) {
       const ws = streetBuildWords(item) || [];
       const targetTiles = ws.map((w, i) => ({ uid: `w${i}`, th: w.th, ro: w.ro || '', en: w.en || '' }));
       const have = new Set(ws.map(w => w.th));
-      const decoyPool = [];
+      const whole = ws.map(w => w.th).join('');
+      const clashes = new Set(STREET_WORD_CLASHES.filter(c => c.some(w => have.has(w))).flat());
+      const usable = th => th !== 'ครับ' && !have.has(th) && !clashes.has(th) && !whole.includes(th);
+      const known = new Set((pastItems || []).flatMap(p => ((p && p.words) || []).map(w => w.th)));
+      const idx = streetSwapWordIndex();
+      const unitOf = th => Math.min(...[...idx.get(th).ids].map(id => (STREET_DB.find(i => i.id === id) || {}).unit || 99));
+      // 1. Same kind of word as one in the phrase: ones you know first, then ones from this unit or the next
+      const near = [];
+      const families = ws.map(w => shuffleLocal([...new Set(STREET_WORD_FAMILIES.filter(f => f.includes(w.th) && !(w.th === 'วัน' && !have.has('กี่'))).flat())]
+        .filter(th => idx.has(th) && usable(th))));
+      const takeNear = ok => {
+        const queues = families.map(f => f.filter(ok));
+        while (queues.some(q => q.length)) queues.forEach(q => { const th = q.shift(); if (th && !near.includes(th)) near.push(th); });
+      };
+      takeNear(th => known.has(th));
+      takeNear(th => !known.has(th) && unitOf(th) <= (item.unit || 1) + 1);
+      // 2. Only if there are not enough of those: other words from the closest cards
       const pool = (pastItems && pastItems.length ? pastItems : STREET_DB).filter(p => p && p.id !== item.id && (p.unit || 1) <= (item.unit || 99));
-      shuffleLocal(pool).forEach(p => (p.words || []).forEach(w => {
-        if (w && w.th && w.ro && !have.has(w.th) && !decoyPool.some(d => d.th === w.th)) decoyPool.push(w);
+      rankCloseStreetItems(item, pool).forEach(p => (p.words || []).forEach(w => {
+        if (w && w.th && w.ro && usable(w.th) && !near.includes(w.th)) near.push(w.th);
       }));
-      const nDecoys = Math.min(decoyPool.length, getEffectiveCourseLevel() >= 3 ? 3 : 2);
-      const decoys = decoyPool.slice(0, nDecoys).map((w, i) => ({ uid: `d${i}`, th: w.th, ro: w.ro || '', en: w.en || '' }));
+      const lvl = getEffectiveCourseLevel();
+      const nDecoys = lvl === 1 ? 2 : (lvl === 3 && appState.levelOverdrive ? 4 : 3);
+      const decoys = near.filter(th => idx.has(th)).slice(0, nDecoys).map((th, i) => ({ uid: `d${i}`, th, ro: idx.get(th).ro, en: idx.get(th).en }));
       return {
         type: 'street_build_phrase',
         itemId: item.id,
         target: item,
-        expected: targetTiles.map(t => t.th).join(''),
+        expected: whole,
+        altExpected: streetWordOrderVariants(ws.map(w => w.th)),
         bankTiles: shuffleLocal([...targetTiles, ...decoys])
       };
     }
@@ -11007,7 +11239,7 @@
       ['ST_khoo_noi', 'ขอ หลอด หน่อย', 'Could I have a straw, please?'],
       ['ST_khoo_noi', 'ขอ น้ำแข็ง หน่อย', 'Could I have some ice, please?'],
       ['ST_khoo_noi', 'ขอ พริก หน่อย', 'Could I have some chili, please?'],
-      ['ST_scan_dai_mai', 'จอด ตรงนี้ ได้ไหม', 'Can you pull over right here?'],
+      ['ST_scan_dai_mai', 'จอด ตรงนี้ ได้ไหม', 'Can you stop the car right here?'],
       ['ST_scan_dai_mai', 'ลง ตรงนี้ ได้ไหม', 'Can I get off here?'],
       ['ST_scan_dai_mai', 'ใส่ห่อ ได้ไหม', 'Can you wrap it to go?'],
       ['ST_scan_dai_mai', 'กินนี่ ได้ไหม', 'Can I eat here?'],
@@ -11036,27 +11268,27 @@
       ['ST_time_day', 'บ่าย สาม โมง', '3 pm'],
       ['ST_book_tomorrow', 'พรุ่งนี้ บ่าย สอง โมง', 'Tomorrow at 2 pm'],
       ['ST_book_tomorrow', 'วันนี้ สอง ทุ่ม', 'Today at 8 pm'],
-      ['ST_liao_kwaa', 'เลี้ยว ขวา ซอย นี้', 'Turn right into this soi'],
+      ['ST_liao_kwaa', 'เลี้ยว ขวา ซอย นี้', 'Turn right into this side street'],
       ['ST_liao_sai', 'เลี้ยว ซ้าย ข้าง หน้า', 'Turn left up ahead'],
-      ['ST_yut_trong_nii', 'จอด ข้าง หน้า', 'Pull over up ahead'],
-      ['ST_yut_trong_nii', 'จอด ซอย นี้', 'Stop in this soi'],
+      ['ST_yut_trong_nii', 'จอด ข้าง หน้า', 'Stop the car up ahead'],
+      ['ST_yut_trong_nii', 'จอด ซอย นี้', 'Stop the car in this side street'],
       ['ST_song_thii_nii', 'ลง ข้าง หน้า', 'I\'ll get off up ahead'],
-      ['ST_song_thii_nii', 'ลง ซอย นี้', 'I\'ll get off at this soi'],
+      ['ST_song_thii_nii', 'ลง ซอย นี้', 'I\'ll get off at this side street'],
       ['ST_yuu_thii_nai', 'บ้าน อยู่ ที่ไหน', 'Where is your home?'],
       ['ST_yuu_thii_nai', 'คุณ อยู่ ที่ไหน', 'Where are you?'],
       ['ST_yuu_thii_nai', 'เขา อยู่ ที่ไหน', 'Where is he / she?'],
       ['ST_bpai_nai', 'พรุ่งนี้ ไป ไหน', 'Where are you going tomorrow?'],
-      ['ST_bpai_nai', 'จะ ไป ไหน', 'Where are you going to go?'],
+      ['ST_bpai_nai', 'จะ ไป ไหน', 'Where will you go?'],
       ['ST_klai_mai', 'เผ็ด ไหม', 'Is it spicy?'],
       ['ST_klai_mai', 'อร่อย ไหม', 'Is it tasty?'],
       ['ST_klai_mai', 'แพง ไหม', 'Is it expensive?'],
       ['ST_klai_mai', 'ไป ไหม', 'Are you going?'],
       ['ST_klai_mai', 'มา ไหม', 'Are you coming?'],
-      ['ST_klai_mai', 'ไม่ ไกล', 'Not far (the "no" answer to ไกลไหม)'],
-      ['ST_klai_mai', 'ไม่ ไป', 'Not going (the "no" answer to ไปไหม)'],
-      ['ST_klai_mai', 'ไม่ มา', 'Not coming (the "no" answer to มาไหม)'],
-      ['ST_klai_mai', 'ไม่ แพง', 'Not expensive (the "no" answer to แพงไหม)'],
-      ['ST_chop', 'ไม่ ชอบ', 'I don\'t like it (the "no" answer to ชอบไหม)'],
+      ['ST_klai_mai', 'ไม่ ไกล', 'Is it far? Answer: no'],
+      ['ST_klai_mai', 'ไม่ ไป', 'Are you going? Answer: no'],
+      ['ST_klai_mai', 'ไม่ มา', 'Are you coming? Answer: no'],
+      ['ST_klai_mai', 'ไม่ แพง', 'Is it expensive? Answer: no'],
+      ['ST_chop', 'ไม่ ชอบ', 'Do you like it? Answer: no'],
       ['ST_chop', 'ชอบ มาก', 'I like it a lot'],
       ['ST_chop', 'ชอบ กิน เผ็ด', 'I like eating spicy food'],
       ['ST_chop', 'ชอบ อัน นี้', 'I like this one'],
@@ -11067,7 +11299,7 @@
       ['ST_an_nii_nan', 'อัน นั้น แพง', 'That one is expensive'],
       ['ST_laeo_done', 'ไป แล้ว', 'Already gone'],
       ['ST_laeo_done', 'มา แล้ว', 'I\'m here (already arrived)'],
-      ['ST_laeo_done', 'เสร็จ แล้ว', 'Finished'],
+      ['ST_laeo_done', 'เสร็จ แล้ว', 'Finished already'],
       ['ST_laeo_done', 'รู้ แล้ว', 'I already know'],
       ['ST_laeo_done', 'ปิด แล้ว', 'Already closed'],
       ['ST_yang_mai', 'ยัง ไม่ ไป', 'Not going yet'],
@@ -11079,7 +11311,7 @@
       ['ST_gam_lang', 'กำลัง มา', 'I\'m coming (on my way to you)'],
       ['ST_gam_lang', 'กำลัง ทำ', 'I\'m doing it (right now)'],
       ['ST_ja_future', 'จะ มา', 'I will come'],
-      ['ST_ja_future', 'จะ กิน', 'I\'m going to eat'],
+      ['ST_ja_future', 'จะ กิน', 'I will eat'],
       ['ST_ja_future', 'พรุ่งนี้ จะ ไป', 'I\'ll go tomorrow'],
       ['ST_ja_future', 'เดือนหน้า จะ ไป', 'I\'ll go next month'],
       ['ST_yang_ngai_how', 'ไป ยังไง', 'How do I get there?'],
@@ -11105,7 +11337,7 @@
       ['ST_yuu', 'ไม่ อยู่ บ้าน', 'Not at home'],
       ['ST_yuu', 'อยู่ ตรงนี้', 'I\'m right here'],
       ['ST_yuu', 'อยู่ ข้าง หน้า', 'It\'s up ahead'],
-      ['ST_yuu', 'อยู่ ซอย นี้', 'It\'s in this soi'],
+      ['ST_yuu', 'อยู่ ซอย นี้', 'It\'s in this side street'],
       ['ST_khong_khrai', 'ของ เขา', 'It\'s his / hers'],
       ['ST_khong_khrai', 'ของ คุณ', 'It\'s yours'],
     ];
@@ -11238,7 +11470,7 @@
       if (!activeSession.selectedTiles.length) return;
       activeSession.stepAnswered = true;
       const built = activeSession.selectedTiles.map(t => t.th).join('');
-      const isRight = built === step.expected;
+      const isRight = built === step.expected || (step.altExpected || []).includes(built);
       const elapsed = Date.now() - activeSession.stepStartTime;
       recordItemAttempt(step.target.id, isRight, elapsed, 'produce');
       if (isRight) activeSession.correctCount += 1;
@@ -11743,16 +11975,26 @@
         };
 
         (targetItem.situationDistractors || []).forEach(dt => addDistractorEntry(dt, null));
+        // Extra options must look like the right one: Thai against Thai, a day against days. An English
+        // answer only gets extras for days and months (4 good options beat 5 with an obvious odd one).
+        const kindOf = it => String(it.category || '').split(':')[0].trim();
+        const thaiAnswer = /[\u0e00-\u0e7f]/.test(targetItem.situationCorrect);
+        const extraText = it => (thaiAnswer
+          ? (/[\u0e00-\u0e7f]/.test(it.situationCorrect || '') ? it.situationCorrect : `${it.spoken || it.roman} (${it.thai || ''})`)
+          : streetPlainMeaning(it));
+        const extraFits = it => thaiAnswer
+          ? !/[\/…]/.test(it.thai || '')
+          : /^(Days|Months)$/.test(kindOf(targetItem)) && kindOf(it) === kindOf(targetItem) && !/[\/?]/.test(streetPlainMeaning(it));
 
         // If extra distractors are needed for higher course levels (e.g. Overdrive 5 options total),
         // pull candidates from past items without overwriting tailored lesson distractors
         if (distractorEntries.length < distractorCount && pastItems && pastItems.length > 0) {
           const pastCandidates = pastItems.filter(p => p.id !== targetItem.id && p.meaning !== targetItem.meaning);
           if (pastCandidates.length > 0) {
-            const pastToUse = shuffleArr(pastCandidates);
+            const pastToUse = rankCloseStreetItems(targetItem, pastCandidates).filter(extraFits);
             pastToUse.forEach(pItem => {
               if (distractorEntries.length < distractorCount) {
-                const candText = pItem.situationCorrect ? pItem.situationCorrect : `${pItem.spoken || pItem.roman} (${pItem.thai || ''})`;
+                const candText = extraText(pItem);
                 addDistractorEntry(candText, pItem);
               }
             });
@@ -11761,14 +12003,11 @@
 
         // If Overdrive (5 options total = 4 distractors), pull extra close distractor(s) from same theme/unit first
         if (distractorEntries.length < distractorCount && typeof STREET_DB !== 'undefined') {
-          const sameThemePool = shuffleArr(STREET_DB
-            .filter(s => s.id !== targetItem.id && (s.theme === targetItem.theme || s.unit === targetItem.unit)));
-          const otherPool = shuffleArr(STREET_DB
-            .filter(s => s.id !== targetItem.id && s.theme !== targetItem.theme && s.unit !== targetItem.unit));
-          for (const extraCand of [...sameThemePool, ...otherPool]) {
+          const closePool = rankCloseStreetItems(targetItem, STREET_DB.filter(s => s.id !== targetItem.id && s.meaning !== targetItem.meaning)).filter(extraFits);
+          for (const extraCand of closePool) {
             if (distractorEntries.length >= distractorCount) break;
             if (distractorEntries.some(e => e.rawText.includes(extraCand.spoken || ''))) continue;
-            const candText = extraCand.situationCorrect || `${extraCand.spoken || extraCand.roman} (${extraCand.thai || ''})`;
+            const candText = extraText(extraCand);
             addDistractorEntry(candText, extraCand);
           }
         }
@@ -11813,7 +12052,7 @@
       }
       let fallbackValidCount = 1;
       const distractors = [];
-      for (const s of shuffleArr(distractorCandidates)) {
+      for (const s of rankCloseStreetItems(targetItem, distractorCandidates)) {
         if (distractors.length >= distractorCount) break;
         const compatItem = matchCompatibleStreetDrillItem(targetItem.id, s);
         if (compatItem && fallbackValidCount >= 2) continue;
@@ -13476,7 +13715,7 @@
             <div class="text-center space-y-1.5">
               <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">${escapeHtml(step.reviewBadge || '🧱 Build it • say it in Thai')}</span>
               <div class="text-xs text-slate-400">How do you say</div>
-              <h3 class="text-xl font-semibold text-white">${escapeHtml(item.meaning || '')}</h3>
+              <h3 class="text-xl font-semibold text-white">${escapeHtml(streetPlainMeaning(item) || item.meaning || '')}</h3>
             </div>
             <div id="sbuild-tray" class="min-h-[4rem] bg-[#0e0f12] border-2 border-dashed border-[#2b303e] rounded-2xl p-3 flex flex-wrap items-center justify-center gap-2">
               <span class="text-xs text-slate-500">Tap the words below in order…</span>
@@ -14306,6 +14545,11 @@
     // =====================================================================
     const THAI_CONVO_GLOSSARY = {
       // --- Words used in the conversation scenes (tap-to-translate) ---
+      'พระจันทร์': ['phrá-jan', 'the moon'], 'เต็มดวง': ['dtem duang', 'full (moon)'],
+      // --- Words used in the conversation scenes (tap-to-translate) ---
+      'เลิก': ['lə̂ək', 'finish / stop'], 'เปรี้ยว': ['bprîao', 'sour'], 'แซม': ['sɛɛm', 'Sam (name)'], 'คุย': ['khui', 'chat / talk'],
+      'เพลง': ['phleeng', 'song / music'],
+      // --- Words used in the conversation scenes (tap-to-translate) ---
       'ห้าง': ['hâang', 'mall / department store'],
       // --- Words used in the conversation scenes (tap-to-translate) ---
       'แต่ง': ['dtɛ̀ng', 'decorate / dress up'], 'หรอก': ['rɔ̀ɔk', '(softens a "no")'],
@@ -14430,7 +14674,7 @@
       'บริเวณ': ['bɔɔ-rí-ween', 'area'], 'ฟุตบาท': ['fút-bàat', 'sidewalk'], 'สะพาน': ['sà-phaan', 'bridge'], 'พ้น': ['phón', 'past / beyond'],
       'กด': ['gòt', 'press'], 'มิเตอร์': ['mí-dtə̂ə', 'meter'], 'ลุง': ['lung', 'uncle (older man)'], 'ขับ': ['khàp', 'drive'], 'คนขับ': ['khon-khàp', 'driver'],
       'รีบ': ['rîip', 'hurry'], 'ถูก': ['thùuk', 'cheap / correct'], 'แพง': ['phɛɛng', 'expensive'], 'ซอย': ['sɔɔi', 'side street / alley (soi)'], 'หน้า': ['nâa', 'front'],
-      'ข้าง': ['khâang', 'side'], 'อีกหน่อย': ['ìik nɔ̀i', 'a little more / further'], 'ต้น': ['dtôn', 'start / beginning (Ton)'], 'ปาก': ['bpàak', 'mouth / entrance'], 'ปากซอย': ['bpàak-sɔɔi', 'mouth of the soi'],
+      'ข้าง': ['khâang', 'side'], 'อีกหน่อย': ['ìik nɔ̀i', 'a little more / further'], 'ต้น': ['dtôn', 'start / beginning (Ton)'], 'ปาก': ['bpàak', 'mouth / entrance'], 'ปากซอย': ['bpàak-sɔɔi', 'start of the side street'],
       // --- Social & daily life ---
       'เพื่อน': ['phɯ̂an', 'friend'], 'ชวน': ['chuan', 'invite'], 'นัด': ['nát', 'appointment / meet-up'], 'เที่ยว': ['thîao', 'go out / travel'], 'แผน': ['phɛ̌ɛn', 'plan'],
       'เที่ยง': ['thîang', 'noon'], 'คืน': ['khɯɯn', 'night / return'], 'ศุกร์': ['sùk', 'Friday'], 'อาทิตย์': ['aa-thít', 'Sunday / week'], 'เดือน': ['dɯan', 'month'],
@@ -14738,8 +14982,8 @@
       },
       ST_soi_nii: {
         role: '🛵 Motorcycle Taxi Rider',
-        partner: { script: 'ซอยไหนครับพี่ ซอยนี้ใช่ไหม?', spoken: 'sɔɔi nǎi kháp phîi, sɔɔi níi châi mǎi?', meaning: 'Which side-street (soi) — is it this alley right here?', tts: 'ซอยไหนครับพี่ ซอยนี้ใช่ไหม' },
-        user: { script: 'เข้าซอยนี้ค่ะ', spoken: 'khâo sɔɔi níi khâ', meaning: 'Turn into this alley (soi), please.', tts: 'เข้าซอยนี้ค่ะ' },
+        partner: { script: 'ซอยไหนครับพี่ ซอยนี้ใช่ไหม?', spoken: 'sɔɔi nǎi kháp phîi, sɔɔi níi châi mǎi?', meaning: 'Which side street — is it this alley right here?', tts: 'ซอยไหนครับพี่ ซอยนี้ใช่ไหม' },
+        user: { script: 'เข้าซอยนี้ค่ะ', spoken: 'khâo sɔɔi níi khâ', meaning: 'Turn into this side street, please.', tts: 'เข้าซอยนี้ค่ะ' },
         intentCue: '🏘️ Tell the driver to enter this alley / side street (ซอยนี้)',
         earDistractors: ['Ask for the restaurant bill', 'Request mild spice with no MSG', 'Order an iced tea with zero sugar']
       },
@@ -14811,7 +15055,7 @@
       ST_chai_pa: {
         role: '🙋 Thai Friend',
         partner: { script: 'คาเฟ่เปิดใหม่ ไปดูกันไหม?', spoken: 'khaa-fêe bpə̀ət mài, bpai duu gan mǎi?', meaning: 'A new cafe just opened — shall we go check it out?', tts: 'คาเฟ่เปิดใหม่ ไปดูกันไหม' },
-        user: { script: 'ไปสิ! อยู่ปากซอยนี้ใช่ป่ะ?', spoken: 'bpai sì! yùu bpàak sɔɔi níi châi bpà?', meaning: 'Let’s go! It’s at the top of this soi, right (ใช่ป่ะ)?', tts: 'ไปสิ อยู่ปากซอยนี้ใช่ป่ะ' },
+        user: { script: 'ไปสิ! อยู่ปากซอยนี้ใช่ป่ะ?', spoken: 'bpai sì! yùu bpàak sɔɔi níi châi bpà?', meaning: 'Let’s go! It’s at the start of this side street, right (ใช่ป่ะ)?', tts: 'ไปสิ อยู่ปากซอยนี้ใช่ป่ะ' },
         intentCue: '🤝 Check a fact with the casual tag question ใช่ป่ะ (châi bpà — "right?!")',
         earDistractors: ['Ask for the broth on the side', 'Request 50% sugar in your tea', 'Ask how much the fare is']
       },
@@ -15941,11 +16185,11 @@
       ST_soi_nii: {
         easier: {
           partner: { script: 'ซอยนี้ไหมครับ?', spoken: 'sɔɔi níi mǎi kháp?', meaning: 'This alley?', tts: 'ซอยนี้ไหมครับ' },
-          user: { script: 'เข้าซอยนี้ค่ะ', spoken: 'khâo sɔɔi níi khâ', meaning: 'Turn into this alley (soi), please.', tts: 'เข้าซอยนี้ค่ะ' }
+          user: { script: 'เข้าซอยนี้ค่ะ', spoken: 'khâo sɔɔi níi khâ', meaning: 'Turn into this side street, please.', tts: 'เข้าซอยนี้ค่ะ' }
         },
         standard: {
-          partner: { script: 'ซอยนี้ใช่ไหมครับ?', spoken: 'sɔɔi níi châi mǎi kháp?', meaning: 'Is it this alley (soi)?', tts: 'ซอยนี้ใช่ไหมครับ' },
-          user: { script: 'ใช่ค่ะ เข้าซอยนี้ค่ะ', spoken: 'châi khâ, khâo sɔɔi níi khâ', meaning: 'Yes — turn into this soi, please.', tts: 'ใช่ค่ะ เข้าซอยนี้ค่ะ' }
+          partner: { script: 'ซอยนี้ใช่ไหมครับ?', spoken: 'sɔɔi níi châi mǎi kháp?', meaning: 'Is it this side street?', tts: 'ซอยนี้ใช่ไหมครับ' },
+          user: { script: 'ใช่ค่ะ เข้าซอยนี้ค่ะ', spoken: 'châi khâ, khâo sɔɔi níi khâ', meaning: 'Yes — turn into this side street, please.', tts: 'ใช่ค่ะ เข้าซอยนี้ค่ะ' }
         }
       },
       ST_song_thii_nii: {
@@ -16046,7 +16290,7 @@
         },
         standard: {
           partner: { script: 'คาเฟ่ใหม่เปิดแล้วนะ ไปดูกันไหม?', spoken: 'khaa-fêe mài bpə̀ət lɛ́ɛo ná, bpai duu gan mǎi?', meaning: 'The new cafe is open now — shall we go check it out?', tts: 'คาเฟ่ใหม่เปิดแล้วนะ ไปดูกันไหม' },
-          user: { script: 'ไปสิ! อยู่ซอยนี้ใช่ป่ะ?', spoken: 'bpai sì! yùu sɔɔi níi châi bpà?', meaning: 'Let’s go! It’s in this soi, right?', tts: 'ไปสิ อยู่ซอยนี้ใช่ป่ะ' }
+          user: { script: 'ไปสิ! อยู่ซอยนี้ใช่ป่ะ?', spoken: 'bpai sì! yùu sɔɔi níi châi bpà?', meaning: 'Let’s go! It’s in this side street, right?', tts: 'ไปสิ อยู่ซอยนี้ใช่ป่ะ' }
         }
       },
       ST_nia: {
@@ -16341,7 +16585,7 @@
           { itemId: 'ST_gii_khon', partner: { script: 'สวัสดีค่ะ มากี่คนคะ จองโต๊ะไว้ไหมคะ?', spoken: 'sà-wàt-dii khâ, maa gìi khon khá, jɔɔng dtó wái mǎi khá?', meaning: 'Hello! How many of you? Did you book a table?' }, user: { script: 'สี่คนค่ะ ไม่ได้จองค่ะ มีโต๊ะว่างไหมคะ?', spoken: 'sìi khon khâ, mâi dâi jɔɔng khâ, mii dtó wâang mǎi khá?', meaning: "Four people. We didn't book. Do you have a free table?" } },
           { itemId: 'ST_song_gaeo', partner: { script: 'มีค่ะ เชิญโต๊ะนี้เลยค่ะ รับเครื่องดื่มอะไรดีคะ?', spoken: 'mii khâ, chəən dtó níi ləəi khâ, ráp khrɯ̂ang-dɯ̀ɯm à-rai dii khá?', meaning: 'We do. This table, please. What would you like to drink?' }, user: { script: 'ขอชาเย็นสองแก้ว กับน้ำเปล่าสองขวดค่ะ', spoken: 'khɔ̌ɔ chaa-yen sɔ̌ɔng gɛ̂ɛo, gàp nám bplàao sɔ̌ɔng khùat khâ', meaning: 'Two iced teas and two bottles of water, please.' } },
           { itemId: 'ST_jaan_chaam', partner: { script: 'ได้ค่ะ แล้วอาหารรับอะไรดีคะ?', spoken: 'dâi khâ, lɛ́ɛo aa-hǎan ráp à-rai dii khá?', meaning: 'Sure. And what food would you like?' }, user: { script: 'ข้าวผัดสามจาน แล้วก็ต้มยำชามใหญ่หนึ่งชามค่ะ', spoken: 'khâao phàt sǎam jaan, lɛ́ɛo gɔ̂ɔ dtôm-yam chaam yài nɯ̀ng chaam khâ', meaning: 'Three plates of fried rice, and one large bowl of tom yum.' } },
-          { itemId: 'ST_an_nii_nan', partner: { script: 'ต้มยำมีสองแบบนะคะ น้ำใสกับน้ำข้น เอาอันไหนดีคะ?', spoken: 'dtôm-yam mii sɔ̌ɔng bɛ̀ɛp ná khá, nám sǎi gàp nám khôn, ao an nǎi dii khá?', meaning: 'Tom yum comes two ways, clear or creamy. Which one?' }, user: { script: 'เอาอันนี้ค่ะ น้ำข้น ส่วนอันนั้นไม่เอา น่าจะเผ็ดไป', spoken: 'ao an níi khâ, nám khôn, sùan an nán mâi ao, nâa jà phèt bpai', meaning: "This one, the creamy. Not that one, it's probably too spicy." } },
+          { itemId: 'ST_an_nii_nan', partner: { script: 'ต้มยำมีสองแบบนะคะ น้ำใสกับน้ำข้น เอาอันไหนดีคะ?', spoken: 'dtôm-yam mii sɔ̌ɔng bɛ̀ɛp ná khá, nám sǎi gàp nám khôn, ao an nǎi dii khá?', meaning: 'Tom yum comes two ways, clear or creamy. Which one?' }, user: { script: "เอาอันนี้ค่ะ น้ำข้น ส่วนอันนั้นไม่เอา น่าจะเปรี้ยวไป", spoken: "ao an níi khâ, nám khôn, sùan an nán mâi ao, nâa-jà bprîao bpai", meaning: "This one, the creamy. Not that one, it's probably too sour." } },
         ],
         overdrive: [
           { itemId: 'ST_gii_khon', partner: { script: 'สวัสดีค่ะ มากี่คนคะ?', spoken: 'sà-wàt-dii khâ, maa gìi khon khá?', meaning: 'Hello! How many of you?' }, user: { script: 'ตอนนี้สองคนค่ะ แต่เดี๋ยวเพื่อนตามมาอีกสองคน รวมเป็นสี่คนค่ะ', spoken: 'dtɔɔn-níi sɔ̌ɔng khon khâ, dtɛ̀ɛ dǐao phɯ̂an dtaam maa ìik sɔ̌ɔng khon, ruam bpen sìi khon khâ', meaning: 'Two right now, but two more friends are coming, so four altogether.' } },
@@ -16374,7 +16618,7 @@
           { itemId: 'ST_muea_rai', partner: { script: 'ขอบคุณค่ะ แต่เสียดายจัง วันนี้หมดตั้งแต่ก่อนเที่ยงแล้วค่ะ', spoken: 'khɔ̀ɔp-khun khâ, dtɛ̀ɛ sǐa-daai jang, wan-níi mòt dtâng-dtɛ̀ɛ gɔ̀ɔn thîang lɛ́ɛo khâ', meaning: 'Thank you! What a shame though, it sold out before noon today.' }, user: { script: 'หมดเร็วจังเลย แล้วของใหม่มาเมื่อไหร่คะ พรุ่งนี้เลยไหม?', spoken: 'mòt reo jang ləəi, lɛ́ɛo khɔ̌ɔng mài maa mɯ̂a-rài khá, phrûng-níi ləəi mǎi?', meaning: 'That was fast. When does the new batch come in, tomorrow already?' } },
           { itemId: 'ST_chao_baai_yen', partner: { script: 'พรุ่งนี้เช้าค่ะ ประมาณสิบโมง แต่ช่วงบ่ายมักจะหมดแล้วนะคะ', spoken: 'phrûng-níi cháao khâ, bprà-maan sìp moong, dtɛ̀ɛ chûang bàai mák jà mòt lɛ́ɛo ná khá', meaning: "Tomorrow morning, around ten. But by the afternoon it's usually gone." }, user: { script: 'พรุ่งนี้เช้าฉันทำงาน มาได้ตอนเย็นอย่างเดียวเลยค่ะ เก็บไว้ให้ได้ไหมคะ?', spoken: 'phrûng-níi cháao chǎn tham-ngaan, maa dâi dtɔɔn yen yàang diao ləəi khâ, gèp wái hâi dâi mǎi khá?', meaning: 'I work tomorrow morning, I can only come in the evening. Could you keep some for me?' } },
           { itemId: 'ST_wan_nii_phrung', partner: { script: 'ได้ค่ะ เก็บไว้ให้กี่ชิ้นดีคะ แล้วจะมารับวันไหนคะ?', spoken: 'dâi khâ, gèp wái hâi gìi chín dii khá, lɛ́ɛo jà maa ráp wan nǎi khá?', meaning: 'I can. How many pieces, and which day will you collect?' }, user: { script: 'สองชิ้นค่ะ พรุ่งนี้เย็นมารับ ถ้ามาไม่ทันจริงๆ มะรืนเช้าได้ไหมคะ?', spoken: 'sɔ̌ɔng chín khâ, phrûng-níi yen maa ráp, thâa maa mâi than jing-jing, má-rɯɯn cháao dâi mǎi khá?', meaning: "Two pieces. I'll collect tomorrow evening. If I really can't make it, is the morning after okay?" } },
-          { itemId: 'ST_wan_nii_phrung', partner: { script: 'ได้ค่ะ ขอชื่อไว้หน่อยนะคะ', spoken: 'dâi khâ, khɔ̌ɔ chɯ̂ɯ wái nɔ̀i ná khá', meaning: "That's fine. Can I take your name?" }, user: { script: 'ชื่อพลอยค่ะ ขอบคุณมากนะคะ พรุ่งนี้เจอกันค่ะ', spoken: 'chɯ̂ɯ phlɔɔi khâ, khɔ̀ɔp-khun mâak ná khá, phrûng-níi jəə gan khâ', meaning: "It's Ploy. Thank you so much, see you tomorrow." } },
+          { itemId: 'ST_wan_nii_phrung', partner: { script: 'ได้ค่ะ ขอชื่อไว้หน่อยนะคะ', spoken: 'dâi khâ, khɔ̌ɔ chɯ̂ɯ wái nɔ̀i ná khá', meaning: "That's fine. Can I take your name?" }, user: { script: "ชื่อแซมค่ะ ขอบคุณมากนะคะ พรุ่งนี้เจอกันค่ะ", spoken: "chɯ̂ɯ sɛɛm khâ, khɔ̀ɔp-khun mâak ná khá, phrûng-níi jəə gan khâ", meaning: "It's Sam. Thank you so much, see you tomorrow." } },
         ]
       },
       // Scene: late-opening cake cafe. Partner = female shop staff (ค่ะ). Learner arranges what time to collect an ordered cake.
@@ -16400,7 +16644,7 @@
           { itemId: 'ST_time_day', partner: { script: 'สวัสดีค่ะ มารับเค้กวันเกิดที่สั่งไว้ใช่ไหมคะ นัดไว้กี่โมงคะ?', spoken: 'sà-wàt-dii khâ, maa ráp khéek wan gə̀ət thîi sàng wái châi mǎi khá, nát wái gìi moong khá?', meaning: 'Hello! Here for the birthday cake you ordered? What time was it booked for?' }, user: { script: 'ใช่ค่ะ นัดไว้บ่ายสองโมงค่ะ แต่ฉันมาก่อนเวลานิดหน่อย', spoken: 'châi khâ, nát wái bàai sɔ̌ɔng moong khâ, dtɛ̀ɛ chǎn maa gɔ̀ɔn wee-laa nít-nɔ̀i', meaning: "Yes, it was booked for 2 pm, but I'm a little early." } },
           { itemId: 'ST_gii_moong', partner: { script: 'ขอโทษนะคะ เค้กยังไม่เสร็จเลยค่ะ ช่างเพิ่งเริ่มแต่งหน้าเค้ก', spoken: 'khɔ̌ɔ-thôot ná khá, khéek yang mâi sèt ləəi khâ, châang phə̂ng rə̂əm dtɛ̀ng nâa khéek', meaning: "I'm so sorry, the cake isn't ready yet. The baker has only just started decorating it." }, user: { script: 'ไม่เป็นไรค่ะ แล้วจะเสร็จกี่โมงคะ งานเลี้ยงเริ่มสามทุ่มค่ะ', spoken: 'mâi bpen rai khâ, lɛ́ɛo jà sèt gìi moong khá, ngaan líang rə̂əm sǎam thûm khâ', meaning: 'No problem. What time will it be ready? The party starts at 9 pm.' } },
           { itemId: 'ST_time_night', partner: { script: 'น่าจะเสร็จราวหกโมงเย็นค่ะ มารับตอนไหนสะดวกคะ?', spoken: 'nâa jà sèt raao hòk moong yen khâ, maa ráp dtɔɔn nǎi sà-dùak khá?', meaning: 'It should be ready around 6 pm. When is convenient to collect?' }, user: { script: 'งั้นฉันกลับไปเตรียมงานก่อน แล้วให้เพื่อนมารับตอนสองทุ่มได้ไหมคะ?', spoken: 'ngán chǎn glàp bpai dtriam ngaan gɔ̀ɔn, lɛ́ɛo hâi phɯ̂an maa ráp dtɔɔn sɔ̌ɔng thûm dâi mǎi khá?', meaning: "Then I'll go back and set up first. Can my friend collect it at 8 pm?" } },
-          { itemId: 'ST_gii_moong', partner: { script: 'ได้ค่ะ ฝากชื่อเพื่อนไว้ได้เลยค่ะ', spoken: 'dâi khâ, fàak chɯ̂ɯ phɯ̂an wái dâi ləəi khâ', meaning: "She can. Just leave your friend's name." }, user: { script: 'ชื่อเมย์ค่ะ ถ้าเขามาช้า ร้านปิดกี่โมงคะ?', spoken: 'chɯ̂ɯ mee khâ, thâa khǎo maa cháa, ráan bpìt gìi moong khá?', meaning: "Her name is May. If she's late, what time do you close?" } },
+          { itemId: 'ST_gii_moong', partner: { script: 'ได้ค่ะ ฝากชื่อเพื่อนไว้ได้เลยค่ะ', spoken: 'dâi khâ, fàak chɯ̂ɯ phɯ̂an wái dâi ləəi khâ', meaning: "Sure. Just leave your friend's name." }, user: { script: 'ชื่อเมย์ค่ะ ถ้าเขามาช้า ร้านปิดกี่โมงคะ?', spoken: 'chɯ̂ɯ mee khâ, thâa khǎo maa cháa, ráan bpìt gìi moong khá?', meaning: "Her name is May. If she's late, what time do you close?" } },
           { itemId: 'ST_time_after_midnight', partner: { script: 'คืนนี้ปิดตีสองค่ะ ไม่ต้องห่วงนะคะ', spoken: 'khɯɯn níi bpìt dtii sɔ̌ɔng khâ, mâi dtɔ̂ng hùang ná khá', meaning: "We close at 2 am tonight, don't worry." }, user: { script: 'ตีสองเลยเหรอคะ งั้นสบายใจแล้วค่ะ ขอบคุณมากนะคะ', spoken: 'dtii sɔ̌ɔng ləəi rə̌ə khá, ngán sà-baai jai lɛ́ɛo khâ, khɔ̀ɔp-khun mâak ná khá', meaning: 'As late as 2 am? Then I can relax. Thank you so much.' } },
         ]
       },
@@ -16422,7 +16666,7 @@
           { itemId: 'ST_day_sat', partner: { script: 'บ่ายคนเยอะค่ะ จองไว้ดีกว่านะคะ', spoken: 'bàai khon yə́ khâ, jɔɔng wái dii gwàa ná khá', meaning: 'Afternoons are busy. Better to book.' }, user: { script: 'งั้นขอจองวันเสาร์บ่ายสองโมง สามคนค่ะ', spoken: 'ngán khɔ̌ɔ jɔɔng wan sǎo bàai sɔ̌ɔng moong, sǎam khon khâ', meaning: "Then I'd like to book Saturday at 2 pm, three people." } },
         ],
         overdrive: [
-          { itemId: 'ST_day_sun', partner: { script: 'ขอบคุณค่ะ เสาร์อาทิตย์นี้แวะมาอีกนะคะ', spoken: 'khɔ̀ɔp-khun khâ, sǎo aa-thít níi wɛ́ maa ìik ná khá', meaning: 'Thank you! Drop by again this weekend.' }, user: { script: 'อยากมาอยู่พอดีเลยค่ะ วันอาทิตย์เพื่อนมาจากเชียงใหม่ ร้านเปิดไหมคะ?', spoken: 'yàak maa yùu phɔɔ-dii ləəi khâ, wan aa-thít phɯ̂an maa jàak chiang-mài, ráan bpə̀ət mǎi khá?', meaning: 'I was just thinking of coming. A friend arrives from Chiang Mai on Sunday. Are you open?' } },
+          { itemId: 'ST_day_sun', partner: { script: 'ขอบคุณค่ะ เสาร์อาทิตย์นี้แวะมาอีกนะคะ', spoken: 'khɔ̀ɔp-khun khâ, sǎo aa-thít níi wɛ́ maa ìik ná khá', meaning: 'Thank you! Drop by again this weekend.' }, user: { script: "อยากมาอยู่พอดีเลยค่ะ เสาร์อาทิตย์นี้เพื่อนมาจากเชียงใหม่ วันอาทิตย์ร้านเปิดไหมคะ?", spoken: "yàak maa yùu phɔɔ-dii ləəi khâ, sǎo aa-thít níi phɯ̂an maa jàak chiang-mài, wan aa-thít ráan bpə̀ət mǎi khá?", meaning: "I was just thinking of coming. A friend is here from Chiang Mai this weekend. Are you open on Sunday?" } },
           { itemId: 'ST_day_sat', partner: { script: 'ปกติวันอาทิตย์ปิดค่ะ แต่อาทิตย์นี้เปิดพิเศษ ถึงบ่ายสามเท่านั้นนะคะ', spoken: 'bpòk-gà-dtì wan aa-thít bpìt khâ, dtɛ̀ɛ aa-thít níi bpə̀ət phí-sèet, thɯ̌ng bàai sǎam thâo-nán ná khá', meaning: "Normally we're closed on Sundays, but this Sunday we're open specially, only until 3 pm." }, user: { script: 'ถึงบ่ายสามเองเหรอคะ งั้นวันเสาร์ดีกว่า วันเสาร์เปิดถึงกี่โมงคะ?', spoken: 'thɯ̌ng bàai sǎam eeng rə̌ə khá, ngán wan sǎo dii gwàa, wan sǎo bpə̀ət thɯ̌ng gìi moong khá?', meaning: 'Only until three? Then Saturday is better. Until what time are you open on Saturday?' } },
           { itemId: 'ST_day_sat', partner: { script: 'วันเสาร์เปิดถึงสองทุ่มค่ะ แต่ช่วงเย็นคนแน่นมาก', spoken: 'wan sǎo bpə̀ət thɯ̌ng sɔ̌ɔng thûm khâ, dtɛ̀ɛ chûang yen khon nɛ̂n mâak', meaning: "On Saturday we're open until 8 pm, but evenings are packed." }, user: { script: 'งั้นขอจองวันเสาร์ตอนเที่ยง สี่คนค่ะ ขอโต๊ะริมกระจกได้ไหมคะ?', spoken: 'ngán khɔ̌ɔ jɔɔng wan sǎo dtɔɔn thîang, sìi khon khâ, khɔ̌ɔ dtó rim grà-jòk dâi mǎi khá?', meaning: "Then I'd like to book Saturday at noon, four people. Could we have a table by the window?" } },
           { itemId: 'ST_day_sun', partner: { script: 'ได้ค่ะ วันเสาร์เที่ยง สี่คน ริมกระจกนะคะ', spoken: 'dâi khâ, wan sǎo thîang, sìi khon, rim grà-jòk ná khá', meaning: 'You can. Saturday noon, four people, by the window.' }, user: { script: 'ใช่ค่ะ ถ้าวันเสาร์เพื่อนมาไม่ทัน ฉันโทรมาเลื่อนเป็นวันอาทิตย์นะคะ', spoken: 'châi khâ, thâa wan sǎo phɯ̂an maa mâi than, chǎn thoo maa lɯ̂an bpen wan aa-thít ná khá', meaning: "That's right. If my friend can't make it on Saturday, I'll call to move it to Sunday." } },
@@ -16432,19 +16676,19 @@
       s3_c1: {
         easier: [
           { itemId: 'ST_bpai_nai', partner: { script: 'สวัสดีครับ ไปไหนครับ?', spoken: 'sà-wàt-dii kháp, bpai nǎi kháp?', meaning: 'Hello! Where are you off to?' }, user: { script: 'ไปตลาดค่ะ', spoken: 'bpai dtà-làat khâ', meaning: 'To the market.' } },
-          { itemId: 'ST_klai_mai', partner: { script: 'ตลาดอยู่ซอยสามครับ', spoken: 'dtà-làat yùu sɔɔi sǎam kháp', meaning: 'The market is in Soi 3.' }, user: { script: 'ไกลไหมคะ?', spoken: 'glai mǎi khá?', meaning: 'Is it far?' } },
+          { itemId: 'ST_klai_mai', partner: { script: 'ตลาดอยู่ซอยสามครับ', spoken: 'dtà-làat yùu sɔɔi sǎam kháp', meaning: 'The market is in side street 3 (Soi 3).' }, user: { script: 'ไกลไหมคะ?', spoken: 'glai mǎi khá?', meaning: 'Is it far?' } },
           { itemId: 'ST_an_nai', partner: { script: 'ไม่ไกลครับ รับขนมไหมครับ เอาอันไหนดี?', spoken: 'mâi glai kháp, ráp khà-nǒm mǎi kháp, ao an nǎi dii?', meaning: 'Not far. Want a snack? Which one?' }, user: { script: 'รับค่ะ เอาอันนี้ค่ะ', spoken: 'ráp khâ, ao an níi khâ', meaning: 'Yes. This one, please.' } },
         ],
         standard: [
           { itemId: 'ST_an_nai', partner: { script: 'สวัสดีครับ รับขนมไหมครับ?', spoken: 'sà-wàt-dii kháp, ráp khà-nǒm mǎi kháp?', meaning: 'Hello! Want a snack?' }, user: { script: 'รับค่ะ อันไหนอร่อยคะ?', spoken: 'ráp khâ, an nǎi à-rɔ̀i khá?', meaning: 'Yes. Which one is tasty?' } },
           { itemId: 'ST_yuu_thii_nai', partner: { script: 'อันนี้อร่อยครับ นี่ครับ', spoken: 'an níi à-rɔ̀i kháp, nîi kháp', meaning: 'This one is tasty. Here you go.' }, user: { script: 'ขอบคุณค่ะ เซเว่นอยู่ที่ไหนคะ?', spoken: 'khɔ̀ɔp-khun khâ, see-wên yùu thîi-nǎi khá?', meaning: 'Thank you. Where is the 7-Eleven?' } },
-          { itemId: 'ST_klai_mai', partner: { script: 'อยู่ปากซอยครับ', spoken: 'yùu bpàak sɔɔi kháp', meaning: 'At the mouth of the soi.' }, user: { script: 'ไกลไหมคะ?', spoken: 'glai mǎi khá?', meaning: 'Is it far?' } },
+          { itemId: 'ST_klai_mai', partner: { script: 'อยู่ปากซอยครับ', spoken: 'yùu bpàak sɔɔi kháp', meaning: 'At the start of the side street.' }, user: { script: 'ไกลไหมคะ?', spoken: 'glai mǎi khá?', meaning: 'Is it far?' } },
           { itemId: 'ST_bpai_nai', partner: { script: 'ไม่ไกลครับ ใกล้ๆ นี่เอง แล้วไปไหนต่อครับ?', spoken: 'mâi glai kháp, glâi-glâi nîi eeng, lɛ́ɛo bpai nǎi dtɔ̀ɔ kháp?', meaning: "Not far, it's right near here. And where are you going after that?" }, user: { script: 'ไปตลาดค่ะ ขอบคุณค่ะ', spoken: 'bpai dtà-làat khâ, khɔ̀ɔp-khun khâ', meaning: 'To the market. Thank you.' } },
         ],
         harder: [
           { itemId: 'ST_an_nai', partner: { script: 'สวัสดีครับ ขนมครกร้อนๆ ครับ มีสองอย่าง เอาอันไหนดีครับ?', spoken: 'sà-wàt-dii kháp, khà-nǒm khrók rɔ́ɔn-rɔ́ɔn kháp, mii sɔ̌ɔng yàang, ao an nǎi dii kháp?', meaning: 'Hello! Hot coconut pancakes, two kinds. Which one would you like?' }, user: { script: 'อันไหนอร่อยกว่าคะ ฉันไม่ชอบหวานมากค่ะ', spoken: 'an nǎi à-rɔ̀i gwàa khá, chǎn mâi chɔ̂ɔp wǎan mâak khâ', meaning: "Which one is tastier? I don't like things very sweet." } },
           { itemId: 'ST_yuu_thii_nai', partner: { script: 'งั้นอันนี้ครับ ไม่หวานมาก', spoken: 'ngán an níi kháp, mâi wǎan mâak', meaning: "Then this one, it's not very sweet." }, user: { script: 'เอาอันนี้ค่ะ แล้วตู้เอทีเอ็มอยู่ที่ไหนคะ ฉันมีเงินสดไม่พอ', spoken: 'ao an níi khâ, lɛ́ɛo dtûu ee-thii-em yùu thîi-nǎi khá, chǎn mii ngən sòt mâi phɔɔ', meaning: "I'll take this one. And where is an ATM? I don't have enough cash." } },
-          { itemId: 'ST_klai_mai', partner: { script: 'อยู่หน้าเซเว่นปากซอยครับ', spoken: 'yùu nâa see-wên bpàak sɔɔi kháp', meaning: 'In front of the 7-Eleven at the mouth of the soi.' }, user: { script: 'ไกลไหมคะ ถ้าไกล ฉันสแกนจ่ายได้ไหมคะ?', spoken: 'glai mǎi khá, thâa glai, chǎn sà-gɛɛn jàai dâi mǎi khá?', meaning: "Is it far? If it's far, can I pay by scanning?" } },
+          { itemId: 'ST_klai_mai', partner: { script: 'อยู่หน้าเซเว่นปากซอยครับ', spoken: 'yùu nâa see-wên bpàak sɔɔi kháp', meaning: 'In front of the 7-Eleven at the start of the side street.' }, user: { script: 'ไกลไหมคะ ถ้าไกล ฉันสแกนจ่ายได้ไหมคะ?', spoken: 'glai mǎi khá, thâa glai, chǎn sà-gɛɛn jàai dâi mǎi khá?', meaning: "Is it far? If it's far, can I pay by scanning?" } },
           { itemId: 'ST_bpai_nai', partner: { script: 'ไม่ไกลครับ แต่สแกนก็ได้ครับ แล้วนี่จะไปไหนต่อครับ?', spoken: 'mâi glai kháp, dtɛ̀ɛ sà-gɛɛn gɔ̂ɔ dâi kháp, lɛ́ɛo nîi jà bpai nǎi dtɔ̀ɔ kháp?', meaning: 'Not far, but scanning is fine too. And where are you heading next?' }, user: { script: 'ไปตลาดนัดค่ะ เพื่อนรออยู่ที่นั่น ขอบคุณค่ะ', spoken: 'bpai dtà-làat nát khâ, phɯ̂an rɔɔ yùu thîi-nân, khɔ̀ɔp-khun khâ', meaning: 'To the street market. My friend is waiting there. Thank you.' } },
         ],
         overdrive: [
@@ -16501,7 +16745,7 @@
         overdrive: [
           { itemId: 'ST_dtonnii_diaonii', partner: { script: 'สวัสดีครับ เห็นยืนรอนานแล้ว ไปไหนครับ?', spoken: 'sà-wàt-dii kháp, hěn yɯɯn rɔɔ naan lɛ́ɛo, bpai nǎi kháp?', meaning: 'Hello! I saw you standing there a while. Where to?' }, user: { script: 'ไปสุขุมวิทซอยสิบเอ็ดค่ะ ไปตอนนี้เลยได้ไหมคะ แอปเรียกรถไม่ติดเลย', spoken: 'bpai sù-khǔm-wít sɔɔi sìp-èt khâ, bpai dtɔɔn-níi ləəi dâi mǎi khá, ɛ́p rîak rót mâi dtìt ləəi', meaning: "Sukhumvit Soi 11. Can we go right now? The app can't get me a car." } },
           { itemId: 'ST_dtonnii_diaonii', partner: { script: 'ได้ครับ แต่ตอนนี้รถติดมากนะ รอสักครึ่งชั่วโมงค่อยไปดีไหมครับ?', spoken: 'dâi kháp, dtɛ̀ɛ dtɔɔn-níi rót dtìt mâak ná, rɔɔ sàk khrɯ̂ng chûa-moong khɔ̂i bpai dii mǎi kháp?', meaning: 'We can, but traffic is awful right now. How about waiting half an hour?' }, user: { script: 'ไม่ได้ค่ะ ต้องไปเดี๋ยวนี้เลย เพื่อนรออยู่ที่ร้านแล้ว ไปช้ากว่านี้ไม่ได้จริงๆ', spoken: 'mâi dâi khâ, dtɔ̂ng bpai dǐao-níi ləəi, phɯ̂an rɔɔ yùu thîi ráan lɛ́ɛo, bpai cháa gwàa níi mâi dâi jing-jing', meaning: "I can't. I have to go right now. My friend is already waiting at the restaurant, I really can't be any later." } },
-          { itemId: 'ST_wan_nii_phrung', isSpiral: true, partner: { script: 'ได้ครับ งั้นขึ้นมาเลย ลุงรู้ทางลัด', spoken: 'dâi kháp, ngán khɯ̂n maa ləəi, lung rúu thaang lát', meaning: 'All right, hop in. I know a shortcut.' }, user: { script: 'ขอบคุณค่ะ ลุงขับดีจัง พรุ่งนี้ลุงรับงานไหมคะ ฉันต้องไปสนามบิน', spoken: 'khɔ̀ɔp-khun khâ, lung khàp dii jang, phrûng-níi lung ráp ngaan mǎi khá, chǎn dtɔ̂ng bpai sà-nǎam-bin', meaning: 'Thank you. You drive so well. Are you taking jobs tomorrow? I have to go to the airport.' } },
+          { itemId: 'ST_wan_nii_phrung', isSpiral: true, partner: { script: 'ได้ครับ งั้นขึ้นมาเลย ลุงรู้ทางลัด', spoken: 'dâi kháp, ngán khɯ̂n maa ləəi, lung rúu thaang lát', meaning: 'All right, hop in. I know a shortcut.' }, user: { script: "ขอบคุณค่ะ ลุงใจดีจัง พรุ่งนี้ลุงรับงานไหมคะ ฉันต้องไปสนามบิน", spoken: "khɔ̀ɔp-khun khâ, lung jai-dii jang, phrûng-níi lung ráp ngaan mǎi khá, chǎn dtɔ̂ng bpai sà-nǎam-bin", meaning: "Thank you, you're so kind. Are you taking jobs tomorrow? I have to go to the airport." } },
           { itemId: 'ST_book_tomorrow', partner: { script: 'รับครับ เครื่องออกกี่โมงครับ?', spoken: 'ráp kháp, khrɯ̂ang ɔ̀ɔk gìi moong kháp?', meaning: 'I am. What time is your flight?' }, user: { script: 'เครื่องออกเก้าโมงค่ะ งั้นพรุ่งนี้เช้าหกโมง มารับที่หน้าคอนโดได้ไหมคะ?', spoken: 'khrɯ̂ang ɔ̀ɔk gâao moong khâ, ngán phrûng-níi cháao hòk moong, maa ráp thîi nâa khɔn-doo dâi mǎi khá?', meaning: 'It leaves at nine. So tomorrow morning at six, can you pick me up in front of the condo?' } },
           { itemId: 'ST_book_tomorrow', partner: { script: 'ได้ครับ หกโมงเช้า ลุงมารอก่อนสิบนาที', spoken: 'dâi kháp, hòk moong cháao, lung maa rɔɔ gɔ̀ɔn sìp naa-thii', meaning: "I can. Six in the morning, I'll be there ten minutes early." }, user: { script: 'ดีเลยค่ะ พรุ่งนี้เช้าหกโมงเจอกันนะคะ ขอเบอร์ลุงไว้หน่อยค่ะ', spoken: 'dii ləəi khâ, phrûng-níi cháao hòk moong jəə gan ná khá, khɔ̌ɔ bəə lung wái nɔ̀i khâ', meaning: 'Perfect. See you tomorrow morning at six. Can I have your number?' } },
         ]
@@ -16639,14 +16883,14 @@
       // Scene: cafe with table service. Partner = female server, younger than the learner (ค่ะ). Calling her over, asking a price, the bill, paying by QR.
       s2_n2: {
         easier: [
-          { itemId: 'ST_nong_staff', partner: { script: 'สวัสดีค่ะ พร้อมสั่งแล้วเรียกได้เลยนะคะ', spoken: 'sà-wàt-dii khâ, phrɔ́ɔm sàng lɛ́ɛo rîak dâi ləəi ná khá', meaning: "Hello! Just call me when you're ready to order." }, user: { script: 'น้องคะ สั่งหน่อยค่ะ', spoken: 'nɔ́ɔng khá, sàng nɔ̀i khâ', meaning: "Excuse me, I'd like to order." } },
-          { itemId: 'ST_gep_dtang', partner: { script: 'รับอะไรเพิ่มไหมคะ?', spoken: 'ráp à-rai phə̂əm mǎi khá?', meaning: 'Would you like anything else?' }, user: { script: 'ไม่รับแล้วค่ะ เก็บตังค์ด้วยค่ะ', spoken: 'mâi ráp lɛ́ɛo khâ, gèp dtang dûai khâ', meaning: 'Nothing else. The bill, please.' } },
+          { itemId: 'ST_nong_staff', partner: { script: 'สวัสดีค่ะ พร้อมสั่งแล้วเรียกได้เลยนะคะ', spoken: 'sà-wàt-dii khâ, phrɔ́ɔm sàng lɛ́ɛo rîak dâi ləəi ná khá', meaning: "Hello! Just call me when you're ready to order." }, user: { script: "น้องคะ สั่งหน่อยค่ะ เอาชาเย็นสองแก้วค่ะ", spoken: "nɔ́ɔng khá, sàng nɔ̀i khâ, ao chaa-yen sɔ̌ɔng gɛ̂ɛo khâ", meaning: "Excuse me, I'd like to order. Two iced teas, please." } },
+          { itemId: 'ST_gep_dtang', partner: { script: "ได้ค่ะ รับอะไรเพิ่มไหมคะ?", spoken: "dâi khâ, ráp à-rai phə̂əm mǎi khá?", meaning: "Sure. Would you like anything else?" }, user: { script: 'ไม่รับแล้วค่ะ เก็บตังค์ด้วยค่ะ', spoken: 'mâi ráp lɛ́ɛo khâ, gèp dtang dûai khâ', meaning: 'Nothing else. The bill, please.' } },
           { itemId: 'ST_scan_dai_mai', partner: { script: 'ทั้งหมดหกสิบบาทค่ะ', spoken: 'tháng-mòt hòk-sìp bàat khâ', meaning: "That's 60 baht in total." }, user: { script: 'สแกนได้ไหมคะ?', spoken: 'sà-gɛɛn dâi mǎi khá?', meaning: 'Can I scan to pay?' } },
         ],
         standard: [
-          { itemId: 'ST_nong_staff', partner: { script: 'สวัสดีค่ะ นั่งโต๊ะไหนก็ได้เลยค่ะ พร้อมสั่งแล้วเรียกได้เลยนะคะ', spoken: 'sà-wàt-dii khâ, nâng dtó nǎi gɔ̂ɔ dâi ləəi khâ, phrɔ́ɔm sàng lɛ́ɛo rîak dâi ləəi ná khá', meaning: "Hello! Sit at any table, and call me when you're ready to order." }, user: { script: 'น้องคะ สั่งอาหารหน่อยค่ะ', spoken: 'nɔ́ɔng khá, sàng aa-hǎan nɔ̀i khâ', meaning: "Excuse me, I'd like to order some food." } },
+          { itemId: 'ST_nong_staff', partner: { script: 'สวัสดีค่ะ นั่งโต๊ะไหนก็ได้เลยค่ะ พร้อมสั่งแล้วเรียกได้เลยนะคะ', spoken: 'sà-wàt-dii khâ, nâng dtó nǎi gɔ̂ɔ dâi ləəi khâ, phrɔ́ɔm sàng lɛ́ɛo rîak dâi ləəi ná khá', meaning: "Hello! Sit at any table, and call me when you're ready to order." }, user: { script: "น้องคะ สั่งหน่อยค่ะ เอาชาเย็นแก้วนึงค่ะ", spoken: "nɔ́ɔng khá, sàng nɔ̀i khâ, ao chaa-yen gɛ̂ɛo nɯng khâ", meaning: "Excuse me, I'd like to order. One iced tea, please." } },
           { itemId: 'ST_thao_rai', partner: { script: 'ได้ค่ะ วันนี้มีเค้กมะพร้าวด้วยนะคะ', spoken: 'dâi khâ, wan-níi mii khéek má-phráao dûai ná khá', meaning: 'Sure. We have coconut cake today too.' }, user: { script: 'ชิ้นนี้เท่าไหร่คะ?', spoken: 'chín níi thâo-rài khá?', meaning: 'How much is this piece?' } },
-          { itemId: 'ST_gep_dtang', partner: { script: 'ทานเสร็จแล้ว รับอะไรเพิ่มไหมคะ?', spoken: 'thaan sèt lɛ́ɛo, ráp à-rai phə̂əm mǎi khá?', meaning: 'All finished? Would you like anything else?' }, user: { script: 'ไม่รับแล้วค่ะ เก็บตังค์ด้วยค่ะ', spoken: 'mâi ráp lɛ́ɛo khâ, gèp dtang dûai khâ', meaning: 'Nothing else. The bill, please.' } },
+          { itemId: 'ST_gep_dtang', partner: { script: "ชิ้นละแปดสิบบาทค่ะ รับไหมคะ?", spoken: "chín lá bpɛ̀ɛt-sìp bàat khâ, ráp mǎi khá?", meaning: "Eighty baht a piece. Would you like one?" }, user: { script: "รับค่ะ แล้วเก็บตังค์ด้วยค่ะ", spoken: "ráp khâ, lɛ́ɛo gèp dtang dûai khâ", meaning: "Yes, please. And the bill, please." } },
           { itemId: 'ST_scan_dai_mai', partner: { script: 'ทั้งหมดร้อยยี่สิบบาทค่ะ', spoken: 'tháng-mòt rɔ́ɔi yîi-sìp bàat khâ', meaning: "That's 120 baht in total." }, user: { script: 'สแกนได้ไหมคะ?', spoken: 'sà-gɛɛn dâi mǎi khá?', meaning: 'Can I scan to pay?' } },
         ],
         harder: [
@@ -16698,7 +16942,7 @@
         standard: [
           { itemId: 'ST_phii_driver', partner: { script: 'สวัสดีครับ ไปไหนครับ?', spoken: 'sà-wàt-dii kháp, bpai nǎi kháp?', meaning: 'Hello! Where to?' }, user: { script: 'พี่คะ ไปสุขุมวิทได้ไหมคะ?', spoken: 'phîi khá, bpai sù-khǔm-wít dâi mǎi khá?', meaning: 'Driver, can you go to Sukhumvit?' } },
           { itemId: 'ST_poet_meter', partner: { script: 'ได้ครับ ขึ้นมาเลยครับ', spoken: 'dâi kháp, khɯ̂n maa ləəi kháp', meaning: 'I can, hop in.' }, user: { script: 'ขอบคุณค่ะ เปิดมิเตอร์ด้วยนะคะ', spoken: 'khɔ̀ɔp-khun khâ, bpə̀ət mí-dtə̂ə dûai ná khá', meaning: 'Thank you. Turn on the meter, please.' } },
-          { itemId: 'ST_yuu_thii_nai', isSpiral: true, partner: { script: 'เปิดแล้วครับ โรงแรมอยู่ที่ไหนครับ?', spoken: 'bpə̀ət lɛ́ɛo kháp, roong-rɛɛm yùu thîi-nǎi kháp?', meaning: "It's on. Where is the hotel?" }, user: { script: 'อยู่สุขุมวิทซอยสิบเอ็ดค่ะ', spoken: 'yùu sù-khǔm-wít sɔɔi sìp-èt khâ', meaning: "It's on Sukhumvit Soi 11." } },
+          { itemId: 'ST_yuu_thii_nai', isSpiral: true, partner: { script: "เปิดแล้วครับ ที่พักอยู่ที่ไหนครับ?", spoken: "bpə̀ət lɛ́ɛo kháp, thîi-phák yùu thîi-nǎi kháp?", meaning: "It's on. Where is the place you're staying?" }, user: { script: 'อยู่สุขุมวิทซอยสิบเอ็ดค่ะ', spoken: 'yùu sù-khǔm-wít sɔɔi sìp-èt khâ', meaning: "It's on Sukhumvit Soi 11." } },
         ],
         harder: [
           { itemId: 'ST_phii_driver', partner: { script: 'สวัสดีครับ ไปไหนครับ?', spoken: 'sà-wàt-dii kháp, bpai nǎi kháp?', meaning: 'Hello! Where to?' }, user: { script: 'พี่คะ ไปสุขุมวิทซอยสิบเอ็ดค่ะ ไปส่งหน้าโรงแรมได้ไหมคะ?', spoken: 'phîi khá, bpai sù-khǔm-wít sɔɔi sìp-èt khâ, bpai sòng nâa roong-rɛɛm dâi mǎi khá?', meaning: 'Driver, Sukhumvit Soi 11 please. Can you drop me in front of the hotel?' } },
@@ -16719,47 +16963,47 @@
         easier: [
           { itemId: 'ST_trong_bpai', partner: { script: 'แยกนี้ตรงไปไหมครับ?', spoken: 'yɛ̂ɛk níi dtrong bpai mǎi kháp?', meaning: 'Straight on at this junction?' }, user: { script: 'ตรงไปค่ะ', spoken: 'dtrong bpai khâ', meaning: 'Straight on.' } },
           { itemId: 'ST_liao_sai', partner: { script: 'ข้างหน้าเลี้ยวซ้ายไหมครับ?', spoken: 'khâang-nâa líao sáai mǎi kháp?', meaning: 'Turn left up ahead?' }, user: { script: 'เลี้ยวซ้ายค่ะ', spoken: 'líao sáai khâ', meaning: 'Turn left.' } },
-          { itemId: 'ST_liao_kwaa', partner: { script: 'ซอยนี้เลี้ยวซ้ายอีกไหมครับ?', spoken: 'sɔɔi níi líao sáai ìik mǎi kháp?', meaning: 'Left again at this soi?' }, user: { script: 'ไม่ค่ะ เลี้ยวขวาค่ะ', spoken: 'mâi khâ, líao khwǎa khâ', meaning: 'No, turn right.' } },
+          { itemId: 'ST_liao_kwaa', partner: { script: 'ซอยนี้เลี้ยวซ้ายอีกไหมครับ?', spoken: 'sɔɔi níi líao sáai ìik mǎi kháp?', meaning: 'Left again at this side street?' }, user: { script: 'ไม่ค่ะ เลี้ยวขวาค่ะ', spoken: 'mâi khâ, líao khwǎa khâ', meaning: 'No, turn right.' } },
         ],
         standard: [
           { itemId: 'ST_trong_bpai', partner: { script: 'แยกนี้ตรงไปหรือเลี้ยวซ้ายครับ?', spoken: 'yɛ̂ɛk níi dtrong bpai rɯ̌ɯ líao sáai kháp?', meaning: 'At this junction, straight on or turn left?' }, user: { script: 'ตรงไปค่ะ', spoken: 'dtrong bpai khâ', meaning: 'Straight on.' } },
           { itemId: 'ST_liao_sai', partner: { script: 'ข้างหน้าเลี้ยวซ้ายใช่ไหมครับ?', spoken: 'khâang-nâa líao sáai châi mǎi kháp?', meaning: 'Turn left up ahead, right?' }, user: { script: 'ใช่ค่ะ เลี้ยวซ้ายค่ะ', spoken: 'châi khâ, líao sáai khâ', meaning: 'Yes, turn left.' } },
-          { itemId: 'ST_liao_kwaa', partner: { script: 'ถึงซอยแล้ว เลี้ยวซ้ายอีกไหมครับ?', spoken: 'thɯ̌ng sɔɔi lɛ́ɛo, líao sáai ìik mǎi kháp?', meaning: "We're at the soi. Left again?" }, user: { script: 'ไม่เลี้ยวซ้ายค่ะ เลี้ยวขวาค่ะ', spoken: 'mâi líao sáai khâ, líao khwǎa khâ', meaning: 'Not left. Turn right.' } },
+          { itemId: 'ST_liao_kwaa', partner: { script: 'ถึงซอยแล้ว เลี้ยวซ้ายอีกไหมครับ?', spoken: 'thɯ̌ng sɔɔi lɛ́ɛo, líao sáai ìik mǎi kháp?', meaning: "We're at the side street. Left again?" }, user: { script: 'ไม่เลี้ยวซ้ายค่ะ เลี้ยวขวาค่ะ', spoken: 'mâi líao sáai khâ, líao khwǎa khâ', meaning: 'Not left. Turn right.' } },
         ],
         harder: [
           { itemId: 'ST_trong_bpai', partner: { script: 'ถึงแยกไฟแดงแล้วครับ ไปทางไหนต่อครับ?', spoken: 'thɯ̌ng yɛ̂ɛk fai-dɛɛng lɛ́ɛo kháp, bpai thaang nǎi dtɔ̀ɔ kháp?', meaning: "We're at the traffic lights. Which way next?" }, user: { script: 'ตรงไปก่อนค่ะ ผ่านไฟแดงไปเลย', spoken: 'dtrong bpai gɔ̀ɔn khâ, phàan fai-dɛɛng bpai ləəi', meaning: 'Straight on first, right through the lights.' } },
           { itemId: 'ST_liao_sai', partner: { script: 'ข้างหน้าเลี้ยวซ้ายหรือเลี้ยวขวาครับ?', spoken: 'khâang-nâa líao sáai rɯ̌ɯ líao khwǎa kháp?', meaning: 'Up ahead, left or right?' }, user: { script: 'เลี้ยวซ้ายค่ะ เข้าเลนซ้ายได้เลยนะคะ', spoken: 'líao sáai khâ, khâo leen sáai dâi ləəi ná khá', meaning: 'Turn left. You can get in the left lane now.' } },
           { itemId: 'ST_liao_kwaa', partner: { script: 'พ้นสะพานแล้ว เลี้ยวซ้ายอีกไหมครับ?', spoken: 'phón sà-phaan lɛ́ɛo, líao sáai ìik mǎi kháp?', meaning: "We're past the bridge. Left again?" }, user: { script: 'ไม่เลี้ยวซ้ายแล้วค่ะ เลี้ยวขวาตรงเซเว่นค่ะ', spoken: 'mâi líao sáai lɛ́ɛo khâ, líao khwǎa dtrong see-wên khâ', meaning: 'No more lefts. Turn right at the 7-Eleven.' } },
-          { itemId: 'ST_trong_bpai', partner: { script: 'เลี้ยวขวาแล้วตรงไปสุดซอยเลยใช่ไหมครับ?', spoken: 'líao khwǎa lɛ́ɛo dtrong bpai sùt sɔɔi ləəi châi mǎi kháp?', meaning: 'Turn right, then straight to the end of the soi, right?' }, user: { script: 'ใช่ค่ะ ตรงไปอีกหน่อยก็ถึงแล้วค่ะ', spoken: 'châi khâ, dtrong bpai ìik nɔ̀i gɔ̂ɔ thɯ̌ng lɛ́ɛo khâ', meaning: "Yes. A little further straight on and we're there." } },
+          { itemId: 'ST_trong_bpai', partner: { script: 'เลี้ยวขวาแล้วตรงไปสุดซอยเลยใช่ไหมครับ?', spoken: 'líao khwǎa lɛ́ɛo dtrong bpai sùt sɔɔi ləəi châi mǎi kháp?', meaning: 'Turn right, then straight to the end of the side street, right?' }, user: { script: 'ใช่ค่ะ ตรงไปอีกหน่อยก็ถึงแล้วค่ะ', spoken: 'châi khâ, dtrong bpai ìik nɔ̀i gɔ̂ɔ thɯ̌ng lɛ́ɛo khâ', meaning: "Yes. A little further straight on and we're there." } },
         ],
         overdrive: [
           { itemId: 'ST_trong_bpai', partner: { script: 'ถึงแยกอโศกแล้วครับ ตรงไปหรือเลี้ยวดีครับ?', spoken: 'thɯ̌ng yɛ̂ɛk à-sòok lɛ́ɛo kháp, dtrong bpai rɯ̌ɯ líao dii kháp?', meaning: "We're at Asok junction. Straight on or turn?" }, user: { script: 'ตรงไปก่อนค่ะ แล้วค่อยเลี้ยวตรงแยกหน้า', spoken: 'dtrong bpai gɔ̀ɔn khâ, lɛ́ɛo khɔ̂i líao dtrong yɛ̂ɛk nâa', meaning: 'Straight on first, then turn at the next junction.' } },
-          { itemId: 'ST_liao_sai', partner: { script: 'แยกหน้าแล้วครับ เลี้ยวซ้ายเข้าซอยเลยไหมครับ?', spoken: 'yɛ̂ɛk nâa lɛ́ɛo kháp, líao sáai khâo sɔɔi ləəi mǎi kháp?', meaning: "Here's the next junction. Left into the soi?" }, user: { script: 'เลี้ยวซ้ายเลยค่ะ ซอยที่มีเซเว่นอยู่ปากซอยนะคะ', spoken: 'líao sáai ləəi khâ, sɔɔi thîi mii see-wên yùu bpàak sɔɔi ná khá', meaning: 'Turn left here, the soi with the 7-Eleven at its mouth.' } },
-          { itemId: 'ST_liao_kwaa', partner: { script: 'เข้าซอยแล้วครับ ข้างหน้ามีสองทาง เลี้ยวซ้ายอีกไหมครับ?', spoken: 'khâo sɔɔi lɛ́ɛo kháp, khâang-nâa mii sɔ̌ɔng thaang, líao sáai ìik mǎi kháp?', meaning: "We're in the soi. It forks ahead. Left again?" }, user: { script: 'ไม่เลี้ยวซ้ายค่ะ ต้องเลี้ยวขวา ระวังมอเตอร์ไซค์ด้วยนะคะ', spoken: 'mâi líao sáai khâ, dtɔ̂ng líao khwǎa, rá-wang mɔɔ-dtəə-sai dûai ná khá', meaning: 'Not left. You have to turn right. Watch out for motorbikes.' } },
+          { itemId: 'ST_liao_sai', partner: { script: 'แยกหน้าแล้วครับ เลี้ยวซ้ายเข้าซอยเลยไหมครับ?', spoken: 'yɛ̂ɛk nâa lɛ́ɛo kháp, líao sáai khâo sɔɔi ləəi mǎi kháp?', meaning: "Here's the next junction. Left into the side street?" }, user: { script: 'เลี้ยวซ้ายเลยค่ะ ซอยที่มีเซเว่นอยู่ปากซอยนะคะ', spoken: 'líao sáai ləəi khâ, sɔɔi thîi mii see-wên yùu bpàak sɔɔi ná khá', meaning: 'Turn left here, the side street with the 7-Eleven on the corner.' } },
+          { itemId: 'ST_liao_kwaa', partner: { script: 'เข้าซอยแล้วครับ ข้างหน้ามีสองทาง เลี้ยวซ้ายอีกไหมครับ?', spoken: 'khâo sɔɔi lɛ́ɛo kháp, khâang-nâa mii sɔ̌ɔng thaang, líao sáai ìik mǎi kháp?', meaning: "We're in the side street. It forks ahead. Left again?" }, user: { script: 'ไม่เลี้ยวซ้ายค่ะ ต้องเลี้ยวขวา ระวังมอเตอร์ไซค์ด้วยนะคะ', spoken: 'mâi líao sáai khâ, dtɔ̂ng líao khwǎa, rá-wang mɔɔ-dtəə-sai dûai ná khá', meaning: 'Not left. You have to turn right. Watch out for motorbikes.' } },
           { itemId: 'ST_trong_bpai', partner: { script: 'โอเคครับ แล้วตรงไปตามทางนี้เลยใช่ไหม?', spoken: 'oo-khee kháp, lɛ́ɛo dtrong bpai dtaam thaang níi ləəi châi mǎi?', meaning: 'Okay. Then straight along this road, right?' }, user: { script: 'ใช่ค่ะ ตรงไปอีกนิดเดียว ตึกสีขาวทางขวานั่นแหละค่ะ', spoken: 'châi khâ, dtrong bpai ìik nít diao, dtɯ̀k sǐi khǎao thaang khwǎa nân lɛ̀ khâ', meaning: "Yes. Just a little further straight on, it's that white building on the right." } },
         ]
       },
       // Scene: the end of the taxi ride. Partner = male taxi driver (ครับ). Order: into the soi, a bit further, stop here, get out.
       s3_n3: {
         easier: [
-          { itemId: 'ST_soi_nii', partner: { script: 'ซอยนี้ใช่ไหมครับ?', spoken: 'sɔɔi níi châi mǎi kháp?', meaning: 'This soi, right?' }, user: { script: 'ใช่ค่ะ เข้าซอยนี้ค่ะ', spoken: 'châi khâ, khâo sɔɔi níi khâ', meaning: 'Yes, into this soi.' } },
+          { itemId: 'ST_soi_nii', partner: { script: 'ซอยนี้ใช่ไหมครับ?', spoken: 'sɔɔi níi châi mǎi kháp?', meaning: 'This side street, right?' }, user: { script: 'ใช่ค่ะ เข้าซอยนี้ค่ะ', spoken: 'châi khâ, khâo sɔɔi níi khâ', meaning: 'Yes, into this side street.' } },
           { itemId: 'ST_khaang_naa', partner: { script: 'จอดตรงไหนครับ?', spoken: 'jɔ̀ɔt dtrong nǎi kháp?', meaning: 'Where shall I stop?' }, user: { script: 'จอดข้างหน้าค่ะ', spoken: 'jɔ̀ɔt khâang-nâa khâ', meaning: 'Stop up ahead.' } },
           { itemId: 'ST_yut_trong_nii', partner: { script: 'ตรงนี้ได้ไหมครับ?', spoken: 'dtrong níi dâi mǎi kháp?', meaning: 'Is right here okay?' }, user: { script: 'ได้ค่ะ จอดตรงนี้ค่ะ', spoken: 'dâi khâ, jɔ̀ɔt dtrong níi khâ', meaning: 'Yes. Stop right here.' } },
         ],
         standard: [
-          { itemId: 'ST_soi_nii', partner: { script: 'ซอยนี้ใช่ไหมครับ?', spoken: 'sɔɔi níi châi mǎi kháp?', meaning: 'This soi, right?' }, user: { script: 'ใช่ค่ะ เข้าซอยนี้ค่ะ', spoken: 'châi khâ, khâo sɔɔi níi khâ', meaning: 'Yes, into this soi.' } },
+          { itemId: 'ST_soi_nii', partner: { script: 'ซอยนี้ใช่ไหมครับ?', spoken: 'sɔɔi níi châi mǎi kháp?', meaning: 'This side street, right?' }, user: { script: 'ใช่ค่ะ เข้าซอยนี้ค่ะ', spoken: 'châi khâ, khâo sɔɔi níi khâ', meaning: 'Yes, into this side street.' } },
           { itemId: 'ST_khaang_naa', partner: { script: 'จอดหน้าตึกนี้ไหมครับ?', spoken: 'jɔ̀ɔt nâa dtɯ̀k níi mǎi kháp?', meaning: 'Stop in front of this building?' }, user: { script: 'ไม่จอดค่ะ ไปข้างหน้าอีกหน่อยค่ะ', spoken: 'mâi jɔ̀ɔt khâ, bpai khâang-nâa ìik nɔ̀i khâ', meaning: 'Not here. A little further ahead.' } },
           { itemId: 'ST_yut_trong_nii', partner: { script: 'ตรงนี้ได้ไหมครับ?', spoken: 'dtrong níi dâi mǎi kháp?', meaning: 'Is right here okay?' }, user: { script: 'ได้ค่ะ จอดตรงนี้ค่ะ', spoken: 'dâi khâ, jɔ̀ɔt dtrong níi khâ', meaning: 'Yes. Stop right here.' } },
           { itemId: 'ST_song_thii_nii', partner: { script: 'ถึงแล้วครับ', spoken: 'thɯ̌ng lɛ́ɛo kháp', meaning: 'Here we are.' }, user: { script: 'ลงตรงนี้ค่ะ ขอบคุณค่ะ', spoken: 'long dtrong níi khâ, khɔ̀ɔp-khun khâ', meaning: "I'll get out here. Thank you." } },
         ],
         harder: [
-          { itemId: 'ST_soi_nii', partner: { script: 'ซอยไหนครับ ซอยนี้ใช่ไหม?', spoken: 'sɔɔi nǎi kháp, sɔɔi níi châi mǎi?', meaning: 'Which soi? This one, right?' }, user: { script: 'ใช่ค่ะ เข้าซอยนี้เลยค่ะ', spoken: 'châi khâ, khâo sɔɔi níi ləəi khâ', meaning: 'Yes, straight into this soi.' } },
+          { itemId: 'ST_soi_nii', partner: { script: 'ซอยไหนครับ ซอยนี้ใช่ไหม?', spoken: 'sɔɔi nǎi kháp, sɔɔi níi châi mǎi?', meaning: 'Which side street? This one, right?' }, user: { script: 'ใช่ค่ะ เข้าซอยนี้เลยค่ะ', spoken: 'châi khâ, khâo sɔɔi níi ləəi khâ', meaning: 'Yes, straight into this side street.' } },
           { itemId: 'ST_khaang_naa', partner: { script: 'จอดหน้าตึกนี้ หรือไปอีกหน่อยครับ?', spoken: 'jɔ̀ɔt nâa dtɯ̀k níi, rɯ̌ɯ bpai ìik nɔ̀i kháp?', meaning: 'Stop in front of this building, or go a bit further?' }, user: { script: 'เลยไปจอดข้างหน้าอีกนิดค่ะ ตรงหน้าเซเว่น', spoken: 'ləəi bpai jɔ̀ɔt khâang-nâa ìik nít khâ, dtrong nâa see-wên', meaning: 'Go on and stop a bit further ahead, in front of the 7-Eleven.' } },
           { itemId: 'ST_yut_trong_nii', partner: { script: 'หน้าเซเว่นรถจอดเต็มเลยครับ จอดตรงไหนดี?', spoken: 'nâa see-wên rót jɔ̀ɔt dtem ləəi kháp, jɔ̀ɔt dtrong nǎi dii?', meaning: "It's full of parked cars in front of the 7-Eleven. Where shall I stop?" }, user: { script: 'งั้นจอดตรงนี้ได้เลยค่ะ ชิดซ้ายหน่อยนะคะ', spoken: 'ngán jɔ̀ɔt dtrong níi dâi ləəi khâ, chít sáai nɔ̀i ná khá', meaning: 'Then just stop right here. Pull in to the left a bit, please.' } },
           { itemId: 'ST_song_thii_nii', partner: { script: 'ได้ครับ ถึงแล้วครับ แปดสิบห้าบาท', spoken: 'dâi kháp, thɯ̌ng lɛ́ɛo kháp, bpɛ̀ɛt-sìp-hâa bàat', meaning: 'Sure. Here we are, 85 baht.' }, user: { script: 'ลงตรงนี้เลยค่ะ นี่ค่ะร้อยนึง ไม่ต้องทอนนะคะ', spoken: 'long dtrong níi ləəi khâ, nîi khâ rɔ́ɔi nɯng, mâi dtɔ̂ng thɔɔn ná khá', meaning: "I'll get out right here. Here's a hundred, keep the change." } },
         ],
         overdrive: [
-          { itemId: 'ST_soi_nii', partner: { script: 'ใกล้ถึงแล้วนะครับ ซอยนี้ทางซ้ายใช่ไหม?', spoken: 'glâi thɯ̌ng lɛ́ɛo ná kháp, sɔɔi níi thaang sáai châi mǎi?', meaning: 'Nearly there. This soi on the left, right?' }, user: { script: 'ใช่ค่ะ เข้าซอยนี้ได้เลย แต่ซอยแคบหน่อยนะคะ', spoken: 'châi khâ, khâo sɔɔi níi dâi ləəi, dtɛ̀ɛ sɔɔi khɛ̂ɛp nɔ̀i ná khá', meaning: "Yes, go right into this soi, though it's a bit narrow." } },
+          { itemId: 'ST_soi_nii', partner: { script: 'ใกล้ถึงแล้วนะครับ ซอยนี้ทางซ้ายใช่ไหม?', spoken: 'glâi thɯ̌ng lɛ́ɛo ná kháp, sɔɔi níi thaang sáai châi mǎi?', meaning: 'Nearly there. This side street on the left, right?' }, user: { script: 'ใช่ค่ะ เข้าซอยนี้ได้เลย แต่ซอยแคบหน่อยนะคะ', spoken: 'châi khâ, khâo sɔɔi níi dâi ləəi, dtɛ̀ɛ sɔɔi khɛ̂ɛp nɔ̀i ná khá', meaning: "Yes, go right into this side street, though it's a bit narrow." } },
           { itemId: 'ST_khaang_naa', partner: { script: 'ข้างหน้ามีป้ายรถเมล์กับหน้าคอนโด จอดตรงไหนดีครับ?', spoken: 'khâang-nâa mii bpâai rót-mee gàp nâa khɔn-doo, jɔ̀ɔt dtrong nǎi dii kháp?', meaning: "Ahead there's a bus stop and the condo front. Where shall I stop?" }, user: { script: 'เลยป้ายรถเมล์ไปจอดข้างหน้าค่ะ ตรงป้ายจอดไม่ได้', spoken: 'ləəi bpâai rót-mee bpai jɔ̀ɔt khâang-nâa khâ, dtrong bpâai jɔ̀ɔt mâi dâi', meaning: "Go past the bus stop and pull over up ahead. You can't stop at the bus stop." } },
           { itemId: 'ST_yut_trong_nii', partner: { script: 'หน้าคอนโดแล้วครับ ชิดซ้ายตรงนี้เลยไหม?', spoken: 'nâa khɔn-doo lɛ́ɛo kháp, chít sáai dtrong níi ləəi mǎi?', meaning: "We're in front of the condo. Pull in on the left right here?" }, user: { script: 'ได้ค่ะ จอดตรงนี้เลยค่ะพี่ หน้าตึกพอดีเลย', spoken: 'dâi khâ, jɔ̀ɔt dtrong níi ləəi khâ phîi, nâa dtɯ̀k phɔɔ-dii ləəi', meaning: "Yes, stop right here. It's exactly in front of the building." } },
           { itemId: 'ST_song_thii_nii', partner: { script: 'ตรงนี้นะครับ มิเตอร์แปดสิบห้าบาท', spoken: 'dtrong níi ná kháp, mí-dtə̂ə bpɛ̀ɛt-sìp-hâa bàat', meaning: 'Right here then. The meter says 85 baht.' }, user: { script: 'ค่ะ ลงตรงนี้แหละค่ะ ไม่ต้องเข้าไปข้างใน เดี๋ยวกลับรถยาก', spoken: 'khâ, long dtrong níi lɛ̀ khâ, mâi dtɔ̂ng khâo bpai khâang-nai, dǐao glàp rót yâak', meaning: "Yes, I'll get out right here. No need to drive in, it's hard to turn around." } },
@@ -16775,7 +17019,7 @@
         ],
         standard: [
           { itemId: 'ST_arai', partner: { script: 'เที่ยงแล้ว หิวมากเลย ไปกินข้าวกันไหม?', spoken: 'thîang lɛ́ɛo, hǐu mâak ləəi, bpai gin khâao gan mǎi?', meaning: "It's noon and I'm starving. Shall we go and eat?" }, user: { script: 'ไปสิ วันนี้กินอะไรดี?', spoken: 'bpai sì, wan-níi gin à-lai dii?', meaning: 'Sure. What shall we eat today?' } },
-          { itemId: 'ST_khrap', partner: { script: 'ไปกินก๋วยเตี๋ยวปากซอยกัน เดี๋ยวเราสั่งให้นะคับ', spoken: 'bpai gin gǔai-dtǐao bpàak sɔɔi gan, dǐao rao sàng hâi ná kháp', meaning: "Let's get noodles at the mouth of the soi. I'll order for you." }, user: { script: 'ได้ค่ะ ขอบคุณค่ะ', spoken: 'dâi khâ, khɔ̀ɔp-khun khâ', meaning: 'Okay, thank you.' } },
+          { itemId: 'ST_khrap', partner: { script: 'ไปกินก๋วยเตี๋ยวปากซอยกัน เดี๋ยวเราสั่งให้นะคับ', spoken: 'bpai gin gǔai-dtǐao bpàak sɔɔi gan, dǐao rao sàng hâi ná kháp', meaning: "Let's get noodles at the start of the side street. I'll order for you." }, user: { script: 'ได้ค่ะ ขอบคุณค่ะ', spoken: 'dâi khâ, khɔ̀ɔp-khun khâ', meaning: 'Okay, thank you.' } },
           { itemId: 'ST_aroi_aloi', partner: { script: 'ลองชิมดูสิ น้ำซุปอร่อยไหม?', spoken: 'lɔɔng chim duu sì, nám-súp à-lɔ̀i mǎi?', meaning: 'Have a taste. Is the broth good?' }, user: { script: 'อร่อย! อร่อยมากเลย', spoken: 'à-lɔ̀i! à-lɔ̀i mâak ləəi', meaning: 'It is! Really tasty.' } },
         ],
         harder: [
@@ -16812,7 +17056,7 @@
         ],
         overdrive: [
           { itemId: 'ST_reu_plao', partner: { script: 'บ่ายนี้ไม่มีประชุมแล้ว สบายเลย', spoken: 'bàai níi mâi mii bprà-chum lɛ́ɛo, sà-baai ləəi', meaning: 'No more meetings this afternoon. Easy day.' }, user: { script: 'ดีจัง เย็นนี้ว่างป่าว ไปกินหมูกระทะกัน เราอยากกินมาทั้งอาทิตย์แล้ว', spoken: 'dii jang, yen níi wâang bpàao, bpai gin mǔu-grà-thá gan, rao yàak gin maa tháng aa-thít lɛ́ɛo', meaning: "Nice. Are you free this evening? Let's go for Thai barbecue, I've wanted it all week." } },
-          { itemId: 'ST_reu_plao', partner: { script: 'ว่างสิ ไปร้านเดิมป่าว?', spoken: 'wâang sì, bpai ráan dəəm bpàao?', meaning: "Sure I'm free. The usual place?" }, user: { script: 'ร้านเดิมคนเยอะไป ลองร้านใหม่ตรงปากซอยป่าว เห็นว่าเพิ่งเปิด', spoken: 'ráan dəəm khon yə́ bpai, lɔɔng ráan mài dtrong bpàak sɔɔi bpàao, hěn wâa phə̂ng bpə̀ət', meaning: 'The usual place is too crowded. Shall we try the new one at the mouth of the soi? I hear it just opened.' } },
+          { itemId: 'ST_reu_plao', partner: { script: 'ว่างสิ ไปร้านเดิมป่าว?', spoken: 'wâang sì, bpai ráan dəəm bpàao?', meaning: "Sure I'm free. The usual place?" }, user: { script: 'ร้านเดิมคนเยอะไป ลองร้านใหม่ตรงปากซอยป่าว เห็นว่าเพิ่งเปิด', spoken: 'ráan dəəm khon yə́ bpai, lɔɔng ráan mài dtrong bpàak sɔɔi bpàao, hěn wâa phə̂ng bpə̀ət', meaning: 'The usual place is too crowded. Shall we try the new one at the start of the side street? I hear it just opened.' } },
           { itemId: 'ST_yang_nan', partner: { script: 'เอาสิ แต่ร้านนั้นไม่รับจองนะ ต้องไปรอคิวเอง', spoken: 'ao sì, dtɛ̀ɛ ráan nán mâi ráp jɔɔng ná, dtɔ̂ng bpai rɔɔ khiu eeng', meaning: "Let's. But that place doesn't take bookings, you have to queue." }, user: { script: 'งั้นเราไปก่อนหกโมงดีกว่า จะได้ไม่ต้องรอนาน', spoken: 'ngán rao bpai gɔ̀ɔn hòk moong dii gwàa, jà dâi mâi dtɔ̂ng rɔɔ naan', meaning: "Then we'd better go before six, so we don't have to wait long." } },
           { itemId: 'ST_yang_nii', partner: { script: 'ถึงแล้ว เตาย่างมันเปิดยังไงอ่ะ กดไม่ติดเลย', spoken: 'thɯ̌ng lɛ́ɛo, dtao yâang man bpə̀ət yang-ngai à, gòt mâi dtìt ləəi', meaning: "We're here. How does this grill turn on? It won't light at all." }, user: { script: 'ทำงี้สิ กดค้างไว้สามวินาทีแล้วค่อยหมุน เห็นไหม ติดแล้ว', spoken: 'tham ngíi sì, gòt kháang wái sǎam wí-naa-thii lɛ́ɛo khɔ̂i mǔn, hěn mǎi, dtìt lɛ́ɛo', meaning: "Do it like this. Hold it down for three seconds, then turn. See? It's lit." } },
           { itemId: 'ST_yang_nan', partner: { script: 'เก่งจัง ข้างนอกฝนตกหนักเลย กลับตอนนี้เปียกแน่', spoken: 'gèng jang, khâang-nɔ̂ɔk fǒn dtòk nàk ləəi, glàp dtɔɔn-níi bpìak nɛ̂ɛ', meaning: "Nice one. It's pouring outside. If we leave now we'll get soaked." }, user: { script: 'งั้นนั่งกินต่ออีกหน่อย รอฝนซาแล้วค่อยกลับ', spoken: 'ngán nâng gin dtɔ̀ɔ ìik nɔ̀i, rɔɔ fǒn saa lɛ́ɛo khɔ̂i glàp', meaning: "Then let's sit and eat a bit longer, and go once the rain eases." } },
@@ -16828,13 +17072,13 @@
         standard: [
           { itemId: 'ST_baep_nueng', partner: { script: 'รถมาแล้ว เสร็จยัง?', spoken: 'rót maa lɛ́ɛo, sèt yang?', meaning: 'The car is here. Ready yet?' }, user: { script: 'ยัง แป๊บนึงนะ', spoken: 'yang, bpɛ́p-nɯng ná', meaning: 'Not yet. One sec.' } },
           { itemId: 'ST_tham_mai', partner: { script: 'เร็วๆ นะ วันนี้ไม่ไปร้านก๋วยเตี๋ยวแล้ว', spoken: 'reo-reo ná, wan-níi mâi bpai ráan gǔai-dtǐao lɛ́ɛo', meaning: "Hurry up. We're not going to the noodle shop today after all." }, user: { script: 'ทำไมอ่ะ?', spoken: 'tham-mai à?', meaning: 'Why?' } },
-          { itemId: 'ST_chai_pa', partner: { script: 'ร้านปิด ไปร้านกาแฟปากซอยกัน', spoken: 'ráan bpìt, bpai ráan gaa-fɛɛ bpàak sɔɔi gan', meaning: "It's closed. Let's go to the coffee shop at the mouth of the soi." }, user: { script: 'ร้านที่เปิดใหม่ใช่ป่ะ? ไปสิ', spoken: 'ráan thîi bpə̀ət mài châi bpà? bpai sì', meaning: "The one that just opened, right? Let's go." } },
+          { itemId: 'ST_chai_pa', partner: { script: 'ร้านปิด ไปร้านกาแฟปากซอยกัน', spoken: 'ráan bpìt, bpai ráan gaa-fɛɛ bpàak sɔɔi gan', meaning: "It's closed. Let's go to the coffee shop at the start of the side street." }, user: { script: 'ร้านที่เปิดใหม่ใช่ป่ะ? ไปสิ', spoken: 'ráan thîi bpə̀ət mài châi bpà? bpai sì', meaning: "The one that just opened, right? Let's go." } },
         ],
         harder: [
           { itemId: 'ST_baep_nueng', partner: { script: 'แท็กซี่มาจอดรอหน้าคอนโดแล้ว เสร็จยัง?', spoken: 'thɛ́k-sîi maa jɔ̀ɔt rɔɔ nâa khɔn-doo lɛ́ɛo, sèt yang?', meaning: 'The taxi is waiting in front of the condo. Ready yet?' }, user: { script: 'ยังเลย แป๊บนึงนะ กำลังลงลิฟต์', spoken: 'yang ləəi, bpɛ́p-nɯng ná, gam-lang long líp', meaning: "Not yet. One sec, I'm coming down in the lift." } },
           { itemId: 'ST_tham_mai', partner: { script: 'โอเค แต่วันนี้เราไม่ไปกินก๋วยเตี๋ยวร้านนั้นแล้วนะ', spoken: 'oo-khee, dtɛ̀ɛ wan-níi rao mâi bpai gin gǔai-dtǐao ráan nán lɛ́ɛo ná', meaning: "Okay. But we're not going to that noodle place today after all." }, user: { script: 'ทำไมอ่ะ ร้านปิดเหรอ?', spoken: 'tham-mai à, ráan bpìt rə̌ə?', meaning: 'Why? Is it closed?' } },
-          { itemId: 'ST_chai_pa', partner: { script: 'ใช่ ปิดวันจันทร์ ไปร้านกาแฟเปิดใหม่ปากซอยแทน', spoken: 'châi, bpìt wan jan, bpai ráan gaa-fɛɛ bpə̀ət mài bpàak sɔɔi thɛɛn', meaning: "Yes, it's closed on Mondays. Let's go to the new coffee shop at the mouth of the soi instead." }, user: { script: 'ร้านที่มีเค้กมะพร้าวใช่ป่ะ เราอยากไปพอดีเลย', spoken: 'ráan thîi mii khéek má-phráao châi bpà, rao yàak bpai phɔɔ-dii ləəi', meaning: "The one with the coconut cake, right? I've been wanting to go." } },
-          { itemId: 'ST_yang_nan', isSpiral: true, partner: { script: 'ใช่ ร้านนั้นแหละ แต่แดดร้อนมาก เดินไม่ไหว', spoken: 'châi, ráan nán lɛ̀, dtɛ̀ɛ dɛ̀ɛt rɔ́ɔn mâak, dəən mâi wǎi', meaning: "Yes, that one. But the sun is scorching, I can't face walking." }, user: { script: 'งั้นนั่งแท็กซี่ไปเลย ใกล้แค่นี้เอง', spoken: 'ngán nâng thɛ́k-sîi bpai ləəi, glâi khɛ̂ɛ níi eeng', meaning: "Then let's just take the taxi. It's so close anyway." } },
+          { itemId: 'ST_chai_pa', partner: { script: 'ใช่ ปิดวันจันทร์ ไปร้านกาแฟเปิดใหม่ปากซอยแทน', spoken: 'châi, bpìt wan jan, bpai ráan gaa-fɛɛ bpə̀ət mài bpàak sɔɔi thɛɛn', meaning: "Yes, it's closed on Mondays. Let's go to the new coffee shop at the start of the side street instead." }, user: { script: 'ร้านที่มีเค้กมะพร้าวใช่ป่ะ เราอยากไปพอดีเลย', spoken: 'ráan thîi mii khéek má-phráao châi bpà, rao yàak bpai phɔɔ-dii ləəi', meaning: "The one with the coconut cake, right? I've been wanting to go." } },
+          { itemId: 'ST_yang_nan', isSpiral: true, partner: { script: 'ใช่ ร้านนั้นแหละ แต่แดดร้อนมาก เดินไม่ไหว', spoken: 'châi, ráan nán lɛ̀, dtɛ̀ɛ dɛ̀ɛt rɔ́ɔn mâak, dəən mâi wǎi', meaning: "Yes, that one. But the sun is scorching, I can't face walking." }, user: { script: "งั้นนั่งแท็กซี่ไปเลย เขารออยู่แล้ว", spoken: "ngán nâng thɛ́k-sîi bpai ləəi, khǎo rɔɔ yùu lɛ́ɛo", meaning: "Then let's take the taxi, he's already waiting." } },
         ],
         overdrive: [
           { itemId: 'ST_baep_nueng', partner: { script: 'แกร็บมาจอดรอหน้าตึกแล้วนะ เสร็จยัง?', spoken: 'grɛ́p maa jɔ̀ɔt rɔɔ nâa dtɯ̀k lɛ́ɛo ná, sèt yang?', meaning: 'The Grab is waiting out front. Ready yet?' }, user: { script: 'ยังเลย แป๊บนึงนะ ขอหยิบกระเป๋าแป๊บเดียว เดี๋ยวลงไป', spoken: 'yang ləəi, bpɛ́p-nɯng ná, khɔ̌ɔ yìp grà-bpǎo bpɛ́p diao, dǐao long bpai', meaning: "Not yet. One sec, let me just grab my bag and I'll be down." } },
@@ -16864,7 +17108,7 @@
         ],
         overdrive: [
           { itemId: 'ST_nia', partner: { script: 'โอ้โห วันศุกร์เย็น รถติดไม่ขยับเลยเนี่ย', spoken: 'ôo-hǒo, wan sùk yen, rót dtìt mâi khà-yàp ləəi nîa', meaning: "Wow, Friday evening. The traffic isn't moving at all." }, user: { script: 'นั่นสิ ติดมาครึ่งชั่วโมงแล้วเนี่ย แอร์รถก็ไม่ค่อยเย็นด้วย', spoken: 'nân sì, dtìt maa khrɯ̂ng chûa-moong lɛ́ɛo nîa, ɛɛ rót gɔ̂ɔ mâi khɔ̂i yen dûai', meaning: "I know. We've been stuck for half an hour, and the air-con isn't very cold either." } },
-          { itemId: 'ST_a', partner: { script: 'ลงรถไฟฟ้าแล้วแวะตลาดนัดกันไหมอ่ะ?', spoken: 'long rót-fai-fáa lɛ́ɛo wɛ́ dtà-làat nát gan mǎi à?', meaning: 'Shall we get off the skytrain and stop at the market?' }, user: { script: 'แวะสิ ไหนๆ ก็กลับบ้านไม่ทันแล้วอะ กินข้าวที่นั่นเลย', spoken: 'wɛ́ sì, nǎi-nǎi gɔ̂ɔ glàp bâan mâi than lɛ́ɛo à, gin khâao thîi-nân ləəi', meaning: "Let's. We won't get home in time anyway, so we may as well eat there." } },
+          { itemId: 'ST_a', partner: { script: "งั้นแวะตลาดนัดข้างหน้ากันก่อนไหมอ่ะ?", spoken: "ngán wɛ́ dtà-làat nát khâang-nâa gan gɔ̀ɔn mǎi à?", meaning: "Then shall we stop at the market up ahead first?" }, user: { script: 'แวะสิ ไหนๆ ก็กลับบ้านไม่ทันแล้วอะ กินข้าวที่นั่นเลย', spoken: 'wɛ́ sì, nǎi-nǎi gɔ̂ɔ glàp bâan mâi than lɛ́ɛo à, gin khâao thîi-nân ləəi', meaning: "Let's. We won't get home in time anyway, so we may as well eat there." } },
           { itemId: 'ST_nor', partner: { script: 'เดินชิลๆ ลมเย็นดีจัง ของกินก็เยอะเนาะ', spoken: 'dəən chiu-chiu, lom yen dii jang, khɔ̌ɔng gin gɔ̂ɔ yə́ nɔ́', meaning: 'A relaxed stroll, a nice breeze, and so much food, right?' }, user: { script: 'เยอะจริง เลือกไม่ถูกเลย ร้านหมูปิ้งนั่นน่ากินเนาะ', spoken: 'yə́ jing, lɯ̂ak mâi thùuk ləəi, ráan mǔu-bpîng nân nâa gin nɔ́', meaning: "So much, I can't choose. That grilled pork stall looks good, doesn't it?" } },
           { itemId: 'ST_yang_nan', isSpiral: true, partner: { script: 'ทุ่มนึงแล้ว คนเริ่มเยอะขึ้นเรื่อยๆ เลย', spoken: 'thûm nɯng lɛ́ɛo, khon rə̂əm yə́ khɯ̂n rɯ̂ai-rɯ̂ai ləəi', meaning: "It's 7 pm already. It's getting more and more crowded." }, user: { script: 'งั้นรีบไปซื้อก่อนเลย เดี๋ยวคิวยาว', spoken: 'ngán rîip bpai sɯ́ɯ gɔ̀ɔn ləəi, dǐao khiu yaao', meaning: "Then let's hurry and buy first, before the queue gets long." } },
           { itemId: 'ST_nia', partner: { script: 'ซื้อมาเยอะขนาดนี้ กินหมดเหรอ?', spoken: 'sɯ́ɯ maa yə́ khà-nàat níi, gin mòt rə̌ə?', meaning: 'You bought this much? Can you finish it?' }, user: { script: 'หมดสิ เราหิวมากเนี่ย ตั้งแต่เที่ยงยังไม่ได้กินอะไรเลย', spoken: 'mòt sì, rao hǐu mâak nîa, dtâng-dtɛ̀ɛ thîang yang mâi dâi gin à-rai ləəi', meaning: "Of course. I'm starving. I haven't eaten anything since noon." } },
@@ -16953,7 +17197,7 @@
         easier: [
           { itemId: 'ST_jing_roe', partner: { script: 'เราถูกหวยนะ!', spoken: 'rao thùuk hǔai ná!', meaning: 'I won the lottery!' }, user: { script: 'จริงดิ?!', spoken: 'jing dì?!', meaning: 'Seriously?!' } },
           { itemId: 'ST_ao_di', partner: { script: 'ไปกินไอติมกันไหม เราเลี้ยง', spoken: 'bpai gin ai-dtim gan mǎi, rao líang', meaning: 'Shall we go for ice cream? My treat.' }, user: { script: 'เอาดิ!', spoken: 'ao dì!', meaning: "I'm in!" } },
-          { itemId: 'ST_mai_pen_rai', partner: { script: 'อุ๊ย ขอโทษนะ', spoken: 'úi, khɔ̌ɔ-thôot ná', meaning: 'Oops, sorry.' }, user: { script: 'ไม่เป็นไร', spoken: 'mâi bpen rai', meaning: 'No worries.' } },
+          { itemId: 'ST_mai_pen_rai', partner: { script: "อุ๊ย เดินชนนิดนึง ขอโทษนะ", spoken: "úi, dəən chon nít-nɯng, khɔ̌ɔ-thôot ná", meaning: "Oops, I bumped into you. Sorry." }, user: { script: 'ไม่เป็นไร', spoken: 'mâi bpen rai', meaning: 'No worries.' } },
         ],
         standard: [
           { itemId: 'ST_jing_roe', partner: { script: 'วันนี้เราถูกหวยนะ!', spoken: 'wan-níi rao thùuk hǔai ná!', meaning: 'I won the lottery today!' }, user: { script: 'จริงดิ?! งั้นเลี้ยงข้าวเลย', spoken: 'jing dì?! ngán líang khâao ləəi', meaning: "Seriously?! Then you're buying dinner." } },
@@ -16983,7 +17227,7 @@
         ],
         standard: [
           { itemId: 'ST_ao_ngai_dii', partner: { script: 'อ้าว ร้านปิด', spoken: 'âao, ráan bpìt', meaning: 'Oh, the place is closed.' }, user: { script: 'เอาไงดี?', spoken: 'ao ngai dii?', meaning: 'What shall we do?' } },
-          { itemId: 'ST_ngong_maak', partner: { script: 'ไปร้านริมน้ำกัน เข้าซอยนี้หรือซอยนั้นนะ?', spoken: 'bpai ráan rim nám gan, khâo sɔɔi níi rɯ̌ɯ sɔɔi nán ná?', meaning: "Let's go to the place by the river. Is it this soi or that one?" }, user: { script: 'งงมาก ไม่รู้เลย', spoken: 'ngong mâak, mâi rúu ləəi', meaning: 'So confused. No idea.' } },
+          { itemId: 'ST_ngong_maak', partner: { script: 'ไปร้านริมน้ำกัน เข้าซอยนี้หรือซอยนั้นนะ?', spoken: 'bpai ráan rim nám gan, khâo sɔɔi níi rɯ̌ɯ sɔɔi nán ná?', meaning: "Let's go to the place by the river. Is it this side street or that one?" }, user: { script: 'งงมาก ไม่รู้เลย', spoken: 'ngong mâak, mâi rúu ləəi', meaning: 'So confused. No idea.' } },
           { itemId: 'ST_khoot_dii', partner: { script: 'ถึงแล้ว ร้านนี้เป็นไงบ้าง?', spoken: 'thɯ̌ng lɛ́ɛo, ráan níi bpen ngai bâang?', meaning: "Here we are. How's this place?" }, user: { script: 'โคตรดี! ลมเย็นมาก', spoken: 'khôot dii! lom yen mâak', meaning: 'Insanely good! Such a cool breeze.' } },
           { itemId: 'ST_sut_yoot', partner: { script: 'ลองชิมอันนี้ดู อร่อยไหม?', spoken: 'lɔɔng chim an níi duu, à-rɔ̀i mǎi?', meaning: 'Try this one. Is it good?' }, user: { script: 'อร่อย สุดยอด!', spoken: 'à-rɔ̀i, sùt yɔ̂ɔt!', meaning: 'It is. Awesome!' } },
           { itemId: 'ST_chill_chill', partner: { script: 'วันอาทิตย์นี้ไปเที่ยวไหนไหม?', spoken: 'wan aa-thít níi bpai thîao nǎi mǎi?', meaning: 'Going out anywhere this Sunday?' }, user: { script: 'ไม่ไป อยู่บ้านชิลๆ', spoken: 'mâi bpai, yùu bâan chiu-chiu', meaning: 'No. Chilling at home.' } },
@@ -17028,6 +17272,33 @@
           { itemId: 'ST_phom_chan', partner: { script: 'อีกแป๊บเดียวก็ถึง ผมสั่งอะไรกินก่อนดีกว่า เอาส้มตำด้วยไหม?', spoken: 'ìik bpɛ́p diao gɔ̂ɔ thɯ̌ng, phǒm sàng à-rai gin gɔ̀ɔn dii-gwàa, ao sôm-dtam dûai mǎi?', meaning: 'He’ll be here any minute. I’d better order some food first — want papaya salad too?' }, user: { script: 'เอาค่ะ แต่ฉันกินเผ็ดมากไม่ได้ ขอเผ็ดน้อยนะคะ', spoken: 'ao khâ, dtɛ̀ɛ chǎn gin phèt mâak mâi dâi, khɔ̌ɔ phèt nɔ́ɔi ná khá', meaning: 'Yes please — but I can’t eat very spicy, so make it mild.' } },
           { itemId: 'ST_khong_khrai', partner: { script: 'ได้ เผ็ดน้อย อ้าว มือถือบนเก้าอี้นี่ของเธอใช่ไหม?', spoken: 'dâi, phèt nɔ́ɔi, âao, mɯɯ-thɯ̌ɯ bon gâo-îi nîi khɔ̌ɔng thəə châi mǎi?', meaning: 'OK, mild. Oh — this phone on the chair is yours, right?' }, user: { script: 'ไม่ใช่ของฉันค่ะ ของฉันอยู่ในกระเป๋า แล้วอันนี้ของใครคะ?', spoken: 'mâi châi khɔ̌ɔng chǎn khâ, khɔ̌ɔng chǎn yùu nai grà-bpǎo, lɛ́ɛo an níi khɔ̌ɔng khrai khá?', meaning: 'It’s not mine — mine is in my bag. So whose is this one?' } },
           { itemId: 'ST_nong_staff', isSpiral: true, partner: { script: 'ไม่รู้เหมือนกัน คงเป็นของลูกค้าโต๊ะก่อน เอาไปให้พนักงานดีไหม?', spoken: 'mâi rúu mɯ̌an-gan, khong bpen khɔ̌ɔng lûuk-kháa dtó gɔ̀ɔn, ao bpai hâi phá-nák-ngaan dii mǎi?', meaning: 'No idea either. Probably the last customer’s. Shall we hand it to the staff?' }, user: { script: 'ดีค่ะ น้องคะ มีคนลืมมือถือไว้ที่โต๊ะนี้ค่ะ', spoken: 'dii khâ, nɔ́ɔng khá, mii khon lɯɯm mɯɯ-thɯ̌ɯ wái thîi dtó níi khâ', meaning: 'Good idea. Excuse me — someone left a phone at this table.' } }
+        ]
+      },
+      // Scene: a phone call from Ton
+      s4_c2: {
+        easier: [
+          { itemId: 'ST_tham_arai', partner: { script: "ฮัลโหล ทำอะไรอยู่?", spoken: "han-lǒo, tham à-rai yùu?", meaning: "Hello! What are you doing?" }, user: { script: "กินข้าวอยู่ค่ะ", spoken: "gin khâao yùu khâ", meaning: "I'm eating." } },
+          { itemId: 'ST_yuu', partner: { script: "อยู่ที่ไหน?", spoken: "yùu thîi-nǎi?", meaning: "Where are you?" }, user: { script: "อยู่บ้านค่ะ", spoken: "yùu bâan khâ", meaning: "I'm at home." } },
+          { itemId: 'ST_chop', partner: { script: "ผมซื้อส้มตำมา ชอบไหม?", spoken: "phǒm sɯ́ɯ sôm-dtam maa, chɔ̂ɔp mǎi?", meaning: "I bought papaya salad. Do you like it?" }, user: { script: "ชอบค่ะ", spoken: "chɔ̂ɔp khâ", meaning: "Yes, I do." } },
+          { itemId: 'ST_mai_ru', partner: { script: "บอยอยู่ที่ไหน รู้ไหม?", spoken: "bɔɔi yùu thîi-nǎi, rúu mǎi?", meaning: "Do you know where Boy is?" }, user: { script: "ไม่รู้ค่ะ", spoken: "mâi rúu khâ", meaning: "I don't know." } }
+        ],
+        standard: [
+          { itemId: 'ST_tham_arai', partner: { script: "ฮัลโหล ทำอะไรอยู่?", spoken: "han-lǒo, tham à-rai yùu?", meaning: "Hello! What are you doing?" }, user: { script: "กินข้าวอยู่ค่ะ ต้นทำอะไรอยู่คะ?", spoken: "gin khâao yùu khâ, dtôn tham à-rai yùu khá?", meaning: "I'm eating. What are you doing, Ton?" } },
+          { itemId: 'ST_yuu', partner: { script: "ผมอยู่ตลาด เธออยู่บ้านใช่ไหม?", spoken: "phǒm yùu dtà-làat, thəə yùu bâan châi mǎi?", meaning: "I'm at the market. You're at home, right?" }, user: { script: "ใช่ค่ะ อยู่บ้านค่ะ", spoken: "châi khâ, yùu bâan khâ", meaning: "Yes, I'm at home." } },
+          { itemId: 'ST_chop', partner: { script: "ที่นี่มีส้มตำ ชอบไหม?", spoken: "thîi-nîi mii sôm-dtam, chɔ̂ɔp mǎi?", meaning: "They have papaya salad here. Do you like it?" }, user: { script: "ชอบค่ะ ชอบมากค่ะ", spoken: "chɔ̂ɔp khâ, chɔ̂ɔp mâak khâ", meaning: "Yes, I like it a lot." } },
+          { itemId: 'ST_mai_ru', partner: { script: "ได้ เดี๋ยวซื้อไปให้ บอยอยู่ที่ไหน รู้ไหม?", spoken: "dâi, dǐao sɯ́ɯ bpai hâi, bɔɔi yùu thîi-nǎi, rúu mǎi?", meaning: "Okay, I'll bring you some. Do you know where Boy is?" }, user: { script: "ไม่รู้ค่ะ โทรถามเขาสิ", spoken: "mâi rúu khâ, thoo thǎam khǎo sì", meaning: "I don't know. Call and ask him." } }
+        ],
+        harder: [
+          { itemId: 'ST_tham_arai', partner: { script: "ฮัลโหล ทำอะไรอยู่ ว่างไหม?", spoken: "han-lǒo, tham à-rai yùu, wâang mǎi?", meaning: "Hello! What are you doing? Are you free?" }, user: { script: "ว่างค่ะ ดูซีรีส์อยู่ ต้นทำอะไรอยู่คะ?", spoken: "wâang khâ, duu sii-rîi yùu, dtôn tham à-rai yùu khá?", meaning: "I'm free, just watching a series. What are you doing, Ton?" } },
+          { itemId: 'ST_yuu', partner: { script: "ผมซื้อของอยู่ที่ตลาด เธออยู่บ้านใช่ไหม?", spoken: "phǒm sɯ́ɯ khɔ̌ɔng yùu thîi dtà-làat, thəə yùu bâan châi mǎi?", meaning: "I'm shopping at the market. You're at home, right?" }, user: { script: "ใช่ค่ะ วันนี้อยู่บ้านทั้งวัน ไม่ได้ไปไหนค่ะ", spoken: "châi khâ, wan-níi yùu bâan tháng wan, mâi dâi bpai nǎi khâ", meaning: "Yes, I've been home all day. I haven't gone anywhere." } },
+          { itemId: 'ST_chop', partner: { script: "ที่นี่มีส้มตำเจ้าดัง ชอบไหม เดี๋ยวซื้อไปให้", spoken: "thîi-nîi mii sôm-dtam jâo dang, chɔ̂ɔp mǎi, dǐao sɯ́ɯ bpai hâi", meaning: "There's a famous papaya salad stall here. Do you like it? I'll bring you some." }, user: { script: "ชอบค่ะ แต่ขอเผ็ดน้อยนะคะ", spoken: "chɔ̂ɔp khâ, dtɛ̀ɛ khɔ̌ɔ phèt nɔ́ɔi ná khá", meaning: "Yes, I do, but make it mild, please." } },
+          { itemId: 'ST_mai_ru', partner: { script: "ได้ แล้วบอยอยู่ที่ไหน รู้ไหม โทรไปเขาไม่รับ", spoken: "dâi, lɛ́ɛo bɔɔi yùu thîi-nǎi, rúu mǎi, thoo bpai khǎo mâi ráp", meaning: "Okay. And do you know where Boy is? I called and he didn't pick up." }, user: { script: "ไม่รู้ค่ะ วันนี้ยังไม่ได้คุยกับเขาเลยค่ะ", spoken: "mâi rúu khâ, wan-níi yang mâi dâi khui gàp khǎo ləəi khâ", meaning: "I don't know. I haven't talked to him today." } }
+        ],
+        overdrive: [
+          { itemId: 'ST_tham_arai', partner: { script: "ฮัลโหล เสียงดังจัง ทำอะไรอยู่?", spoken: "han-lǒo, sǐang dang jang, tham à-rai yùu?", meaning: "Hello! It's so loud there. What are you doing?" }, user: { script: "ทำกับข้าวอยู่ค่ะ เปิดเพลงด้วย ต้นเลิกงานหรือยังคะ?", spoken: "tham gàp-khâao yùu khâ, bpə̀ət phleeng dûai, dtôn lə̂ək ngaan rɯ̌ɯ-yang khá?", meaning: "I'm cooking, with music on. Are you off work yet, Ton?" } },
+          { itemId: 'ST_yuu', partner: { script: "เพิ่งเลิก กำลังไปตลาด เย็นนี้เธออยู่บ้านไหม?", spoken: "phə̂ng lə̂ək, gam-lang bpai dtà-làat, yen níi thəə yùu bâan mǎi?", meaning: "Just finished, and I'm on my way to the market. Are you home this evening?" }, user: { script: "อยู่ค่ะ มากินข้าวด้วยกันไหมคะ ฉันทำเยอะเลย", spoken: "yùu khâ, maa gin khâao dûai gan mǎi khá, chǎn tham yə́ ləəi", meaning: "Yes, I am. Want to come and eat together? I made a lot." } },
+          { itemId: 'ST_chop', partner: { script: "ไปสิ เดี๋ยวซื้อส้มตำไปด้วย ชอบเผ็ดไหม?", spoken: "bpai sì, dǐao sɯ́ɯ sôm-dtam bpai dûai, chɔ̂ɔp phèt mǎi?", meaning: "Sure! I'll bring papaya salad too. Do you like it spicy?" }, user: { script: "ชอบค่ะ แต่อย่าเผ็ดมากนะคะ", spoken: "chɔ̂ɔp khâ, dtɛ̀ɛ yàa phèt mâak ná khá", meaning: "Yes, I do, just not too spicy, okay?" } },
+          { itemId: 'ST_mai_ru', partner: { script: "ได้ ชวนบอยด้วยดีไหม รู้ไหมว่าเขาเลิกงานกี่โมง?", spoken: "dâi, chuan bɔɔi dûai dii mǎi, rúu mǎi wâa khǎo lə̂ək ngaan gìi moong?", meaning: "Okay. Shall we invite Boy too? Do you know what time he finishes work?" }, user: { script: "ดีค่ะ แต่ไม่รู้ว่าเขาเลิกกี่โมง ลองโทรถามดูค่ะ", spoken: "dii khâ, dtɛ̀ɛ mâi rúu wâa khǎo lə̂ək gìi moong, lɔɔng thoo thǎam duu khâ", meaning: "Good idea, but I don't know what time he finishes. Try calling him." } }
         ]
       },
       s4_d3: {
@@ -17224,7 +17495,7 @@
           { itemId: 'ST_mak_nit_noi', partner: { script: 'ร้านนี้เพื่อนผมบอกว่าเด็ด ส้มตำปูที่สั่งมาเป็นไง เผ็ดไปไหม?', spoken: 'ráan níi phɯ̂an phǒm bɔ̀ɔk wâa dèt, sôm-dtam bpuu thîi sàng maa bpen ngai, phèt bpai mǎi?', meaning: 'A friend told me this place is the best. How’s the crab papaya salad we ordered — too spicy?' }, user: { script: 'เผ็ดนิดหน่อยค่ะ กำลังดีเลย แต่เค็มมากไปหน่อย ต้องกินกับข้าวเหนียว', spoken: 'phèt nít-nɔ̀i khâ, gam-lang dii ləəi, dtɛ̀ɛ khem mâak bpai nɔ̀i, dtɔ̂ng gin gàp khâao-nǐao', meaning: 'A little spicy — just right. But a bit too salty; you need sticky rice with it.' } },
           { itemId: 'ST_mai_khoi', partner: { script: 'เหรอ ผมว่าไก่ย่างก็งั้นๆนะ เธอว่าไง?', spoken: 'rə̌ə, phǒm wâa gài-yâang gɔ̂ɔ ngán-ngán ná, thəə wâa ngai?', meaning: 'Really? I think the grilled chicken is just so-so. What do you think?' }, user: { script: 'เห็นด้วยค่ะ ไม่ค่อยอร่อย เนื้อแห้ง แล้วก็ไม่ค่อยหอมเหมือนร้านที่เราไปเดือนก่อน', spoken: 'hěn-dûai khâ, mâi khɔ̂i à-rɔ̀i, nɯ́a hɛ̂ɛng, lɛ́ɛo gɔ̂ɔ mâi khɔ̂i hɔ̌ɔm mɯ̌an ráan thîi rao bpai dɯan gɔ̀ɔn', meaning: 'I agree — not very good. The meat is dry, and it’s not as fragrant as the place we went to last month.' } },
           { itemId: 'ST_gaen_bpai', partner: { script: 'ใช่ แล้วดูราคาสิ ไก่ครึ่งตัวสามร้อย คอหมูย่างสองร้อยห้าสิบ', spoken: 'châi, lɛ́ɛo duu raa-khaa sì, gài khrɯ̂ng dtua sǎam rɔ́ɔi, khɔɔ-mǔu-yâang sɔ̌ɔng rɔ́ɔi hâa-sìp', meaning: 'Right. And look at the prices — half a chicken 300, grilled pork neck 250.' }, user: { script: 'โอ้โห แพงเกินไปค่ะ ร้านริมถนนหน้าคอนโดถูกกว่าครึ่งนึง อร่อยกว่าด้วย', spoken: 'ôo-hǒo, phɛɛng gəən bpai khâ, ráan rim thà-nǒn nâa khɔn-doo thùuk gwàa khrɯ̂ng nɯng, à-rɔ̀i gwàa dûai', meaning: 'Wow, too expensive. The roadside stall in front of the condo is half the price — and tastier.' } },
-          { itemId: 'ST_gaen_bpai', partner: { script: 'จริง ครั้งหน้าไม่มาแล้ว เอาของหวานไหม หรือไปกินที่อื่น?', spoken: 'jing, khráng nâa mâi maa lɛ́ɛo, ao khɔ̌ɔng-wǎan mǎi, rɯ̌ɯ bpai gin thîi ɯ̀ɯn?', meaning: 'True. We’re not coming back. Want dessert here, or somewhere else?' }, user: { script: 'ไม่เอาค่ะ ที่นี่ของหวานก็คงแพงเกินไปเหมือนกัน ไปกินไอติมกะทิปากซอยดีกว่า', spoken: 'mâi ao khâ, thîi nîi khɔ̌ɔng-wǎan gɔ̂ɔ khong phɛɛng gəən bpai mɯ̌an-gan, bpai gin ai-dtim gà-thí bpàak sɔɔi dii-gwàa', meaning: 'No thanks — dessert here is probably too expensive as well. Let’s get coconut ice cream at the top of the soi instead.' } },
+          { itemId: 'ST_gaen_bpai', partner: { script: 'จริง ครั้งหน้าไม่มาแล้ว เอาของหวานไหม หรือไปกินที่อื่น?', spoken: 'jing, khráng nâa mâi maa lɛ́ɛo, ao khɔ̌ɔng-wǎan mǎi, rɯ̌ɯ bpai gin thîi ɯ̀ɯn?', meaning: 'True. We’re not coming back. Want dessert here, or somewhere else?' }, user: { script: 'ไม่เอาค่ะ ที่นี่ของหวานก็คงแพงเกินไปเหมือนกัน ไปกินไอติมกะทิปากซอยดีกว่า', spoken: 'mâi ao khâ, thîi nîi khɔ̌ɔng-wǎan gɔ̂ɔ khong phɛɛng gəən bpai mɯ̌an-gan, bpai gin ai-dtim gà-thí bpàak sɔɔi dii-gwàa', meaning: 'No thanks — dessert here is probably too expensive as well. Let’s get coconut ice cream at the start of the side street instead.' } },
           { itemId: 'ST_gep_dtang', isSpiral: true, partner: { script: 'เอาด้วย งั้นเรียกเก็บเงินเลยนะ มื้อนี้ผมจ่ายเอง', spoken: 'ao dûai, ngán rîak gèp ngən ləəi ná, mɯ́ɯ níi phǒm jàai eeng', meaning: 'I’m in. Then let’s get the bill — this meal is on me.' }, user: { script: 'ไม่ได้ค่ะ หารกันดีกว่า น้องคะ เก็บตังค์ด้วยค่ะ', spoken: 'mâi dâi khâ, hǎan gan dii-gwàa, nɔ́ɔng khá, gèp dtang dûai khâ', meaning: 'No way — let’s split it. Excuse me, the bill please!' } }
         ]
       },
@@ -17273,7 +17544,7 @@
           { itemId: 'ST_month_sep', partner: { script: 'เห็นโพสต์ว่าหาคอนโดใหม่ได้แล้ว ยินดีด้วย ตกลงย้ายเมื่อไหร่?', spoken: 'hěn phóot wâa hǎa khɔn-doo mài dâi lɛ́ɛo, yin-dii dûai, dtòk-long yáai mɯ̂a-rài?', meaning: 'I saw your post — you found a new condo. Congratulations! So when do you move?' }, user: { script: 'ขอบคุณค่ะ ต้องย้ายภายในเดือนกันยา เพราะสัญญาที่เก่าหมดสิ้นเดือนพอดี', spoken: 'khɔ̀ɔp-khun khâ, dtɔ̂ng yáai phaai-nai dɯan gan-yaa, phrɔ́ sǎn-yaa thîi gào mòt sîn dɯan phɔɔ-dii', meaning: 'Thanks. I have to move within September — the lease on the old place ends right at the end of the month.' } },
           { itemId: 'ST_month_oct', partner: { script: 'กันยาเหรอ ผมไปทำงานต่างจังหวัดทั้งเดือนเลย ถ้าเลื่อนเป็นตุลาได้ ผมขับรถกระบะมาช่วยขนของให้', spoken: 'gan-yaa rə̌ə, phǒm bpai tham-ngaan dtàang-jang-wàt tháng dɯan ləəi, thâa lɯ̂an bpen dtù-laa dâi, phǒm khàp rót grà-bà maa chûai khǒn khɔ̌ɔng hâi', meaning: 'September? I’m working out of town the whole month. If you can push it to October, I’ll drive a pickup over and help you haul everything.' }, user: { script: 'ได้อย่างนั้นก็ดีมากเลยค่ะ เดี๋ยวฉันถามเจ้าของว่าขออยู่ต่อถึงต้นเดือนตุลาได้ไหม', spoken: 'dâi yàang nán gɔ̂ɔ dii mâak ləəi khâ, dǐao chǎn thǎam jâo-khɔ̌ɔng wâa khɔ̌ɔ yùu dtɔ̀ɔ thɯ̌ng dtôn dɯan dtù-laa dâi mǎi', meaning: 'That would be great. I’ll ask the owner whether I can stay on until early October.' } },
           { itemId: 'ST_month_sep', partner: { script: 'เขาน่าจะให้นะ แต่คงต้องจ่ายค่าเช่าเพิ่ม ไหวไหม?', spoken: 'khǎo nâa-jà hâi ná, dtɛ̀ɛ khong dtɔ̂ng jàai khâa châo phə̂əm, wǎi mǎi?', meaning: 'They’ll probably agree — but you’ll likely have to pay extra rent. Can you manage that?' }, user: { script: 'ไหวค่ะ จ่ายเพิ่มแค่อาทิตย์เดียว ถูกกว่าจ้างรถขนของเดือนกันยาเยอะ', spoken: 'wǎi khâ, jàai phə̂əm khɛ̂ɛ aa-thít diao, thùuk gwàa jâang rót khǒn khɔ̌ɔng dɯan gan-yaa yə́', meaning: 'I can. It’s only one extra week — far cheaper than hiring a truck in September.' } },
-          { itemId: 'ST_month_oct', partner: { script: 'จริง งั้นเอาวันไหนดี ผมกลับมาวันที่หนึ่งตุลา', spoken: 'jing, ngán ao wan nǎi dii, phǒm glàp maa wan thîi nɯ̀ng dtù-laa', meaning: 'True. So which day? I’m back on the 1st of October.' }, user: { script: 'วันเสาร์ที่สี่เดือนตุลาดีไหมคะ เช้าๆรถไม่ติด แล้วฝนก็น่าจะหมดแล้วด้วย', spoken: 'wan sǎo thîi sìi dɯan dtù-laa dii mǎi khá, cháao-cháao rót mâi dtìt, lɛ́ɛo fǒn gɔ̂ɔ nâa-jà mòt lɛ́ɛo dûai', meaning: 'How about Saturday the 4th of October? Early morning there’s no traffic, and the rains should be over by then.' } },
+          { itemId: 'ST_month_oct', partner: { script: 'จริง งั้นเอาวันไหนดี ผมกลับมาวันที่หนึ่งตุลา', spoken: 'jing, ngán ao wan nǎi dii, phǒm glàp maa wan thîi nɯ̀ng dtù-laa', meaning: 'True. So which day? I’m back on the 1st of October.' }, user: { script: "วันเสาร์แรกของเดือนตุลาดีไหมคะ เช้าๆรถไม่ติด แล้วฝนก็น่าจะหมดแล้วด้วย", spoken: "wan sǎo rɛ̂ɛk khɔ̌ɔng dɯan dtù-laa dii mǎi khá, cháao-cháao rót mâi dtìt, lɛ́ɛo fǒn gɔ̂ɔ nâa-jà mòt lɛ́ɛo dûai", meaning: "How about the first Saturday of October? Early morning there’s no traffic, and the rains should be over by then." } },
           { itemId: 'ST_mii_mai_mii', isSpiral: true, partner: { script: 'ได้เลย ลงปฏิทินไว้แล้ว มีของเยอะไหม?', spoken: 'dâi ləəi, long bpà-dtì-thin wái lɛ́ɛo, mii khɔ̌ɔng yə́ mǎi?', meaning: 'Done — it’s in my calendar. Do you have a lot of stuff?' }, user: { script: 'ไม่เยอะค่ะ มีแค่เตียงกับกล่องสิบกว่าใบ ย้ายเสร็จแล้วฉันเลี้ยงข้าวเองนะคะ', spoken: 'mâi yə́ khâ, mii khɛ̂ɛ dtiang gàp glɔ̀ng sìp gwàa bai, yáai sèt lɛ́ɛo chǎn líang khâao eeng ná khá', meaning: 'Not much — just a bed and a dozen or so boxes. Once we’re done, dinner is on me.' } }
         ]
       },
@@ -17289,13 +17560,13 @@
           { itemId: 'ST_month_dec', partner: { script: 'ดี แล้วปีใหม่ล่ะ ธันวาอยู่กรุงเทพไหม?', spoken: 'dii, lɛ́ɛo bpii-mài lâ, than-waa yùu grung-thêep mǎi?', meaning: 'Good. And New Year — will you be in Bangkok in December?' }, user: { script: 'ไม่อยู่ค่ะ เดือนธันวาฉันจะกลับบ้านค่ะ', spoken: 'mâi yùu khâ, dɯan than-waa chǎn jà glàp bâan khâ', meaning: 'No. In December I’m going home.' } }
         ],
         harder: [
-          { itemId: 'ST_month_nov', partner: { script: 'ใกล้ลอยกระทงแล้ว ปีนี้ตรงกับวันไหน รู้ไหม?', spoken: 'glâi lɔɔi grà-thong lɛ́ɛo, bpii níi dtrong gàp wan nǎi, rúu mǎi?', meaning: 'Loy Krathong is coming up. Do you know which day it falls on this year?' }, user: { script: 'รู้ค่ะ ปีนี้ลอยกระทงต้นเดือนพฤศจิกาค่ะ วันพุธ', spoken: 'rúu khâ, bpii níi lɔɔi grà-thong dtôn dɯan phrɯ́t-sà-jì-gaa khâ, wan phút', meaning: 'I do. This year it’s in early November — on a Wednesday.' } },
+          { itemId: 'ST_month_nov', partner: { script: 'ใกล้ลอยกระทงแล้ว ปีนี้ตรงกับวันไหน รู้ไหม?', spoken: 'glâi lɔɔi grà-thong lɛ́ɛo, bpii níi dtrong gàp wan nǎi, rúu mǎi?', meaning: 'Loy Krathong is coming up. Do you know which day it falls on this year?' }, user: { script: "รู้ค่ะ คืนพระจันทร์เต็มดวง เดือนพฤศจิกาค่ะ", spoken: "rúu khâ, khɯɯn phrá-jan dtem duang, dɯan phrɯ́t-sà-jì-gaa khâ", meaning: "I do. It’s the full-moon night in November." } },
           { itemId: 'ST_month_nov', partner: { script: 'ไปลอยที่แม่น้ำเจ้าพระยากันไหม คนเยอะแต่สวยมาก', spoken: 'bpai lɔɔi thîi mɛ̂ɛ-nám jâo-phrá-yaa gan mǎi, khon yə́ dtɛ̀ɛ sǔai mâak', meaning: 'Shall we float them on the Chao Phraya? It’s crowded but beautiful.' }, user: { script: 'ไปค่ะ ฉันยังไม่เคยลอยกระทงเลย เดือนพฤศจิกาว่างทุกเย็นค่ะ', spoken: 'bpai khâ, chǎn yang mâi khəəi lɔɔi grà-thong ləəi, dɯan phrɯ́t-sà-jì-gaa wâang thúk yen khâ', meaning: 'Yes! I’ve never done Loy Krathong. I’m free every evening in November.' } },
           { itemId: 'ST_month_dec', partner: { script: 'เยี่ยม แล้วปีใหม่ล่ะ เดือนธันวาอยู่กรุงเทพหรือเปล่า?', spoken: 'yîam, lɛ́ɛo bpii-mài lâ, dɯan than-waa yùu grung-thêep rɯ̌ɯ bplàao?', meaning: 'Great. And New Year — will you be in Bangkok in December?' }, user: { script: 'ไม่อยู่ค่ะ ปลายเดือนธันวาฉันจะกลับบ้านไปหาแม่ค่ะ', spoken: 'mâi yùu khâ, bplaai dɯan than-waa chǎn jà glàp bâan bpai hǎa mɛ̂ɛ khâ', meaning: 'No. In late December I’m going home to see my mother.' } },
           { itemId: 'ST_month_dec', partner: { script: 'เสียดาย งั้นต้นธันวาไปเชียงใหม่กันก่อนไหม อากาศกำลังเย็น', spoken: 'sǐa-daai, ngán dtôn than-waa bpai chiang-mài gan gɔ̀ɔn mǎi, aa-gàat gam-lang yen', meaning: 'What a pity. Then shall we go to Chiang Mai in early December first? The weather is just turning cool.' }, user: { script: 'ไปค่ะ ต้นเดือนธันวาได้ ฉันชอบอากาศเย็นมากค่ะ', spoken: 'bpai khâ, dtôn dɯan than-waa dâi, chǎn chɔ̂ɔp aa-gàat yen mâak khâ', meaning: 'Yes! Early December works. I love cool weather.' } }
         ],
         overdrive: [
-          { itemId: 'ST_month_nov', partner: { script: 'เดินผ่านตลาดเห็นเขาเริ่มขายกระทงกันแล้ว ปีนี้ลอยกระทงตรงกับวันไหนนะ?', spoken: 'dəən phàan dtà-làat hěn khǎo rə̂əm khǎai grà-thong gan lɛ́ɛo, bpii níi lɔɔi grà-thong dtrong gàp wan nǎi ná?', meaning: 'Walking through the market I saw they’ve started selling krathongs. Which day is Loy Krathong this year again?' }, user: { script: 'ต้นเดือนพฤศจิกาค่ะ วันพุธที่ห้า ฉันดูปฏิทินมาแล้วเพราะอยากไปมาก', spoken: 'dtôn dɯan phrɯ́t-sà-jì-gaa khâ, wan phút thîi hâa, chǎn duu bpà-dtì-thin maa lɛ́ɛo phrɔ́ yàak bpai mâak', meaning: 'Early November — Wednesday the 5th. I already checked the calendar because I really want to go.' } },
+          { itemId: 'ST_month_nov', partner: { script: 'เดินผ่านตลาดเห็นเขาเริ่มขายกระทงกันแล้ว ปีนี้ลอยกระทงตรงกับวันไหนนะ?', spoken: 'dəən phàan dtà-làat hěn khǎo rə̂əm khǎai grà-thong gan lɛ́ɛo, bpii níi lɔɔi grà-thong dtrong gàp wan nǎi ná?', meaning: 'Walking through the market I saw they’ve started selling krathongs. Which day is Loy Krathong this year again?' }, user: { script: "คืนพระจันทร์เต็มดวง เดือนพฤศจิกาค่ะ ฉันดูปฏิทินมาแล้วเพราะอยากไปมาก", spoken: "khɯɯn phrá-jan dtem duang, dɯan phrɯ́t-sà-jì-gaa khâ, chǎn duu bpà-dtì-thin maa lɛ́ɛo phrɔ́ yàak bpai mâak", meaning: "The full-moon night in November. I already checked the calendar because I really want to go." } },
           { itemId: 'ST_month_nov', partner: { script: 'งั้นไปลอยที่ริมแม่น้ำเจ้าพระยากันไหม ผมรู้จักร้านอาหารที่เห็นพลุชัด', spoken: 'ngán bpai lɔɔi thîi rim mɛ̂ɛ-nám jâo-phrá-yaa gan mǎi, phǒm rúu-jàk ráan aa-hǎan thîi hěn phlú chát', meaning: 'Then shall we float them by the Chao Phraya? I know a restaurant with a clear view of the fireworks.' }, user: { script: 'ไปค่ะ แต่คืนนั้นคนต้องแน่นแน่ๆ จองโต๊ะไว้ตั้งแต่ต้นพฤศจิกาเลยดีกว่าไหมคะ?', spoken: 'bpai khâ, dtɛ̀ɛ khɯɯn nán khon dtɔ̂ng nɛ̂n nɛ̂ɛ-nɛ̂ɛ, jɔɔng dtó wái dtâng-dtɛ̀ɛ dtôn phrɯ́t-sà-jì-gaa ləəi dii-gwàa mǎi khá?', meaning: 'Yes! But it’ll be packed that night for sure — shouldn’t we book a table right at the start of November?' } },
           { itemId: 'ST_month_dec', partner: { script: 'เห็นด้วย เดี๋ยวผมโทรจองให้ แล้วปีใหม่ล่ะ ธันวามีแผนหรือยัง?', spoken: 'hěn-dûai, dǐao phǒm thoo jɔɔng hâi, lɛ́ɛo bpii-mài lâ, than-waa mii phɛ̌ɛn rɯ̌ɯ-yang?', meaning: 'Agreed, I’ll call and book. And New Year — any plans for December yet?' }, user: { script: 'มีแล้วค่ะ ปลายเดือนธันวาฉันจะบินกลับบ้าน ไม่ได้เจอแม่มาทั้งปีแล้ว', spoken: 'mii lɛ́ɛo khâ, bplaai dɯan than-waa chǎn jà bin glàp bâan, mâi dâi jəə mɛ̂ɛ maa tháng bpii lɛ́ɛo', meaning: 'I do. In late December I’m flying home — I haven’t seen my mother all year.' } },
           { itemId: 'ST_month_dec', partner: { script: 'ดีจัง แต่ก่อนกลับ ต้นธันวาไปเชียงใหม่กันสักสามวันไหม ช่วงนั้นอากาศหนาวกำลังดี', spoken: 'dii jang, dtɛ̀ɛ gɔ̀ɔn glàp, dtôn than-waa bpai chiang-mài gan sàk sǎam wan mǎi, chûang nán aa-gàat nǎao gam-lang dii', meaning: 'How nice. But before you go — shall we do about three days in Chiang Mai in early December? It’s just pleasantly cold then.' }, user: { script: 'ไปค่ะ ต้นเดือนธันวาฉันยังว่างอยู่ แต่ต้องกลับมาก่อนวันที่ยี่สิบนะคะ', spoken: 'bpai khâ, dtôn dɯan than-waa chǎn yang wâang yùu, dtɛ̀ɛ dtɔ̂ng glàp maa gɔ̀ɔn wan thîi yîi-sìp ná khá', meaning: 'Yes! I’m still free in early December — but I need to be back before the 20th.' } },
@@ -18103,11 +18374,10 @@
         const candidates = [...allCandidatePool, ...fallbackPool]
           .filter(cand => cand && cand.id !== ex.itemId && cand.id !== ex.secondaryItemId)
           .filter((cand, cIdx, arr) => arr.findIndex(x => x.id === cand.id) === cIdx);
-        // Shuffle the primary pool and keep extra STREET_DB items as fallback for wrong distractors
-        const primaryCount = allCandidatePool.filter(cand => cand && cand.id !== ex.itemId && cand.id !== ex.secondaryItemId)
-          .filter((cand, cIdx, arr) => arr.findIndex(x => x.id === cand.id) === cIdx).length;
-        const shuffledPrimary = shuffleArr(candidates.slice(0, primaryCount));
-        const orderedCandidates = [...shuffledPrimary, ...candidates.slice(primaryCount)];
+        // This lesson's own replies first, then the closest topic, so the wrong ones are not obvious
+        const lessonIds = new Set(newItems.map(i => i.id));
+        const closest = rankCloseStreetItems(ex.item || coreNew[0] || {}, candidates);
+        const orderedCandidates = [...closest.filter(c => lessonIds.has(c.id)), ...closest.filter(c => !lessonIds.has(c.id))];
 
         const tryAddCandidate = (dItem, requireWrong) => {
           let extraId = null;
@@ -18334,8 +18604,8 @@
     }
 
     // Fetch upcoming conversation line while the current one plays
-    function prefetchConvoLine(text) {
-      if (typeof prefetchTts === 'function') prefetchTts('th', cleanThaiTtsText(text));
+    function prefetchConvoLine(text, voice = null) {
+      if (typeof prefetchTts === 'function') prefetchTts('th', cleanThaiTtsText(text), voice);
     }
 
     // Legacy names used elsewhere in the app
@@ -18369,7 +18639,7 @@
       step._listenEnded = false;
       convoPlayer.playing = !!continueAfter;
       rerenderLiveConvo(step);
-      if (lines[idx + 1]) prefetchConvoLine(lines[idx + 1].tts);
+      if (lines[idx + 1]) prefetchConvoLine(lines[idx + 1].tts, convoVoice(step, lines[idx + 1].speaker));
       playConvoAudioThen(lines[idx].tts, getConvoRate(step), () => {
         if (getActiveConvoStep() !== step || !convoPlayer.playing) return;
         if (step.repeatLine) return convoListenPlayLine(step, idx, true);
@@ -18378,7 +18648,7 @@
         step.listenedOnce = true;
         step._listenEnded = true;
         rerenderLiveConvo(step);
-      });
+      }, convoVoice(step, lines[idx].speaker));
     }
 
     function convoTogglePlay() {
@@ -18534,7 +18804,7 @@
         const line = step.dialogueLines[q.answered ? q.lineIdx : q.lineIdx - 1];
         const chosen = q.answered && q.isCorrect ? q.options?.find(o => o.id === q.chosenOptId) : null;
         const tts = (chosen && chosen.tts) ? chosen.tts : (line ? line.tts : '');
-        if (tts) playConvoAudioThen(tts, slowOverride ? 0.72 : getConvoRate(step), null);
+        if (tts) playConvoAudioThen(tts, slowOverride ? 0.72 : getConvoRate(step), null, convoVoice(step, q.answered ? 'B' : 'A'));
       }
     }
 
@@ -18546,7 +18816,7 @@
       const aLine = step.dialogueLines[q.lineIdx - 1];
       if (aLine && !q.answered) {
         setTimeout(() => {
-          if (getActiveConvoStep() === step && step.phase === 'roleplay') playConvoAudioThen(aLine.tts, getConvoRate(step), null);
+          if (getActiveConvoStep() === step && step.phase === 'roleplay') playConvoAudioThen(aLine.tts, getConvoRate(step), null, convoVoice(step, 'A'));
         }, 250);
       }
     }
@@ -18592,7 +18862,7 @@
           rerenderLiveConvo(step);
           enterRoleplayExchange(step);
         }
-      });
+      }, convoVoice(step, 'B'));
     }
 
     function playConvoChosenAudio(qIdx, el = null) {
@@ -18606,7 +18876,7 @@
         el.classList.add('ring-2', 'ring-sky-400');
         setTimeout(() => el.classList.remove('ring-2', 'ring-sky-400'), 450);
       }
-      playConvoAudioThen(tts, getConvoRate(step), null);
+      playConvoAudioThen(tts, getConvoRate(step), null, convoVoice(step, 'B'));
     }
 
     function revealConvoLine(lineIdx) {
@@ -18627,7 +18897,7 @@
         el.classList.add('ring-2', 'ring-sky-400');
         setTimeout(() => el.classList.remove('ring-2', 'ring-sky-400'), 450);
       }
-      playConvoAudioThen(line.tts, getConvoRate(step), null);
+      playConvoAudioThen(line.tts, getConvoRate(step), null, convoVoice(step, line.speaker));
     }
 
     function playConvoOptionAudio(qIdx, optIdx) {
@@ -18635,7 +18905,7 @@
       if (!step) return;
       const opt = step.questions?.[qIdx]?.options?.[optIdx];
       if (!opt) return;
-      playConvoAudioThen(opt.tts || opt.script, getConvoRate(step), null);
+      playConvoAudioThen(opt.tts || opt.script, getConvoRate(step), null, convoVoice(step, 'B'));
     }
 
     function showConvoWordGloss(lineIdx, wordIdx) {
@@ -20829,12 +21099,14 @@ Return ONLY valid JSON array of 3 exchange objects with exact keys:
     const OFFLINE_CACHE_NAME = 'mastery-offline-v1';
     const OFFLINE_EXT_CACHE_NAME = 'mastery-ext-v1';
     const OFFLINE_META_KEY = 'offline_download_meta';
-    const OFFLINE_APPROX_MB = 4;   // shown before the first download
+    const VOICE_CACHE_NAME = 'mastery-voice-v1';   // recorded conversation voices, kept across versions
+    const OFFLINE_APPROX_MB = 16;   // shown before the first download
     const OFFLINE_SHELL = [
       './', './index.html', './thai.html', './hebrew.html',
       './thai_reading_path_adaptive_mastery_engine.html',
       './hebrew_reading_path_adaptive_mastery_engine.html',
-      './firebase_sync.js', './street_data.json', './hebrew_street_data.json',
+      './firebase_sync.js',
+      './audio/manifest.js', './street_data.json', './hebrew_street_data.json',
       './manifest_thai.json', './manifest_hebrew.json',
       './thai_icon_32.png', './thai_icon_192.png', './thai_icon.png',
       './hebrew_icon_32.png', './hebrew_icon_192.png', './hebrew_icon.png'
@@ -20907,7 +21179,7 @@ Return ONLY valid JSON array of 3 exchange objects with exact keys:
       if (msg) { status = msg; }
       else if (!meta) {
         status = 'Not downloaded';
-        det = 'Download size: about ' + OFFLINE_APPROX_MB + ' MB (both apps, all lessons, fonts)';
+        det = 'Download size: about ' + OFFLINE_APPROX_MB + ' MB (both apps, all lessons, fonts, conversation voices)';
         btnText = 'Download for offline (~' + OFFLINE_APPROX_MB + ' MB)';
       } else {
         det = 'Saved ' + offlineWhen(meta.at) + (meta.bytes ? ' · ≈' + offlineMB(meta.bytes) + ' on this device' : '');
@@ -21018,6 +21290,19 @@ Return ONLY valid JSON array of 3 exchange objects with exact keys:
           } catch (e) { failed++; }
           tick();
         }
+        // Conversation voices: only the clips this device does not have yet, 8 at a time
+        const voiceCache = await caches.open(VOICE_CACHE_NAME);
+        const have = new Set((await voiceCache.keys()).map(r => r.url));
+        const man = window.AUDIO_MANIFEST || {};
+        const clips = Object.keys(man).flatMap(k => Object.keys(man[k]).map(h => new URL(`audio/${k}/${h}.mp3`, location.href).href)).filter(u => !have.has(u));
+        total += clips.length; setOfflineProgress(done, total);
+        await Promise.all(Array.from({ length: 8 }, async () => {
+          while (clips.length) {
+            const u = clips.pop();
+            try { const r = await offlineFetchPut(voiceCache, u, { cache: 'default' }); bytes += r.bytes; } catch (e) { failed++; }
+            tick();
+          }
+        }));
         if (coreFailed) throw new Error('core page failed');
         localStorage.setItem(OFFLINE_META_KEY, JSON.stringify({ at: Date.now(), failed, bytes, sigs }));
         offlineUpdateState = 'current';
@@ -21040,6 +21325,7 @@ Return ONLY valid JSON array of 3 exchange objects with exact keys:
       try {
         await caches.delete(OFFLINE_CACHE_NAME);
         await caches.delete(OFFLINE_EXT_CACHE_NAME);
+        await caches.delete(VOICE_CACHE_NAME);
         localStorage.removeItem(OFFLINE_META_KEY);
       } catch (e) {}
       offlineUpdateState = 'unknown';

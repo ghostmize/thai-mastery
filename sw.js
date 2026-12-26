@@ -1,7 +1,8 @@
-const CACHE_NAME = 'mastery-pwa-v12';          // rolling cache (replaced every version)
+const CACHE_NAME = 'mastery-pwa-v13';          // rolling cache (replaced every version)
 const OFFLINE_CACHE = 'mastery-offline-v1';   // filled by the in-app "Download for offline" button
 const EXT_CACHE = 'mastery-ext-v1';           // CDN libraries + fonts, kept across versions
-const KEEP = [CACHE_NAME, OFFLINE_CACHE, EXT_CACHE];
+const VOICE_CACHE = 'mastery-voice-v1';       // recorded conversation voices, kept across versions
+const KEEP = [CACHE_NAME, OFFLINE_CACHE, EXT_CACHE, VOICE_CACHE];
 const EXT_HOSTS = ['cdn.tailwindcss.com', 'cdn.jsdelivr.net', 'fonts.googleapis.com', 'fonts.gstatic.com'];
 
 // Must all be cached or the install fails, so a half-installed worker never takes over
@@ -19,6 +20,7 @@ const APP_SHELL_OPTIONAL = [
   './index.html',
   './hebrew.html',
   './hebrew_reading_path_adaptive_mastery_engine.html',
+  './audio/manifest.js',
   './manifest_thai.json',
   './manifest_hebrew.json'
 ];
@@ -72,6 +74,34 @@ function refreshAppFile(req) {
   });
 }
 
+// iPhone asks for sound in pieces (Range requests) and refuses a plain full answer,
+// so a saved clip is cut to the piece it asked for.
+async function serveVoice(req) {
+  const cache = await caches.open(VOICE_CACHE);
+  let res = await cache.match(req.url);
+  if (!res) {
+    res = await fetch(req.url);
+    if (!res.ok) return res;
+    cache.put(req.url, res.clone()).catch(() => {});
+  }
+  const range = /^bytes=(\d*)-(\d*)$/.exec(req.headers.get('range') || '');
+  if (!range || (!range[1] && !range[2])) return res;
+  const buf = await res.arrayBuffer();
+  const size = buf.byteLength;
+  const start = range[1] ? +range[1] : Math.max(0, size - +range[2]);
+  const end = range[1] && range[2] ? Math.min(+range[2], size - 1) : size - 1;
+  if (start >= size || start > end) return new Response(null, { status: 416, headers: { 'Content-Range': `bytes */${size}` } });
+  return new Response(buf.slice(start, end + 1), {
+    status: 206,
+    headers: {
+      'Content-Type': 'audio/mpeg',
+      'Accept-Ranges': 'bytes',
+      'Content-Range': `bytes ${start}-${end}/${size}`,
+      'Content-Length': String(end - start + 1)
+    }
+  });
+}
+
 self.addEventListener('fetch', event => {
   const req = event.request;
   if (req.method !== 'GET') return;
@@ -94,6 +124,11 @@ self.addEventListener('fetch', event => {
   }
 
   if (url.origin !== self.location.origin) return;
+
+  if (/\/audio\/[^?]*\.mp3$/.test(url.pathname)) {
+    event.respondWith(serveVoice(req).catch(() => Response.error()));
+    return;
+  }
 
   // Pages and scripts: newest copy first, so a new version shows on the very next launch.
   // If the network has not answered in 3 seconds (weak or no signal), the cached copy opens
